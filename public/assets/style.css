@@ -153,12 +153,12 @@ main > section { padding-top: clamp(5rem, 10vw, 8.5rem); }
 .private h2 { color: #ffffff; }
 .private .duo span { color: #9aa3b8; }
 .private a { color: #ffffff; }
-.panel.private .device { margin: 2.5rem 0 -13rem; }
+.panel.private .device { margin: 2.5rem 0 -5rem; }
 @media (prefers-color-scheme: dark) { .private { background: #14161c; } }
 @media (min-width: 60rem) {
   .panel.private { display: grid; grid-template-columns: 7fr 5fr; gap: 3rem; padding-bottom: 3.25rem; }
   .panel.private { padding-bottom: 0; }
-  .panel.private .device { width: 100%; margin: 0 0 -20rem; }
+  .panel.private .device { width: 100%; margin: 0 0 -7rem; }
   .private .duo { font-size: 2.25rem; }
 }
 
