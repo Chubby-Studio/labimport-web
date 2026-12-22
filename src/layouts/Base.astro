@@ -20,7 +20,6 @@ const url = SITE + path;
 const image = `${SITE}/assets/og/${code}.jpg`;
 const xDefault = alternates.find((a) => a.code === "en");
 const links = [
-  { page: "home", label: t.home_link },
   { page: "guide", label: t.guide.title },
   { page: "support", label: t.support.title },
   { page: "privacy", label: t.privacy.title },
@@ -58,17 +57,21 @@ const links = [
 <body>
   <slot />
 
-  <footer class="sheet">
-    <nav>
-      {links.filter((l) => l.page !== page).map((l) => <a href={pagePath(code, l.page)}>{l.label}</a>)}
-    </nav>
-    <span>© 2026 Chubby Studio</span>
-    <details class="lang">
-      <summary aria-label={`${t.language_label}: ${lang.name}`}>{lang.name}</summary>
-      <ul>
-        {LANGUAGES.map((l) => <li><a href={alternates.find((a) => a.code === l.code)?.path ?? localized(l.code)} hreflang={l.hreflang} lang={l.hreflang} data-lang={l.code} aria-current={l.code === code ? "true" : undefined}>{l.name}</a></li>)}
-      </ul>
-    </details>
+  <footer>
+    <div class="sheet foot">
+      <a class="foot-name" href={localized(code)}>Lab Import</a>
+      <nav>
+        {links.map((l) => <a href={pagePath(code, l.page)} aria-current={l.page === page ? "page" : undefined}>{l.label}</a>)}
+      </nav>
+      <span>© 2026 Chubby Studio</span>
+      <details class="lang">
+        <summary aria-label={`${t.language_label}: ${lang.name}`}>{lang.name}</summary>
+        <ul>
+          {LANGUAGES.map((l) => <li><a href={alternates.find((a) => a.code === l.code)?.path ?? localized(l.code)} hreflang={l.hreflang} lang={l.hreflang} data-lang={l.code} aria-current={l.code === code ? "true" : undefined}>{l.name}</a></li>)}
+        </ul>
+      </details>
+    </div>
+    <slot name="foot" />
   </footer>
 </body>
 </html>

@@ -56,7 +56,6 @@ export interface Page {
 
 export interface Texts {
   language_label: string;
-  home_link: string;
   home_title: string;
   home_description: string;
   home_h1: string;

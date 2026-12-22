@@ -183,16 +183,12 @@ summary::after { content: "+"; color: var(--link); font-size: 1.5rem; line-heigh
 details[open] summary::after { content: "\2212"; }
 details p { margin: 0 0 1.25rem; max-width: 38rem; }
 
-/* The closing: the report and the tube of the icon, large. */
-main > .closing { position: relative; overflow: hidden; display: grid; margin-top: clamp(5rem, 10vw, 8.5rem); margin-bottom: clamp(3rem, 6vw, 5rem); padding: clamp(2rem, 5vw, 4rem); border-radius: 20px; background: #eef3fa; }
-.closing h2 { margin: 0; max-width: 11em; color: #0a0b0f; font-size: clamp(2rem, 4.4vw, 3.25rem); line-height: 1.12; }
-.closing .button { background: #0a0b0f; color: #ffffff; }
-.closing img { width: min(100%, 24rem); height: auto; margin: 2rem auto -5rem; }
-@media (prefers-color-scheme: dark) { .closing { background: #dfe6f2; } }
-@media (min-width: 60rem) {
-  main > .closing { grid-template-columns: 1fr 1fr; align-items: center; height: 27rem; }
-  .closing img { position: absolute; top: 1.5rem; right: 2rem; width: 35rem; margin: 0; }
-}
+/* The closing and the footer are one piece: the icon, the way to the app, the links and the reports. */
+.closing { background: #060709; color: #c9d6ee; text-align: center; }
+main:has(+ .closing) { padding-bottom: clamp(5rem, 10vw, 8.5rem); }
+.closing .sheet { padding-block: clamp(5rem, 10vw, 8rem) clamp(4.5rem, 9vw, 7.5rem); }
+.closing img { display: block; margin: 0 auto 2.75rem; }
+.closing h2 { margin: 0 auto; max-width: 13em; color: #ffffff; font-size: clamp(2rem, 4.6vw, 3.5rem); line-height: 1.12; letter-spacing: -0.02em; }
 
 /* Guide, support and privacy: the title across, the text in one readable column. */
 .document { padding-block: 2.5rem 6rem; }
@@ -211,22 +207,39 @@ main > .closing { position: relative; overflow: hidden; display: grid; margin-to
 .summary li:last-child { border-bottom: 1px solid var(--line); }
 .updated { color: var(--quiet); font-size: 0.9375rem; }
 
-footer { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.75rem 2rem; padding-block: 1.75rem 2.5rem; border-top: 1px solid var(--line); color: var(--quiet); font-size: 0.9375rem; }
-footer nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; flex: 1 1 24rem; }
-footer a { color: var(--quiet); }
-footer a:hover { color: var(--ink); }
+footer { --ink: #ffffff; --page: #14161c; --quiet: #9aa3b8; --line: #262a35; --link: #8fb8fa; background: #060709; color: var(--quiet); font-size: 0.9375rem; }
+.foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 2rem; padding-block: 2rem 2.5rem; border-top: 1px solid var(--line); }
+.foot a { color: var(--quiet); text-decoration: none; }
+.foot a:hover, .foot nav a[aria-current] { color: var(--ink); }
+.foot .foot-name { color: var(--ink); font-size: 1.0625rem; font-weight: 600; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1.75rem; flex: 1; }
+@media (max-width: 47.99rem) {
+  .foot { position: relative; justify-content: space-between; gap: 1.75rem 1rem; }
+  .foot-name, .foot nav { flex: 1 0 100%; }
+  .foot nav { flex-direction: column; }
+}
+/* The tops of five reports, each in its language, coming up from the edge of the page. */
+.sheets { overflow: clip; display: flex; justify-content: center; height: 13rem; padding-top: 2.5rem; background: radial-gradient(ellipse 60% 100% at 50% 100%, #1f5fdc, #0d2f78 45%, #060709 100%); }
+.sheets > div { flex: none; width: min(20rem, 82vw); margin-inline: -0.9rem; }
+.sheets > :nth-child(1) { rotate: -7deg; translate: 0 3.4rem; }
+.sheets > :nth-child(2) { rotate: -3deg; translate: 0 1.1rem; }
+.sheets > :nth-child(3) { z-index: 1; }
+.sheets > :nth-child(4) { rotate: 3deg; translate: 0 1.1rem; }
+.sheets > :nth-child(5) { rotate: 7deg; translate: 0 3.4rem; }
+.sheets .paper { height: 17rem; font-size: 0.75rem; box-shadow: 0 0 0 1px rgb(20 40 90 / 0.14), 0 14px 40px rgb(0 6 30 / 0.45); }
+.sheets .line { white-space: nowrap; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.3fr); }
+
 /* The languages open upwards from the footer. */
 .lang { position: relative; }
 .lang summary { display: flex; align-items: center; gap: 0.5rem; padding: 0.25rem 0; color: var(--quiet); font-size: inherit; }
 .lang summary:hover { color: var(--ink); }
-.lang summary::after, .lang[open] summary::after { content: ""; width: 0.4rem; height: 0.4rem; margin-top: -0.2rem; border: solid currentColor; border-width: 0 1.5px 1.5px 0; color: inherit; rotate: 45deg; }
+.lang summary::after, .lang[open] summary::after { content: ""; width: 0.4rem; height: 0.4rem; margin: -0.2rem 0.15rem 0 0; border: solid currentColor; border-width: 0 1.5px 1.5px 0; color: inherit; rotate: 45deg; }
 .lang ul { position: absolute; z-index: 5; right: 0; bottom: calc(100% + 0.75rem); columns: 3; column-gap: 0.5rem; width: 27rem; max-width: calc(100vw - 2.5rem); margin: 0; padding: 0.75rem; list-style: none; border-radius: 16px; background: var(--page); box-shadow: 0 0 0 1px var(--line), 0 18px 50px rgb(3 16 52 / 0.2); }
 .lang li { break-inside: avoid; }
 .lang li a { display: block; padding: 0.4rem 0.65rem; border-radius: 8px; text-decoration: none; }
 .lang li a:hover { background: color-mix(in srgb, var(--link) 12%, transparent); }
 .lang li a[aria-current] { color: var(--link); font-weight: 600; }
 @media (max-width: 47.99rem) {
-  footer { position: relative; }
   .lang { position: static; }
   .lang ul { inset-inline: 0; bottom: 5rem; columns: 2; width: auto; }
 }

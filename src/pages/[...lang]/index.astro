@@ -28,6 +28,8 @@ const names = wall
   .flatMap((c) => (["glucose", "creatinine"] as TestID[]).map((id) => ({ name: row(c, id).name, lang: language(c).hreflang })))
   .filter(({ name }) => !seen.has(name) && seen.add(name));
 const lines = Array.from({ length: 3 }, (_, i) => names.slice(i * 5, i * 5 + 7));
+// The reports that close the page, each one in a language of its own.
+const sheets = ["de", "ja", code, "el", "fr"].map((c, i) => (i !== 2 && c === code ? "it" : c));
 ---
 <Base code={code} page="home" title={t.home_title} description={t.home_description} path={localized(code)} alternates={alternates("home")} jsonLd={jsonLd}>
   <Bar code={code} home />
@@ -92,13 +94,14 @@ const lines = Array.from({ length: 3 }, (_, i) => names.slice(i * 5, i * 5 + 7))
       <h2 class="wide duo">{t.faq_h} <span><a href={`mailto:${EMAIL}`}>{t.faq_p}</a></span></h2>
       <div>{t.support.sections.map((s) => <details><summary>{s.h}</summary>{s.p?.map((p) => <p>{p}</p>)}</details>)}</div>
     </section>
-
-    <section class="sheet closing">
-      <div>
-        <h2 class="wide">{t.end_h}</h2>
-        {appStoreURL ? <a class="button" href={appStoreURL}>{t.home_store}</a> : <p class="button">{t.home_soon}</p>}
-      </div>
-      <img src="/assets/tube.svg" width="800" height="760" alt="" loading="lazy">
-    </section>
   </main>
+
+  <section class="closing">
+    <div class="sheet">
+      <img src="/assets/icon-512.png" width="112" height="112" alt="" loading="lazy">
+      <h2 class="wide">{t.end_h}</h2>
+      {appStoreURL ? <a class="button" href={appStoreURL}>{t.home_store}</a> : <p class="button">{t.home_soon}</p>}
+    </div>
+  </section>
+  <div class="sheets" slot="foot" aria-hidden="true">{sheets.map((c) => <div lang={language(c).hreflang}><Paper code={c} rows={3} /></div>)}</div>
 </Base>
