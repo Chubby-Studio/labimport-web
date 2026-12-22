@@ -15,10 +15,13 @@ export const GET: APIRoute = () => {
     return link ? new URL(link.href).pathname : null;
   }
 
-  window.labImportPick = function (code) {
-    set("lang", code);
-    location.href = alternate(code) || (code === "en" ? "/" : "/" + code + "/");
-  };
+  var menu = document.querySelector(".lang");
+  menu.addEventListener("click", function (event) {
+    var link = event.target.closest("[data-lang]");
+    if (link) set("lang", link.getAttribute("data-lang"));
+  });
+  document.addEventListener("click", function (event) { if (!menu.contains(event.target)) menu.open = false; });
+  document.addEventListener("keydown", function (event) { if (event.key === "Escape") menu.open = false; });
 
   function match(tag) {
     tag = tag.toLowerCase();

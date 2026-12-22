@@ -1,6 +1,6 @@
 ---
 // The document shell of every page: SEO head, footer with the language menu.
-import { LANGUAGES, SITE, language, texts, pagePath, type PageName } from "../lib/i18n";
+import { LANGUAGES, SITE, language, localized, texts, pagePath, type PageName } from "../lib/i18n";
 import { APP_STORE_ID } from "../lib/store";
 
 interface Props {
@@ -63,9 +63,12 @@ const links = [
       {links.filter((l) => l.page !== page).map((l) => <a href={pagePath(code, l.page)}>{l.label}</a>)}
     </nav>
     <span>© 2026 Chubby Studio</span>
-    <select class="lang" aria-label={t.language_label} onchange="labImportPick(this.value)">
-      {LANGUAGES.map((l) => <option value={l.code} lang={l.hreflang} selected={l.code === code}>{l.name}</option>)}
-    </select>
+    <details class="lang">
+      <summary aria-label={`${t.language_label}: ${lang.name}`}>{lang.name}</summary>
+      <ul>
+        {LANGUAGES.map((l) => <li><a href={alternates.find((a) => a.code === l.code)?.path ?? localized(l.code)} hreflang={l.hreflang} lang={l.hreflang} data-lang={l.code} aria-current={l.code === code ? "true" : undefined}>{l.name}</a></li>)}
+      </ul>
+    </details>
   </footer>
 </body>
 </html>
