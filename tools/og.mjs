@@ -1,61 +1,63 @@
-// Renders the social preview of every language into public/assets/og/<code>.jpg at 1200x630, with
-// the headline of src/i18n/<code>.json. Needs Playwright with Chromium, which is not a dependency
-// of the site. Run it on a Mac, which has the Chinese, Japanese and Korean fonts:
-//   npm install --no-save playwright && npx playwright install chromium && node tools/og.mjs
+// Renders the social preview of every language into public/assets/og/<code>.jpg at 1200x630, from the
+// header of its built home page. Needs Playwright with Chromium, which is not a dependency of the
+// site. Run it on a Mac, which has the system fonts of the app:
+//   npm install --no-save playwright && npx playwright install chromium
+//   npm run build && node tools/og.mjs && npm run build
 import { createRequire } from "node:module";
-import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { existsSync, mkdirSync, readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
-import { pathToFileURL } from "node:url";
 
 const { chromium } = createRequire(import.meta.url)("playwright");
 const root = resolve(".");
-const assets = pathToFileURL(join(root, "public/assets")).href;
+const dist = join(root, "dist");
 const out = join(root, "public/assets/og");
+if (!existsSync(join(dist, "index.html"))) throw new Error("Run npm run build first");
 mkdirSync(out, { recursive: true });
 
-const system = { ja: '"Hiragino Sans"', ko: '"Apple SD Gothic Neo"', "zh-hans": '"PingFang SC"', "zh-hant": '"PingFang TC"' };
-const faces = ["latin", "latin-ext", "cyrillic", "cyrillic-ext", "greek"];
-// The unicode ranges live in the stylesheet, so the font rules are taken from there.
-const fonts = readFileSync(join(root, "public/assets/style.css"), "utf8")
-  .split("\n").filter((line) => line.startsWith("@font-face")).join("\n").replaceAll("/assets/", `${assets}/`);
-if (fonts.split("\n").length !== faces.length) throw new Error("style.css no longer has the five Roboto Flex rules");
+const style = `
+  html, body { width: 1200px; height: 630px; margin: 0; overflow: hidden; }
+  body > :not(.hero) { display: none !important; }
+  .hero { width: 1200px; height: 630px; }
+  .hero .horizon { --reach: 105%; --rise: 62%; --sink: 126%; }
+  .hero-text { position: absolute; inset: 0 auto 0 64px; width: 570px; margin: 0; padding: 60px 0 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 52px; text-align: left; }
+  .hero-text .lede, .hero-text .button { display: none; }
+  .hero h1 { margin: 0; max-width: none; line-height: 1.1; text-wrap: balance; }
+  .og-name { display: flex; align-items: center; gap: 22px; color: #ffffff; font-size: 36px; font-weight: 600; }
+  .og-name img { width: 88px; height: 88px; }
+  .stage { position: static; margin: 0; }
+  .stage .result { display: none; }
+  .stage .device { left: 672px; top: 56px; width: 344px; margin: 0; }
+  .stage .paper { left: 850px; top: 96px; width: 432px; height: 620px; margin: 0; rotate: 8deg; scale: 1; }
+`;
 
-const page = (code, headline) => `<!doctype html>
-<html lang="${code}">
-<meta charset="utf-8">
-<style>
-  ${fonts}
-  html, body { margin: 0; width: 1200px; height: 630px; }
-  body { position: relative; overflow: hidden; background: #060709; color: #ffffff; font-family: "Roboto Flex", ${system[code] ?? "sans-serif"}, sans-serif; font-stretch: 132%; -webkit-font-smoothing: antialiased; }
-  body::before, body::after { content: ""; position: absolute; inset: 0; z-index: -1; }
-  body::before { background: radial-gradient(110% 95% at 78% 112%, #4f86ee 0%, #1f5fdc 24%, #10357f 46%, #081633 66%, transparent 86%); }
-  body::after { background: radial-gradient(circle, rgb(160 196 255 / 0.55) 1px, transparent 1.6px) 0 0 / 13px 13px; mask-image: linear-gradient(200deg, transparent 38%, #000 95%); }
-  .card { box-sizing: border-box; height: 630px; padding: 72px 80px; display: flex; flex-direction: column; justify-content: space-between; }
-  .name { display: flex; align-items: center; gap: 28px; font-size: 38px; font-weight: 500; }
-  .name img { width: 104px; height: 104px; }
-  h1 { margin: 0; max-width: 1000px; font-size: 68px; font-weight: 400; line-height: 1.16; letter-spacing: -0.01em; text-wrap: balance; }
-  :lang(ja) h1, :lang(zh) h1 { word-break: auto-phrase; }
-  :lang(ko) h1 { word-break: keep-all; }
-</style>
-<div class="card">
-  <div class="name"><img src="${assets}/icon-512.png" alt="">Lab Import</div>
-  <h1>${headline}</h1>
-</div>
-</html>`;
-
-const work = mkdtempSync(join(tmpdir(), "og-"));
 const browser = await chromium.launch();
 const tab = await browser.newPage({ viewport: { width: 1200, height: 630 } });
-for (const file of readdirSync(join(root, "src/i18n")).filter((f) => f.endsWith(".json")).sort()) {
-  const code = file.replace(".json", "");
-  const { home_h1 } = JSON.parse(readFileSync(join(root, "src/i18n", file), "utf8"));
-  const html = join(work, `${code}.html`);
-  writeFileSync(html, page(code, home_h1));
-  await tab.goto(pathToFileURL(html).href);
-  await tab.evaluate(() => document.fonts.ready);
-  await tab.screenshot({ path: join(out, `${code}.jpg`), type: "jpeg", quality: 86 });
+await tab.route("http://site/**", (route) => {
+  const { pathname } = new URL(route.request().url());
+  route.fulfill({ path: join(dist, decodeURIComponent(pathname), pathname.endsWith("/") ? "index.html" : "") });
+});
+for (const code of readdirSync(join(root, "src/i18n")).filter((f) => f.endsWith(".json")).map((f) => f.replace(".json", "")).sort()) {
+  await tab.goto(`http://site/${code === "en" ? "" : `${code}/`}`);
+  await tab.addStyleTag({ content: style });
+  await tab.evaluate(async () => {
+    const text = document.querySelector(".hero-text");
+    text.insertAdjacentHTML("afterbegin", '<div class="og-name"><img src="/assets/icon-512.png" alt="">Lab Import</div>');
+    // The largest headline whose words fit the column in four lines.
+    const h1 = text.querySelector("h1");
+    h1.textContent = h1.textContent.replaceAll("\u00ad", "");
+    h1.style.overflowWrap = "normal";
+    // Chinese only breaks at its spaces, and a short word stays with the one after it.
+    if (document.documentElement.lang.startsWith("zh")) h1.style.wordBreak = "keep-all";
+    h1.textContent = h1.textContent.replace(/(?<=^|\s)(\p{L}{1,2}) /gu, "$1\u00a0");
+    for (let size = 68; size > 30; size -= 2) {
+      h1.style.fontSize = `${size}px`;
+      if (h1.scrollWidth <= h1.clientWidth && h1.offsetHeight <= size * 1.1 * 4 + 2) break;
+    }
+    await document.fonts.ready;
+    await Promise.all([...document.querySelectorAll(".hero img")].map((image) => image.decode()));
+  });
+  await tab.waitForTimeout(150);
+  await tab.screenshot({ path: join(out, `${code}.jpg`), type: "jpeg", quality: 88 });
   console.log(code);
 }
 await browser.close();
-rmSync(work, { recursive: true });
