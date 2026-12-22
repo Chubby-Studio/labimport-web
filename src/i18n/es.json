@@ -4,35 +4,35 @@
   "home_title": "Lab Import: analíticas en PDF a Salud",
   "home_description": "Lab Import lee el PDF de tu analítica en el iPhone o el iPad y añade los resultados a Apple Salud. Sin cuenta y sin subir el PDF a ningún sitio.",
   "home_h1": "Tu analítica en PDF, en Apple Salud",
-  "home_lede": "Elige el PDF que te dio el laboratorio. Lab Import lee todos los resultados en tu iPhone o iPad y tú los añades a Salud.",
+  "home_lede": "Elige el PDF de tu laboratorio. Lab Import lee los resultados, tú los revisas y los añades a Salud.",
   "home_soon": "Muy pronto en iPhone y iPad",
   "home_store": "Descargar en el App Store",
   "nav_how": "Cómo funciona",
   "nav_price": "Precio",
-  "flow_h": "Del informe a Salud.",
-  "flow_p": "Sin copiar un solo número.",
-  "read_h": "Lee el informe tal como está impreso",
-  "read_p": "Una página o veinte, digital o escaneado. Cada resultado conserva su valor, su unidad y su rango, y recibe el código estándar con el que Salud reconoce la prueba.",
-  "duo_p": "En el iPhone Duo y en el iPad, el informe y sus resultados comparten pantalla.",
-  "check_h": "Pregunta cuando algo no cuadra",
-  "check_p": "Una coma perdida o una fecha que podría ser de marzo o de abril no se adivinan. Ves el valor junto a esa línea de tu informe y decides tú.",
-  "card_h": "Y de ahí, a Salud",
-  "card_p": "Cuando todo está bien, tocas un botón y se abre Salud con tus resultados listos para guardar. Si alguno tiene que quedarse fuera, la app te dice cuál y por qué.",
-  "private_h": "El PDF no sale de tu dispositivo",
-  "private_p": "No hay cuenta y el informe no se envía a ningún servidor. Tu iPhone o tu iPad lo lee, lo comprueba y prepara los resultados para Salud.",
-  "languages_h": "Informes en 27 idiomas",
-  "languages_p": "¿Te hiciste un análisis en otro país? El informe no tiene que estar en el idioma de tu iPhone.",
-  "price_h": "Pruébalo gratis",
-  "price_p": "Paga solo si tienes más informes.",
-  "price_first": "Tu primer informe",
+  "flow_h": "Cómo funciona.",
+  "flow_p": "Tres pasos, sin escribir los resultados a mano.",
+  "read_h": "Elige el PDF y la app encuentra los resultados",
+  "read_p": "Puede tener una página o veinte, y ser digital o escaneado. La app busca cada prueba y copia su valor, su unidad y su rango de referencia.",
+  "duo_p": "En el iPhone Duo y en el iPad ves el informe y los resultados uno al lado del otro.",
+  "check_h": "Si un valor parece un error, te pregunta",
+  "check_p": "Un potasio de 41 es probablemente un 4,1 que ha perdido la coma. La app te enseña esa línea del informe y tú decides si hay que corregirlo.",
+  "card_h": "Añade los resultados a Apple Salud",
+  "card_p": "Toca el botón y se abre Salud con los resultados listos para guardar. Si alguna prueba no se puede añadir, la app te dice cuál y por qué.",
+  "private_h": "El PDF no se sube a ningún sitio",
+  "private_p": "Lab Import lo lee en tu iPhone o en tu iPad, y no necesitas crear una cuenta.",
+  "languages_h": "Lee informes en 27 idiomas",
+  "languages_p": "Si te hiciste un análisis en otro país, también puedes añadirlo.",
+  "price_h": "El primer informe es gratis",
+  "price_p": "Para añadir más, pagas una sola vez.",
+  "price_first": "Primer informe",
   "price_free": "Gratis",
-  "price_free_p": "Lo lees, lo revisas y lo añades a Salud sin pagar nada.",
-  "price_rest": "Todos los demás",
+  "price_free_p": "Léelo, revísalo y añádelo a Salud sin pagar.",
+  "price_rest": "Informes sin límite",
   "price_once": "Un solo pago",
-  "price_once_p": "Pagas una vez en la app y añades todos los informes que quieras, ahora y más adelante. Sin suscripción y sin anuncios.",
+  "price_once_p": "Pagas en la app y puedes añadir todos los informes que quieras. No hay suscripción ni anuncios.",
   "faq_h": "Preguntas.",
-  "faq_p": "Y si la tuya no está aquí, escríbenos.",
-  "end_h": "Tu próxima analítica, directa a Salud",
+  "faq_p": "Si la tuya no está aquí, escríbenos.",
+  "end_h": "Guarda tus analíticas en Apple Salud",
   "ui": {
     "lab": "Laboratorio Ejemplo",
     "person": "María Ejemplo",
@@ -72,7 +72,7 @@
       {
         "h": "Si tienes el informe en PDF",
         "p": [
-          "Lab Import convierte el PDF en resultados que Salud entiende, cada uno en su sitio."
+          "Lab Import lee el PDF y prepara los resultados para que los añadas a Salud."
         ],
         "steps": [
           "Descarga el PDF de la web o del correo de tu laboratorio y guárdalo en Archivos.",
@@ -116,7 +116,7 @@
       {
         "h": "Un resultado está mal o falta",
         "p": [
-          "Corrígelo en la app antes de añadir los resultados a Salud. Los que no tienen código estándar no pueden entrar en Salud, y la app te los enumera.",
+          "Corrígelo en la app antes de añadir los resultados a Salud. Hay pruebas que no se pueden añadir a Salud, y la app te dice cuáles son.",
           "Si vuelve a pasar con el mismo laboratorio, dinos el nombre del laboratorio y el de la prueba. No nos envíes tu informe, por favor: no lo necesitamos y es privado."
         ]
       },
@@ -129,7 +129,7 @@
       {
         "h": "¿Explica mis resultados?",
         "p": [
-          "No. Lab Import pasa los resultados del PDF a Salud. Para saber qué significan, pregunta a tu médico."
+          "No. Lab Import solo añade los resultados a Salud. Para saber qué significan, pregunta a tu médico."
         ]
       }
     ]

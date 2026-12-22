@@ -4,35 +4,35 @@
   "home_title": "Lab Import: Blood Test PDF to Apple Health",
   "home_description": "Lab Import reads the PDF of your lab report on your iPhone or iPad and adds the results to Apple Health. No account, and the PDF is never uploaded.",
   "home_h1": "Lab report PDF to Apple Health",
-  "home_lede": "Choose the PDF your lab gave you. Lab Import reads every result on your iPhone or iPad, and you add them to Health.",
+  "home_lede": "Choose the PDF from your lab. Lab Import reads the results, you check them and add them to Health.",
   "home_soon": "Coming soon to iPhone and iPad",
   "home_store": "Download on the App Store",
   "nav_how": "How it works",
   "nav_price": "Price",
-  "flow_h": "From the report to Health.",
-  "flow_p": "Without copying a single number.",
-  "read_h": "It reads the report as printed",
-  "read_p": "One page or twenty, digital or scanned. Each result keeps its value, unit and range, and gets the standard code that Health uses to recognise the test.",
-  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
-  "check_h": "It asks when something looks wrong",
-  "check_p": "A lost decimal point or a date that could be March or April is never guessed. You see the value beside that line of your report, and you decide.",
-  "card_h": "Then it goes to Health",
-  "card_p": "When everything is right, you tap a button and Health opens with your results ready to save. If one has to be left out, the app tells you which one and why.",
-  "private_h": "The PDF stays on your device",
-  "private_p": "There is no account, and your report is not sent to any server. Your iPhone or iPad reads it, checks it and gets the results ready for Health.",
-  "languages_h": "Reports in 27 languages",
-  "languages_p": "Had a blood test in another country? The report does not have to be in the language of your iPhone.",
-  "price_h": "Try it for free",
-  "price_p": "Pay only if you have more reports.",
-  "price_first": "Your first report",
+  "flow_h": "How it works.",
+  "flow_p": "Three steps, without typing your results by hand.",
+  "read_h": "Choose the PDF and it finds your results",
+  "read_p": "It can have one page or twenty, digital or scanned. The app finds each test and copies its value, unit and reference range.",
+  "duo_p": "On iPhone Duo and iPad, you see the report and the results side by side.",
+  "check_h": "If a value looks wrong, it asks you",
+  "check_p": "A potassium of 41 is probably a 4.1 that lost its decimal point. The app shows you that line of the report, and you decide whether to correct it.",
+  "card_h": "Add the results to Apple Health",
+  "card_p": "Tap the button and Health opens with the results ready to save. If a test cannot be added, the app tells you which one and why.",
+  "private_h": "The PDF is not uploaded anywhere",
+  "private_p": "Lab Import reads it on your iPhone or iPad, and you do not need an account.",
+  "languages_h": "It reads reports in 27 languages",
+  "languages_p": "If you had a blood test in another country, you can add it too.",
+  "price_h": "The first report is free",
+  "price_p": "To add more, you pay once.",
+  "price_first": "First report",
   "price_free": "Free",
-  "price_free_p": "Read it, check it and add it to Health without paying anything.",
-  "price_rest": "All the others",
+  "price_free_p": "Read it, check it and add it to Health without paying.",
+  "price_rest": "Unlimited reports",
   "price_once": "One payment",
-  "price_once_p": "Pay once in the app and add as many reports as you want, now and in the future. No subscription and no ads.",
+  "price_once_p": "You pay in the app and can add all the reports you want. There is no subscription and there are no ads.",
   "faq_h": "Questions.",
-  "faq_p": "And if yours is not here, write to us.",
-  "end_h": "Your next lab report, straight into Health",
+  "faq_p": "If yours is not here, write to us.",
+  "end_h": "Keep your lab results in Apple Health",
   "ui": {
     "lab": "Example Lab",
     "person": "Maria Sample",
@@ -72,7 +72,7 @@
       {
         "h": "If you have the report as a PDF",
         "p": [
-          "Lab Import turns the PDF into results that Health understands, each one in its place."
+          "Lab Import reads the PDF and prepares the results so you can add them to Health."
         ],
         "steps": [
           "Download the PDF from the website or email of your lab and save it in Files.",
@@ -116,7 +116,7 @@
       {
         "h": "A result is wrong or missing",
         "p": [
-          "Correct it in the app before you add the results to Health. Results without a standard code cannot go into Health, and the app lists them.",
+          "Correct it in the app before you add the results to Health. Some tests cannot be added to Health, and the app tells you which ones.",
           "If it happens again with the same lab, tell us the name of the lab and of the test. Please do not send us your report: we do not need it, and it is private."
         ]
       },
@@ -129,7 +129,7 @@
       {
         "h": "Does it explain my results?",
         "p": [
-          "No. Lab Import moves the results from the PDF to Health. For what they mean, ask your doctor."
+          "No. Lab Import only adds the results to Health. To know what they mean, ask your doctor."
         ]
       }
     ]
