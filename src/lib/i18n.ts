@@ -56,15 +56,19 @@ export interface Page {
 
 export interface Texts {
   language_label: string;
-  home_link: string;
   home_title: string;
   home_description: string;
   home_h1: string;
   home_lede: string;
   home_soon: string;
   home_store: string;
+  nav_how: string;
+  nav_price: string;
+  flow_h: string;
+  flow_p: string;
   read_h: string;
   read_p: string;
+  duo_p: string;
   check_h: string;
   check_p: string;
   card_h: string;
@@ -75,6 +79,15 @@ export interface Texts {
   languages_p: string;
   price_h: string;
   price_p: string;
+  price_first: string;
+  price_free: string;
+  price_free_p: string;
+  price_rest: string;
+  price_once: string;
+  price_once_p: string;
+  faq_h: string;
+  faq_p: string;
+  end_h: string;
   ui: {
     lab: string;
     person: string;
@@ -84,12 +97,6 @@ export interface Texts {
     unit: string;
     range: string;
     section: string;
-    we_read: string;
-    too_high: string;
-    looks_right: string;
-    fix: string;
-    card: string;
-    count: string;
   };
   // The guide has its address in each language, so its slug is one more text.
   guide_slug: string;

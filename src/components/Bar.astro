@@ -1,7 +1,22 @@
 ---
-// The header of every page: the icon and the name, back to the home of the language.
-import { localized } from "../lib/i18n";
+// The header of every page: the icon and the name, back to the home of the language. The home adds
+// the way to its sections and, once the app is out, the button to download it, always in sight.
+import { localized, pagePath, texts } from "../lib/i18n";
+import { appStoreURL } from "../lib/store";
 
-const { code } = Astro.props as { code: string };
+const { code, home = false } = Astro.props as { code: string; home?: boolean };
+const t = texts(code);
 ---
-<header class="bar sheet"><a href={localized(code)}><img src="/assets/icon-512.png" alt="" width="36" height="36">Lab Import</a></header>
+<header class:list={["bar", { "bar-home": home }]}>
+  <div class="sheet">
+    <a href={localized(code)}><img src="/assets/icon-512.png" alt="" width="36" height="36">Lab Import</a>
+    {home && (
+      <nav>
+        <a href="#how">{t.nav_how}</a>
+        <a href="#price">{t.nav_price}</a>
+        <a href={pagePath(code, "support")}>{t.support.title}</a>
+        {appStoreURL && <a class="button" href={appStoreURL}>{t.home_store}</a>}
+      </nav>
+    )}
+  </div>
+</header>

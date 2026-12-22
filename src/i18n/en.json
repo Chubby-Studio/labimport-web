@@ -1,24 +1,37 @@
 {
   "language_label": "Language",
-  "home_link": "Home",
   "home_title": "Lab Import: Blood Test PDF to Apple Health",
   "home_description": "Lab Import reads the PDF of your lab report on your iPhone or iPad and adds the results to Apple Health. No account, and the PDF is never uploaded.",
   "home_h1": "Lab report PDF to Apple Health",
-  "home_lede": "Choose the PDF your lab gave you. Lab Import reads every result on your iPhone or iPad, and you add them to Health.",
+  "home_lede": "Choose the PDF from your lab. Lab Import reads the results, you check them and add them to Health.",
   "home_soon": "Coming soon to iPhone and iPad",
   "home_store": "Download on the App Store",
-  "read_h": "It reads the report as printed",
-  "read_p": "One page or twenty, digital or scanned. Each result keeps its value, unit and range, and gets the standard code that Health uses to recognise the test.",
-  "check_h": "It asks when something looks wrong",
-  "check_p": "A lost decimal point or a date that could be March or April is never guessed. You see the value beside that line of your report, and you decide.",
-  "card_h": "Then it goes to Health",
-  "card_p": "The results become one card that you add to Health. If a result has to be left out, the app tells you which one and why.",
-  "private_h": "The PDF stays on your device",
-  "private_p": "There is no account, and your report is not sent to any server. Your iPhone or iPad does the reading, the checking and the card.",
-  "languages_h": "Reports in 27 languages",
-  "languages_p": "Had a blood test in another country? The report does not have to be in the language of your iPhone.",
-  "price_h": "Your first report is free",
-  "price_p": "After that you pay once and import as many as you want. No subscription and no ads.",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "How it works.",
+  "flow_p": "Three steps, without typing your results by hand.",
+  "read_h": "Choose the PDF and it finds your results",
+  "read_p": "It can have one page or twenty, digital or scanned. The app finds each test and copies its value, unit and reference range.",
+  "duo_p": "On iPhone Duo and iPad, you see the report and the results side by side.",
+  "check_h": "If a value looks wrong, it asks you",
+  "check_p": "A potassium of 41 is probably a 4.1 that lost its decimal point. The app shows you that line of the report, and you decide whether to correct it.",
+  "card_h": "Add the results to Apple Health",
+  "card_p": "Tap the button and Health opens with the results ready to save. If a test cannot be added, the app tells you which one and why.",
+  "private_h": "The PDF is not uploaded anywhere.",
+  "private_p": "Lab Import reads it on your iPhone or iPad, and you do not need an account.",
+  "languages_h": "It reads reports in 27 languages.",
+  "languages_p": "If you had a blood test in another country, you can add it too.",
+  "price_h": "The first report is free.",
+  "price_p": "To add more, you pay once.",
+  "price_first": "First report",
+  "price_free": "Free",
+  "price_free_p": "Read it, check it and add it to Health without paying.",
+  "price_rest": "Unlimited reports",
+  "price_once": "One payment",
+  "price_once_p": "You pay in the app and can add all the reports you want. There is no subscription and there are no ads.",
+  "faq_h": "Questions.",
+  "faq_p": "If yours is not here, write to us.",
+  "end_h": "Keep your lab results in Apple Health",
   "ui": {
     "lab": "Example Lab",
     "person": "Maria Sample",
@@ -27,13 +40,7 @@
     "result": "Result",
     "unit": "Unit",
     "range": "Range",
-    "section": "Biochemistry",
-    "we_read": "We read",
-    "too_high": "Too high to be believable. A decimal point may be missing.",
-    "looks_right": "Looks right",
-    "fix": "Fix it",
-    "card": "Lab results",
-    "count": "{n} results"
+    "section": "Biochemistry"
   },
   "guide_slug": "add-lab-results-to-apple-health",
   "guide": {
@@ -55,14 +62,14 @@
       {
         "h": "If you have the report as a PDF",
         "p": [
-          "Lab Import turns the PDF into a card that Health accepts, with every result in its place."
+          "Lab Import reads the PDF and prepares the results so you can add them to Health."
         ],
         "steps": [
           "Download the PDF from the website or email of your lab and save it in Files.",
           "Open Lab Import and choose the PDF.",
           "Check the values the app was not sure about.",
-          "Confirm your name and date of birth, which go on the card.",
-          "Add the card to Health."
+          "Confirm your name and date of birth, which Health saves with the results.",
+          "Add the results to Health."
         ]
       },
       {
@@ -99,7 +106,7 @@
       {
         "h": "A result is wrong or missing",
         "p": [
-          "Correct it in the app before you add the card to Health. Results without a standard code cannot go on the card, and the app lists them.",
+          "Correct it in the app before you add the results to Health. Some tests cannot be added to Health, and the app tells you which ones.",
           "If it happens again with the same lab, tell us the name of the lab and of the test. Please do not send us your report: we do not need it, and it is private."
         ]
       },
@@ -112,7 +119,7 @@
       {
         "h": "Does it explain my results?",
         "p": [
-          "No. Lab Import moves the results from the PDF to Health. For what they mean, ask your doctor."
+          "No. Lab Import only adds the results to Health. To know what they mean, ask your doctor."
         ]
       }
     ]
@@ -138,13 +145,13 @@
       {
         "h": "Apple Health",
         "p": [
-          "The results go into Health only when you add the card. From then on Health stores them, under Apple's privacy policy: {apple}. Lab Import does not read what you already have in Health."
+          "The results go into Health only when you add them. From then on Health stores them, under Apple's privacy policy: {apple}. Lab Import does not read what you already have in Health."
         ]
       },
       {
-        "h": "The key that signs the card",
+        "h": "The key that signs your results",
         "p": [
-          "Health only accepts signed cards. The app creates the key on your device, keeps it in the keychain and never sends it anywhere."
+          "Health only accepts results with a digital signature, which shows that nobody has changed them. The app creates the key on your device, keeps it in the keychain and never sends it anywhere."
         ]
       },
       {
@@ -163,7 +170,7 @@
       {
         "h": "When you share",
         "p": [
-          "If you share a card or a report, it goes to the app or person you choose."
+          "If you share your results or a report, they go to the app or person you choose."
         ]
       },
       {

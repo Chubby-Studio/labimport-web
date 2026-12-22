@@ -1,24 +1,37 @@
 {
   "language_label": "Limbă",
-  "home_link": "Acasă",
   "home_title": "Lab Import: analize de sânge din PDF în Sănătate",
   "home_description": "Lab Import citește PDF-ul analizelor tale pe iPhone sau iPad și adaugă rezultatele în aplicația Sănătate de la Apple. Fără cont, iar PDF-ul nu este încărcat nicăieri.",
   "home_h1": "Analizele tale din PDF, în Sănătate de la Apple",
-  "home_lede": "Alege PDF-ul primit de la laborator. Lab Import citește fiecare rezultat pe iPhone sau iPad, iar tu le adaugi în Sănătate.",
+  "home_lede": "Alege PDF-ul de la laborator. Lab Import citește rezultatele, tu le verifici și le adaugi în Sănătate.",
   "home_soon": "În curând pe iPhone și iPad",
   "home_store": "Descarcă din App Store",
-  "read_h": "Citește buletinul așa cum este tipărit",
-  "read_p": "O pagină sau douăzeci, digital sau scanat. Fiecare rezultat își păstrează valoarea, unitatea și intervalul și primește codul standard după care Sănătate recunoaște analiza.",
-  "check_h": "Întreabă când ceva nu se potrivește",
-  "check_p": "O virgulă pierdută sau o dată care poate fi din martie ori din aprilie nu se ghicesc. Vezi valoarea lângă rândul din buletin și tu decizi.",
-  "card_h": "Apoi ajung în Sănătate",
-  "card_p": "Rezultatele devin un card pe care îl adaugi în Sănătate. Dacă un rezultat trebuie lăsat deoparte, aplicația îți spune care și de ce.",
-  "private_h": "PDF-ul rămâne pe dispozitivul tău",
-  "private_p": "Nu există cont, iar buletinul nu este trimis către niciun server. iPhone-ul sau iPad-ul tău citește, verifică și creează cardul.",
-  "languages_h": "Buletine în 27 de limbi",
-  "languages_p": "Ai făcut analize în altă țară? Buletinul nu trebuie să fie în limba iPhone-ului tău.",
-  "price_h": "Primul buletin este gratuit",
-  "price_p": "După aceea plătești o singură dată și imporți câte vrei. Fără abonament și fără reclame.",
+  "nav_how": "Cum funcționează",
+  "nav_price": "Preț",
+  "flow_h": "Cum funcționează.",
+  "flow_p": "Trei pași, fără să scrii rezultatele de mână.",
+  "read_h": "Alege PDF-ul și aplicația găsește rezultatele",
+  "read_p": "Poate avea o pagină sau douăzeci și poate fi digital sau scanat. Aplicația găsește fiecare analiză și îi copiază valoarea, unitatea și intervalul de referință.",
+  "duo_p": "Pe iPhone Duo și iPad vezi buletinul și rezultatele unul lângă altul.",
+  "check_h": "Dacă o valoare pare greșită, te întreabă",
+  "check_p": "Un potasiu de 41 este probabil un 4,1 care și-a pierdut virgula. Aplicația îți arată acel rând din buletin, iar tu decizi dacă trebuie corectat.",
+  "card_h": "Adaugă rezultatele în Sănătate de la Apple",
+  "card_p": "Atinge butonul și se deschide Sănătate cu rezultatele gata de salvat. Dacă o analiză nu poate fi adăugată, aplicația îți spune care și de ce.",
+  "private_h": "PDF-ul nu este încărcat nicăieri.",
+  "private_p": "Lab Import îl citește pe iPhone-ul sau iPad-ul tău și nu ai nevoie de cont.",
+  "languages_h": "Citește buletine în 27 de limbi.",
+  "languages_p": "Dacă ți-ai făcut analizele în altă țară, le poți adăuga și pe acelea.",
+  "price_h": "Primul buletin este gratuit.",
+  "price_p": "Ca să adaugi mai multe, plătești o singură dată.",
+  "price_first": "Primul buletin",
+  "price_free": "Gratuit",
+  "price_free_p": "Citește-l, verifică-l și adaugă-l în Sănătate fără să plătești.",
+  "price_rest": "Buletine nelimitate",
+  "price_once": "O singură plată",
+  "price_once_p": "Plătești în aplicație și poți adăuga oricâte buletine vrei. Nu există abonament și nici reclame.",
+  "faq_h": "Întrebări.",
+  "faq_p": "Dacă a ta nu este aici, scrie-ne.",
+  "end_h": "Păstrează-ți analizele în Sănătate de la Apple",
   "ui": {
     "lab": "Laborator Exemplu",
     "person": "Maria Exemplu",
@@ -27,13 +40,7 @@
     "result": "Rezultat",
     "unit": "Unitate",
     "range": "Interval",
-    "section": "Biochimie",
-    "we_read": "Am citit",
-    "too_high": "Prea mare ca să fie credibil. Poate lipsește o virgulă.",
-    "looks_right": "Este corect",
-    "fix": "Corectează",
-    "card": "Analize",
-    "count": "{n} de rezultate"
+    "section": "Biochimie"
   },
   "guide_slug": "cum-adaugi-analizele-de-sange-in-sanatate-iphone",
   "guide": {
@@ -55,14 +62,14 @@
       {
         "h": "Dacă ai buletinul în PDF",
         "p": [
-          "Lab Import transformă PDF-ul într-un card pe care Sănătate îl acceptă, cu fiecare rezultat la locul lui."
+          "Lab Import citește PDF-ul și pregătește rezultatele ca să le poți adăuga în Sănătate."
         ],
         "steps": [
           "Descarcă PDF-ul de pe site-ul sau din e-mailul laboratorului și salvează-l în Fișiere.",
           "Deschide Lab Import și alege PDF-ul.",
           "Verifică valorile de care aplicația nu a fost sigură.",
-          "Confirmă numele și data nașterii, care apar pe card.",
-          "Adaugă cardul în Sănătate."
+          "Confirmă numele și data nașterii, pe care Sănătate le salvează împreună cu rezultatele.",
+          "Adaugă rezultatele în Sănătate."
         ]
       },
       {
@@ -99,7 +106,7 @@
       {
         "h": "Un rezultat este greșit sau lipsește",
         "p": [
-          "Corectează-l în aplicație înainte să adaugi cardul în Sănătate. Rezultatele fără cod standard nu pot apărea pe card, iar aplicația le enumeră.",
+          "Corectează-l în aplicație înainte să adaugi rezultatele în Sănătate. Unele analize nu pot fi adăugate în Sănătate, iar aplicația îți spune care.",
           "Dacă se repetă cu același laborator, spune-ne numele laboratorului și al analizei. Te rugăm să nu ne trimiți buletinul: nu avem nevoie de el și este privat."
         ]
       },
@@ -112,7 +119,7 @@
       {
         "h": "Îmi explică rezultatele?",
         "p": [
-          "Nu. Lab Import mută rezultatele din PDF în Sănătate. Pentru ce înseamnă ele, întreabă-ți medicul."
+          "Nu. Lab Import doar adaugă rezultatele în Sănătate. Pentru ce înseamnă ele, întreabă-ți medicul."
         ]
       }
     ]
@@ -138,13 +145,13 @@
       {
         "h": "Sănătate de la Apple",
         "p": [
-          "Rezultatele intră în Sănătate doar când adaugi cardul. De atunci le păstrează Sănătate, conform politicii de confidențialitate Apple: {apple}. Lab Import nu citește ce ai deja în Sănătate."
+          "Rezultatele intră în Sănătate doar când le adaugi tu. De atunci le păstrează Sănătate, conform politicii de confidențialitate Apple: {apple}. Lab Import nu citește ce ai deja în Sănătate."
         ]
       },
       {
-        "h": "Cheia care semnează cardul",
+        "h": "Cheia care îți semnează rezultatele",
         "p": [
-          "Sănătate acceptă doar carduri semnate. Aplicația creează cheia pe dispozitivul tău, o păstrează în portchei și nu o trimite niciodată nicăieri."
+          "Sănătate acceptă doar rezultate cu semnătură digitală, care arată că nimeni nu le-a modificat. Aplicația creează cheia pe dispozitivul tău, o păstrează în portchei și nu o trimite niciodată nicăieri."
         ]
       },
       {
@@ -163,7 +170,7 @@
       {
         "h": "Când partajezi",
         "p": [
-          "Dacă partajezi un card sau un buletin, el ajunge la aplicația sau persoana aleasă de tine."
+          "Dacă partajezi rezultatele sau un buletin, ele ajung la aplicația sau persoana aleasă de tine."
         ]
       },
       {

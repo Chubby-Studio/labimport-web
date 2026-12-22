@@ -1,24 +1,37 @@
 {
   "language_label": "Lingua",
-  "home_link": "Home",
   "home_title": "Lab Import: esami del sangue da PDF a Salute",
   "home_description": "Lab Import legge il PDF dei tuoi esami su iPhone o iPad e aggiunge i risultati ad Apple Salute. Senza account, e il PDF non viene mai caricato online.",
   "home_h1": "I tuoi esami in PDF, in Apple Salute",
-  "home_lede": "Scegli il PDF che ti ha dato il laboratorio. Lab Import legge ogni risultato sul tuo iPhone o iPad e tu li aggiungi a Salute.",
+  "home_lede": "Scegli il PDF del tuo laboratorio. Lab Import legge i risultati, tu li controlli e li aggiungi a Salute.",
   "home_soon": "Presto su iPhone e iPad",
   "home_store": "Scarica su App Store",
-  "read_h": "Legge il referto così com’è stampato",
-  "read_p": "Una pagina o venti, digitale o scansionato. Ogni risultato mantiene valore, unità e intervallo, e riceve il codice standard con cui Salute riconosce l’esame.",
-  "check_h": "Chiede quando qualcosa non torna",
-  "check_p": "Una virgola persa o una data che potrebbe essere di marzo o di aprile non si indovinano. Vedi il valore accanto a quella riga del referto e decidi tu.",
-  "card_h": "E poi va in Salute",
-  "card_p": "I risultati diventano una scheda che aggiungi a Salute. Se un risultato deve restare fuori, l’app ti dice quale e perché.",
-  "private_h": "Il PDF resta sul tuo dispositivo",
-  "private_p": "Non ci sono account e il referto non viene inviato a nessun server. È il tuo iPhone o iPad a leggere, controllare e creare la scheda.",
-  "languages_h": "Referti in 27 lingue",
-  "languages_p": "Hai fatto gli esami in un altro Paese? Il referto non deve essere nella lingua del tuo iPhone.",
-  "price_h": "Il primo referto è gratis",
-  "price_p": "Poi paghi una volta sola e ne importi quanti ne vuoi. Niente abbonamento e niente pubblicità.",
+  "nav_how": "Come funziona",
+  "nav_price": "Prezzo",
+  "flow_h": "Come funziona.",
+  "flow_p": "Tre passaggi, senza scrivere i risultati a mano.",
+  "read_h": "Scegli il PDF e l’app trova i risultati",
+  "read_p": "Può avere una pagina o venti, ed essere digitale o scansionato. L’app trova ogni esame e ne copia il valore, l’unità e l’intervallo di riferimento.",
+  "duo_p": "Su iPhone Duo e iPad vedi il referto e i risultati uno accanto all’altro.",
+  "check_h": "Se un valore sembra sbagliato, te lo chiede",
+  "check_p": "Un potassio a 41 è probabilmente un 4,1 che ha perso la virgola. L’app ti mostra quella riga del referto e decidi tu se correggerla.",
+  "card_h": "Aggiungi i risultati ad Apple Salute",
+  "card_p": "Tocca il pulsante e si apre Salute con i risultati pronti da salvare. Se un esame non si può aggiungere, l’app ti dice quale e perché.",
+  "private_h": "Il PDF non viene caricato da nessuna parte.",
+  "private_p": "Lab Import lo legge sul tuo iPhone o iPad, e non ti serve un account.",
+  "languages_h": "Legge referti in 27 lingue.",
+  "languages_p": "Se hai fatto gli esami in un altro paese, puoi aggiungere anche quelli.",
+  "price_h": "Il primo referto è gratis.",
+  "price_p": "Per aggiungerne altri, paghi una volta sola.",
+  "price_first": "Primo referto",
+  "price_free": "Gratis",
+  "price_free_p": "Leggilo, controllalo e aggiungilo a Salute senza pagare.",
+  "price_rest": "Referti illimitati",
+  "price_once": "Un solo pagamento",
+  "price_once_p": "Paghi nell’app e puoi aggiungere tutti i referti che vuoi. Non ci sono abbonamenti né pubblicità.",
+  "faq_h": "Domande.",
+  "faq_p": "Se la tua non è qui, scrivici.",
+  "end_h": "Conserva i tuoi esami in Apple Salute",
   "ui": {
     "lab": "Laboratorio Esempio",
     "person": "Maria Esempio",
@@ -27,13 +40,7 @@
     "result": "Risultato",
     "unit": "Unità",
     "range": "Intervallo",
-    "section": "Biochimica",
-    "we_read": "Abbiamo letto",
-    "too_high": "Troppo alto per essere credibile. Forse manca una virgola.",
-    "looks_right": "È giusto",
-    "fix": "Correggi",
-    "card": "Esami",
-    "count": "{n} risultati"
+    "section": "Biochimica"
   },
   "guide_slug": "aggiungere-analisi-del-sangue-a-salute-iphone",
   "guide": {
@@ -55,14 +62,14 @@
       {
         "h": "Se hai il referto in PDF",
         "p": [
-          "Lab Import trasforma il PDF in una scheda che Salute accetta, con ogni risultato al suo posto."
+          "Lab Import legge il PDF e prepara i risultati perché tu possa aggiungerli a Salute."
         ],
         "steps": [
           "Scarica il PDF dal sito o dall’e-mail del laboratorio e salvalo in File.",
           "Apri Lab Import e scegli il PDF.",
           "Controlla i valori di cui l’app non era sicura.",
-          "Conferma il tuo nome e la data di nascita, che compaiono sulla scheda.",
-          "Aggiungi la scheda a Salute."
+          "Conferma il tuo nome e la data di nascita, che Salute salva insieme ai risultati.",
+          "Aggiungi i risultati a Salute."
         ]
       },
       {
@@ -99,7 +106,7 @@
       {
         "h": "Un risultato è sbagliato o manca",
         "p": [
-          "Correggilo nell’app prima di aggiungere la scheda a Salute. I risultati senza codice standard non possono stare sulla scheda, e l’app li elenca.",
+          "Correggilo nell’app prima di aggiungere i risultati a Salute. Alcuni esami non si possono aggiungere a Salute, e l’app ti dice quali.",
           "Se succede di nuovo con lo stesso laboratorio, dicci il nome del laboratorio e dell’esame. Non mandarci il referto, per favore: non ci serve ed è privato."
         ]
       },
@@ -112,7 +119,7 @@
       {
         "h": "Spiega i miei risultati?",
         "p": [
-          "No. Lab Import porta i risultati dal PDF a Salute. Per sapere che cosa significano, chiedi al tuo medico."
+          "No. Lab Import si limita ad aggiungere i risultati a Salute. Per sapere che cosa significano, chiedi al tuo medico."
         ]
       }
     ]
@@ -138,13 +145,13 @@
       {
         "h": "Apple Salute",
         "p": [
-          "I risultati entrano in Salute solo quando aggiungi la scheda. Da quel momento li conserva Salute, secondo l’informativa sulla privacy di Apple: {apple}. Lab Import non legge ciò che hai già in Salute."
+          "I risultati entrano in Salute solo quando li aggiungi tu. Da quel momento li conserva Salute, secondo l’informativa sulla privacy di Apple: {apple}. Lab Import non legge ciò che hai già in Salute."
         ]
       },
       {
-        "h": "La chiave che firma la scheda",
+        "h": "La chiave che firma i tuoi risultati",
         "p": [
-          "Salute accetta solo schede firmate. L’app crea la chiave sul tuo dispositivo, la conserva nel portachiavi e non la invia mai da nessuna parte."
+          "Salute accetta solo risultati con una firma digitale, che dimostra che nessuno li ha modificati. L’app crea la chiave sul tuo dispositivo, la conserva nel portachiavi e non la invia mai da nessuna parte."
         ]
       },
       {
@@ -163,7 +170,7 @@
       {
         "h": "Quando condividi",
         "p": [
-          "Se condividi una scheda o un referto, va all’app o alla persona che scegli."
+          "Se condividi i tuoi risultati o un referto, vanno all’app o alla persona che scegli."
         ]
       },
       {

@@ -1,0 +1,36 @@
+---
+// The backdrop of the app: black at the top, blue, then a white horizon, with rows of dots that wave.
+---
+<canvas class="horizon" aria-hidden="true"></canvas>
+<script>
+  const STEP = 11;
+
+  function draw(canvas: HTMLCanvasElement) {
+    const { clientWidth: width, clientHeight: height } = canvas;
+    const context = canvas.getContext("2d");
+    if (!context || !width) return;
+    const ratio = Math.min(devicePixelRatio, 2);
+    canvas.width = width * ratio;
+    canvas.height = height * ratio;
+    context.scale(ratio, ratio);
+    context.fillStyle = "#ffffff";
+    // The size and the centre of the ellipse, as parts of the canvas.
+    const style = getComputedStyle(canvas);
+    const [reach, rise, sink] = ["--reach", "--rise", "--sink"].map((name) => parseFloat(style.getPropertyValue(name)) / 100);
+    // The same ellipse as the gradient in style.css: the dots only show on its blue ring.
+    for (let y = 0, line = 0; y < height; y += STEP, line++) {
+      for (let x = Math.sin(line * 0.35) * 4; x < width; x += STEP) {
+        const distance = Math.hypot((x - width / 2) / (width * reach), (y - height * sink) / (height * rise));
+        const strength = 1 - Math.abs(distance - 0.74) / 0.24;
+        if (strength <= 0) continue;
+        context.globalAlpha = strength * 0.6;
+        context.beginPath();
+        context.arc(x, y, 0.85, 0, 7);
+        context.fill();
+      }
+    }
+  }
+
+  const observer = new ResizeObserver((entries) => entries.forEach(({ target }) => draw(target as HTMLCanvasElement)));
+  document.querySelectorAll<HTMLCanvasElement>("canvas.horizon").forEach((canvas) => observer.observe(canvas));
+</script>

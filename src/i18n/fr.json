@@ -1,24 +1,37 @@
 {
   "language_label": "Langue",
-  "home_link": "Accueil",
   "home_title": "Lab Import : analyses de sang en PDF vers Santé",
   "home_description": "Lab Import lit le PDF de vos analyses sur votre iPhone ou iPad et ajoute les résultats à l’app Santé d’Apple. Sans compte, et le PDF n’est jamais envoyé en ligne.",
   "home_h1": "Vos analyses en PDF dans l’app Santé d’Apple",
-  "home_lede": "Choisissez le PDF remis par votre laboratoire. Lab Import lit chaque résultat sur votre iPhone ou iPad, et vous les ajoutez à Santé.",
+  "home_lede": "Choisissez le PDF de votre laboratoire. Lab Import lit les résultats, vous les vérifiez et vous les ajoutez à Santé.",
   "home_soon": "Bientôt sur iPhone et iPad",
   "home_store": "Télécharger dans l’App Store",
-  "read_h": "Il lit le compte rendu tel qu’il est imprimé",
-  "read_p": "Une page ou vingt, numérique ou scannée. Chaque résultat garde sa valeur, son unité et son intervalle, et reçoit le code standard qui permet à Santé de reconnaître l’analyse.",
-  "check_h": "Il demande quand quelque chose cloche",
-  "check_p": "Une virgule perdue ou une date qui pourrait être en mars ou en avril ne se devine pas. Vous voyez la valeur à côté de la ligne du compte rendu, et vous décidez.",
-  "card_h": "Et ensuite, dans Santé",
-  "card_p": "Les résultats deviennent une carte que vous ajoutez à Santé. Si un résultat doit être laissé de côté, l’app vous dit lequel et pourquoi.",
-  "private_h": "Le PDF reste sur votre appareil",
-  "private_p": "Il n’y a pas de compte, et votre compte rendu n’est envoyé à aucun serveur. C’est votre iPhone ou iPad qui lit, vérifie et crée la carte.",
-  "languages_h": "Des comptes rendus en 27 langues",
-  "languages_p": "Une prise de sang faite à l’étranger ? Le compte rendu n’a pas besoin d’être dans la langue de votre iPhone.",
-  "price_h": "Le premier compte rendu est gratuit",
-  "price_p": "Ensuite, vous payez une seule fois et vous en importez autant que vous voulez. Sans abonnement et sans publicité.",
+  "nav_how": "Comment ça marche",
+  "nav_price": "Prix",
+  "flow_h": "Comment ça marche.",
+  "flow_p": "Trois étapes, sans saisir les résultats à la main.",
+  "read_h": "Choisissez le PDF et l’app trouve les résultats",
+  "read_p": "Il peut avoir une page ou vingt, être numérique ou scanné. L’app trouve chaque analyse et copie sa valeur, son unité et son intervalle de référence.",
+  "duo_p": "Sur l’iPhone Duo et l’iPad, vous voyez le compte rendu et les résultats côte à côte.",
+  "check_h": "Si une valeur semble fausse, elle vous pose la question",
+  "check_p": "Un potassium à 41 est probablement un 4,1 qui a perdu sa virgule. L’app vous montre cette ligne du compte rendu et vous décidez s’il faut la corriger.",
+  "card_h": "Ajoutez les résultats à l’app Santé d’Apple",
+  "card_p": "Touchez le bouton et Santé s’ouvre avec les résultats prêts à être enregistrés. Si une analyse ne peut pas être ajoutée, l’app vous dit laquelle et pourquoi.",
+  "private_h": "Le PDF n’est envoyé nulle part.",
+  "private_p": "Lab Import le lit sur votre iPhone ou votre iPad, et vous n’avez pas besoin de compte.",
+  "languages_h": "L’app lit les comptes rendus en 27 langues.",
+  "languages_p": "Si vous avez fait une prise de sang dans un autre pays, vous pouvez l’ajouter aussi.",
+  "price_h": "Le premier compte rendu est gratuit.",
+  "price_p": "Pour en ajouter d’autres, vous payez une seule fois.",
+  "price_first": "Premier compte rendu",
+  "price_free": "Gratuit",
+  "price_free_p": "Lisez-le, vérifiez-le et ajoutez-le à Santé sans payer.",
+  "price_rest": "Comptes rendus illimités",
+  "price_once": "Un seul paiement",
+  "price_once_p": "Vous payez dans l’app et vous pouvez ajouter tous les comptes rendus que vous voulez. Il n’y a ni abonnement ni publicité.",
+  "faq_h": "Questions.",
+  "faq_p": "Si la vôtre n’est pas ici, écrivez-nous.",
+  "end_h": "Gardez vos analyses dans l’app Santé d’Apple",
   "ui": {
     "lab": "Laboratoire Exemple",
     "person": "Marie Exemple",
@@ -27,13 +40,7 @@
     "result": "Résultat",
     "unit": "Unité",
     "range": "Intervalle",
-    "section": "Biochimie",
-    "we_read": "Nous avons lu",
-    "too_high": "Trop élevé pour être crédible. Il manque peut-être une virgule.",
-    "looks_right": "C’est correct",
-    "fix": "Corriger",
-    "card": "Analyses",
-    "count": "{n} résultats"
+    "section": "Biochimie"
   },
   "guide_slug": "ajouter-prise-de-sang-dans-sante-iphone",
   "guide": {
@@ -55,14 +62,14 @@
       {
         "h": "Si vous avez le compte rendu en PDF",
         "p": [
-          "Lab Import transforme le PDF en une carte que Santé accepte, avec chaque résultat à sa place."
+          "Lab Import lit le PDF et prépare les résultats pour que vous puissiez les ajouter à Santé."
         ],
         "steps": [
           "Téléchargez le PDF depuis le site ou l’e-mail de votre laboratoire et enregistrez-le dans Fichiers.",
           "Ouvrez Lab Import et choisissez le PDF.",
           "Vérifiez les valeurs dont l’app n’était pas sûre.",
-          "Confirmez votre nom et votre date de naissance, qui figurent sur la carte.",
-          "Ajoutez la carte à Santé."
+          "Confirmez votre nom et votre date de naissance, que Santé enregistre avec les résultats.",
+          "Ajoutez les résultats à Santé."
         ]
       },
       {
@@ -99,7 +106,7 @@
       {
         "h": "Un résultat est faux ou manque",
         "p": [
-          "Corrigez-le dans l’app avant d’ajouter la carte à Santé. Les résultats sans code standard ne peuvent pas figurer sur la carte, et l’app en donne la liste.",
+          "Corrigez-le dans l’app avant d’ajouter les résultats à Santé. Certaines analyses ne peuvent pas être ajoutées à Santé, et l’app vous dit lesquelles.",
           "Si cela se reproduit avec le même laboratoire, indiquez-nous son nom et celui de l’analyse. Merci de ne pas nous envoyer votre compte rendu : nous n’en avons pas besoin et il est privé."
         ]
       },
@@ -112,7 +119,7 @@
       {
         "h": "Explique-t-il mes résultats ?",
         "p": [
-          "Non. Lab Import transfère les résultats du PDF vers Santé. Pour savoir ce qu’ils signifient, demandez à votre médecin."
+          "Non. Lab Import ne fait qu’ajouter les résultats à Santé. Pour savoir ce qu’ils signifient, demandez à votre médecin."
         ]
       }
     ]
@@ -138,13 +145,13 @@
       {
         "h": "Santé d’Apple",
         "p": [
-          "Les résultats n’entrent dans Santé que lorsque vous ajoutez la carte. Santé les conserve ensuite selon la politique de confidentialité d’Apple : {apple}. Lab Import ne lit pas ce que Santé contient déjà."
+          "Les résultats n’entrent dans Santé que lorsque vous les ajoutez. Santé les conserve ensuite selon la politique de confidentialité d’Apple : {apple}. Lab Import ne lit pas ce que Santé contient déjà."
         ]
       },
       {
-        "h": "La clé qui signe la carte",
+        "h": "La clé qui signe vos résultats",
         "p": [
-          "Santé n’accepte que les cartes signées. L’app crée la clé sur votre appareil, la garde dans le trousseau et ne l’envoie jamais nulle part."
+          "Santé n’accepte que les résultats munis d’une signature numérique, qui montre que personne ne les a modifiés. L’app crée la clé sur votre appareil, la garde dans le trousseau et ne l’envoie jamais nulle part."
         ]
       },
       {
@@ -163,7 +170,7 @@
       {
         "h": "Quand vous partagez",
         "p": [
-          "Si vous partagez une carte ou un compte rendu, il va à l’app ou à la personne que vous choisissez."
+          "Si vous partagez vos résultats ou un compte rendu, ils vont à l’app ou à la personne que vous choisissez."
         ]
       },
       {

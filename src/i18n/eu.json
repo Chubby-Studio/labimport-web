@@ -1,24 +1,37 @@
 {
   "language_label": "Hizkuntza",
-  "home_link": "Hasiera",
   "home_title": "Lab Import: odol-analisiak PDFtik Salud aplikaziora",
   "home_description": "Lab Import aplikazioak zure analisiaren PDFa iPhonean edo iPadean irakurtzen du, eta emaitzak Appleren Salud aplikaziora gehitzen ditu. Konturik gabe eta PDFa inora igo gabe.",
   "home_h1": "Zure analisiaren PDFa, Appleren Salud aplikazioan",
-  "home_lede": "Aukeratu laborategiak emandako PDFa. Lab Importek emaitza guztiak iPhonean edo iPadean irakurtzen ditu, eta zuk Salud aplikaziora gehitzen dituzu.",
+  "home_lede": "Aukeratu zure laborategiko PDFa. Lab Importek emaitzak irakurtzen ditu, eta zuk berrikusi eta Salud aplikaziora gehitzen dituzu.",
   "home_soon": "Laster iPhonean eta iPadean",
   "home_store": "Deskargatu App Storen",
-  "read_h": "Txostena inprimatuta dagoen bezala irakurtzen du",
-  "read_p": "Orrialde bat edo hogei, digitala edo eskaneatua. Emaitza bakoitzak bere balioa, unitatea eta tartea gordetzen ditu, eta Salud aplikazioak proba ezagutzeko erabiltzen duen kode estandarra jasotzen du.",
-  "check_h": "Zerbait arraroa denean, galdetu egiten du",
-  "check_p": "Galdutako koma bat edo martxokoa nahiz apirilekoa izan daitekeen data bat ez dira asmatzen. Balioa txosteneko lerro horren ondoan ikusten duzu, eta zuk erabakitzen duzu.",
-  "card_h": "Eta hortik, Salud aplikaziora",
-  "card_p": "Emaitzak Salud aplikaziora gehitzen duzun txartel bihurtzen dira. Emaitzaren bat kanpoan geratu behar bada, aplikazioak zein den eta zergatik esaten dizu.",
-  "private_h": "PDFa ez da zure gailutik ateratzen",
-  "private_p": "Ez dago konturik, eta txostena ez da inongo zerbitzarira bidaltzen. iPhoneak edo iPadak irakurtzen du txostena, egiaztatzen du eta txartela sortzen du.",
-  "languages_h": "Txostenak 27 hizkuntzatan",
-  "languages_p": "Beste herrialde batean egin zenuen analisia? Txostenak ez du zertan iPhonearen hizkuntzan egon.",
-  "price_h": "Lehen txostena doakoa da",
-  "price_p": "Gero behin bakarrik ordaintzen duzu, eta nahi adina inportatzen dituzu. Harpidetzarik eta iragarkirik gabe.",
+  "nav_how": "Nola dabilen",
+  "nav_price": "Prezioa",
+  "flow_h": "Nola dabilen.",
+  "flow_p": "Hiru urrats, emaitzak eskuz idatzi gabe.",
+  "read_h": "Aukeratu PDFa, eta aplikazioak emaitzak aurkituko ditu",
+  "read_p": "Orri bat edo hogei izan ditzake, eta digitala edo eskaneatua izan daiteke. Aplikazioak proba bakoitza bilatzen du, eta haren balioa, unitatea eta erreferentzia-tartea kopiatzen ditu.",
+  "duo_p": "iPhone Duon eta iPadean, txostena eta emaitzak elkarren ondoan ikusten dituzu.",
+  "check_h": "Balio batek okerra dirudienean, galdetu egiten dizu",
+  "check_p": "41eko potasioa ziurrenik koma galdu duen 4,1 bat da. Aplikazioak txosteneko lerro hori erakusten dizu, eta zuk erabakitzen duzu zuzendu behar den ala ez.",
+  "card_h": "Gehitu emaitzak Appleren Salud aplikaziora",
+  "card_p": "Sakatu botoia, eta Salud aplikazioa irekiko da, emaitzak gordetzeko prest dituela. Probaren bat ezin bada gehitu, aplikazioak zein den eta zergatik esango dizu.",
+  "private_h": "PDFa ez da inora igotzen.",
+  "private_p": "Lab Importek zure iPhonean edo iPadean irakurtzen du, eta ez duzu konturik behar.",
+  "languages_h": "27 hizkuntzatako txostenak irakurtzen ditu.",
+  "languages_p": "Beste herrialde batean analisi bat egin bazenuen, hura ere gehi dezakezu.",
+  "price_h": "Lehen txostena doakoa da.",
+  "price_p": "Gehiago gehitzeko, behin bakarrik ordaintzen duzu.",
+  "price_first": "Lehen txostena",
+  "price_free": "Doan",
+  "price_free_p": "Irakurri, berrikusi eta gehitu Salud aplikaziora ordaindu gabe.",
+  "price_rest": "Mugarik gabeko txostenak",
+  "price_once": "Ordainketa bakarra",
+  "price_once_p": "Aplikazioan ordaintzen duzu, eta nahi adina txosten gehi ditzakezu. Ez dago harpidetzarik, ezta iragarkirik ere.",
+  "faq_h": "Galderak.",
+  "faq_p": "Zurea hemen ez badago, idatzi iezaguzu.",
+  "end_h": "Gorde zure analisiak Appleren Salud aplikazioan",
   "ui": {
     "lab": "Adibide Laborategia",
     "person": "Maria Adibide",
@@ -27,13 +40,7 @@
     "result": "Emaitza",
     "unit": "Unitatea",
     "range": "Tartea",
-    "section": "Biokimika",
-    "we_read": "Irakurri duguna",
-    "too_high": "Altuegia da sinesgarria izateko. Agian koma bat falta da.",
-    "looks_right": "Ondo dago",
-    "fix": "Zuzendu",
-    "card": "Analisia",
-    "count": "{n} emaitza"
+    "section": "Biokimika"
   },
   "guide_slug": "gehitu-odol-analisia-iphoneko-salud-aplikaziora",
   "guide": {
@@ -55,14 +62,14 @@
       {
         "h": "Txostena PDFan baduzu",
         "p": [
-          "Lab Importek PDFa Salud aplikazioak onartzen duen txartel bihurtzen du, emaitza bakoitza bere lekuan jarrita."
+          "Lab Importek PDFa irakurtzen du eta emaitzak prestatzen ditu, zuk Salud aplikaziora gehitzeko."
         ],
         "steps": [
           "Deskargatu PDFa laborategiaren webgunetik edo mezutik, eta gorde Fitxategiak (Archivos) aplikazioan.",
           "Ireki Lab Import eta aukeratu PDFa.",
           "Berrikusi aplikazioak ziurtasunez irakurri ez dituen balioak.",
-          "Berretsi zure izena eta jaioteguna, txartelean agertzen baitira.",
-          "Gehitu txartela Salud aplikaziora."
+          "Berretsi zure izena eta jaioteguna, Salud aplikazioak emaitzekin batera gordetzen baititu.",
+          "Gehitu emaitzak Salud aplikaziora."
         ]
       },
       {
@@ -99,7 +106,7 @@
       {
         "h": "Emaitza bat gaizki dago edo falta da",
         "p": [
-          "Zuzendu aplikazioan txartela Salud aplikaziora gehitu aurretik. Kode estandarrik gabeko emaitzak ezin dira txartelean joan, eta aplikazioak zerrendatu egiten dizkizu.",
+          "Zuzendu aplikazioan emaitzak Salud aplikaziora gehitu aurretik. Proba batzuk ezin dira Salud aplikaziora gehitu, eta aplikazioak zein diren esaten dizu.",
           "Laborategi berarekin berriro gertatzen bada, esaguzu laborategiaren eta probaren izena. Ez bidali zure txostena, mesedez: ez dugu behar, eta pribatua da."
         ]
       },
@@ -112,7 +119,7 @@
       {
         "h": "Nire emaitzak azaltzen ditu?",
         "p": [
-          "Ez. Lab Importek emaitzak PDFtik Salud aplikaziora eramaten ditu. Zer esan nahi duten jakiteko, galdetu zure medikuari."
+          "Ez. Lab Importek emaitzak Salud aplikaziora gehitu besterik ez du egiten. Zer esan nahi duten jakiteko, galdetu zure medikuari."
         ]
       }
     ]
@@ -138,13 +145,13 @@
       {
         "h": "Appleren Salud aplikazioa",
         "p": [
-          "Emaitzak txartela gehitzen duzunean bakarrik sartzen dira Salud aplikazioan. Hortik aurrera Salud aplikazioak gordetzen ditu, Appleren pribatutasun-politikaren arabera: {apple}. Lab Importek ez du irakurtzen Salud aplikazioan lehendik duzuna."
+          "Emaitzak zuk gehitzen dituzunean bakarrik sartzen dira Salud aplikazioan. Hortik aurrera Salud aplikazioak gordetzen ditu, Appleren pribatutasun-politikaren arabera: {apple}. Lab Importek ez du irakurtzen Salud aplikazioan lehendik duzuna."
         ]
       },
       {
-        "h": "Txartela sinatzen duen gakoa",
+        "h": "Zure emaitzak sinatzen dituen gakoa",
         "p": [
-          "Salud aplikazioak txartel sinatuak bakarrik onartzen ditu. Aplikazioak gakoa zure gailuan sortzen du, gako-sortan gordetzen du eta ez du inoiz inora bidaltzen."
+          "Salud aplikazioak sinadura digitala duten emaitzak bakarrik onartzen ditu, sinadurak erakusten baitu inork ez dituela aldatu. Aplikazioak gakoa zure gailuan sortzen du, gako-sortan gordetzen du eta ez du inoiz inora bidaltzen."
         ]
       },
       {
@@ -163,7 +170,7 @@
       {
         "h": "Partekatzen duzunean",
         "p": [
-          "Txartel bat edo txosten bat partekatzen baduzu, zuk aukeratutako aplikaziora edo pertsonarengana doa."
+          "Zure emaitzak edo txosten bat partekatzen baduzu, zuk aukeratutako aplikaziora edo pertsonarengana doaz."
         ]
       },
       {

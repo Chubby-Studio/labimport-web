@@ -1,24 +1,37 @@
 {
   "language_label": "Jazyk",
-  "home_link": "Domů",
   "home_title": "Lab Import: krevní testy z PDF do Zdraví",
   "home_description": "Lab Import přečte PDF s výsledky z laboratoře na vašem iPhonu nebo iPadu a přidá je do aplikace Zdraví od Applu. Bez účtu a bez nahrávání PDF na internet.",
   "home_h1": "Výsledky z laboratoře z PDF do Apple Zdraví",
-  "home_lede": "Vyberte PDF, které jste dostali z laboratoře. Lab Import přečte každý výsledek na vašem iPhonu nebo iPadu a vy je přidáte do Zdraví.",
+  "home_lede": "Vyberte PDF z laboratoře. Lab Import přečte výsledky, vy je zkontrolujete a přidáte do Zdraví.",
   "home_soon": "Již brzy pro iPhone a iPad",
   "home_store": "Stáhnout v App Storu",
-  "read_h": "Čte zprávu tak, jak je vytištěná",
-  "read_p": "Jedna strana, nebo dvacet, digitální, nebo naskenovaná. Každý výsledek si nechá hodnotu, jednotku i rozmezí a dostane standardní kód, podle kterého Zdraví vyšetření pozná.",
-  "check_h": "Zeptá se, když něco nesedí",
-  "check_p": "Ztracená desetinná čárka nebo datum, které může být v březnu i v dubnu, se nehádají. Vidíte hodnotu vedle daného řádku zprávy a rozhodnete vy.",
-  "card_h": "A pak do Zdraví",
-  "card_p": "Z výsledků vznikne karta, kterou přidáte do Zdraví. Pokud se některý výsledek musí vynechat, aplikace řekne který a proč.",
-  "private_h": "PDF zůstává ve vašem zařízení",
-  "private_p": "Není tu žádný účet a zpráva se neposílá na žádný server. Čtení, kontrolu i kartu zvládne váš iPhone nebo iPad.",
-  "languages_h": "Zprávy ve 27 jazycích",
-  "languages_p": "Byli jste na odběru v jiné zemi? Zpráva nemusí být v jazyce vašeho iPhonu.",
-  "price_h": "První zpráva je zdarma",
-  "price_p": "Potom zaplatíte jednou a importujete, kolik chcete. Bez předplatného a bez reklam.",
+  "nav_how": "Jak to funguje",
+  "nav_price": "Cena",
+  "flow_h": "Jak to funguje.",
+  "flow_p": "Tři kroky, bez ručního opisování výsledků.",
+  "read_h": "Vyberte PDF a aplikace najde výsledky",
+  "read_p": "Může mít jednu stránku nebo dvacet, být digitální nebo naskenované. Aplikace najde každé vyšetření a zkopíruje jeho hodnotu, jednotku a referenční rozmezí.",
+  "duo_p": "Na iPhonu Duo a iPadu vidíte zprávu a výsledky vedle sebe.",
+  "check_h": "Když hodnota vypadá jako chyba, zeptá se vás",
+  "check_p": "Draslík 41 je nejspíš 4,1, kterému chybí desetinná čárka. Aplikace vám ukáže daný řádek zprávy a vy rozhodnete, jestli ho opravit.",
+  "card_h": "Přidejte výsledky do Apple Zdraví",
+  "card_p": "Klepněte na tlačítko a otevře se Zdraví s výsledky připravenými k uložení. Pokud některé vyšetření přidat nejde, aplikace vám řekne které a proč.",
+  "private_h": "PDF se nikam nenahrává.",
+  "private_p": "Lab Import ho přečte na vašem iPhonu nebo iPadu a nepotřebujete žádný účet.",
+  "languages_h": "Čte zprávy ve 27 jazycích.",
+  "languages_p": "Pokud vám brali krev v jiné zemi, můžete přidat i tyto výsledky.",
+  "price_h": "První zpráva je zdarma.",
+  "price_p": "Za další zaplatíte jen jednou.",
+  "price_first": "První zpráva",
+  "price_free": "Zdarma",
+  "price_free_p": "Přečtěte ji, zkontrolujte a přidejte do Zdraví bez placení.",
+  "price_rest": "Neomezený počet zpráv",
+  "price_once": "Jedna platba",
+  "price_once_p": "Zaplatíte v aplikaci a můžete přidat tolik zpráv, kolik chcete. Bez předplatného a bez reklam.",
+  "faq_h": "Otázky.",
+  "faq_p": "Pokud tu vaše není, napište nám.",
+  "end_h": "Mějte výsledky z laboratoře v Apple Zdraví",
   "ui": {
     "lab": "Vzorová laboratoř",
     "person": "Marie Vzorová",
@@ -27,13 +40,7 @@
     "result": "Výsledek",
     "unit": "Jednotka",
     "range": "Rozmezí",
-    "section": "Biochemie",
-    "we_read": "Přečteno",
-    "too_high": "Příliš vysoká na to, aby byla věrohodná. Možná chybí desetinná čárka.",
-    "looks_right": "Je to správně",
-    "fix": "Opravit",
-    "card": "Výsledky",
-    "count": "Výsledky: {n}"
+    "section": "Biochemie"
   },
   "guide_slug": "jak-pridat-vysledky-krevnich-testu-do-zdravi-iphone",
   "guide": {
@@ -55,14 +62,14 @@
       {
         "h": "Když máte zprávu v PDF",
         "p": [
-          "Lab Import udělá z PDF kartu, kterou Zdraví přijme, s každým výsledkem na svém místě."
+          "Lab Import přečte PDF a připraví výsledky, abyste je mohli přidat do Zdraví."
         ],
         "steps": [
           "Stáhněte PDF z webu nebo e-mailu laboratoře a uložte ho do Souborů.",
           "Otevřete Lab Import a vyberte PDF.",
           "Zkontrolujte hodnoty, kterými si aplikace nebyla jistá.",
-          "Potvrďte své jméno a datum narození, které budou na kartě.",
-          "Přidejte kartu do Zdraví."
+          "Potvrďte své jméno a datum narození, které Zdraví uloží s výsledky.",
+          "Přidejte výsledky do Zdraví."
         ]
       },
       {
@@ -99,7 +106,7 @@
       {
         "h": "Výsledek je špatně nebo chybí",
         "p": [
-          "Opravte ho v aplikaci, než kartu přidáte do Zdraví. Výsledky bez standardního kódu na kartu nemohou a aplikace je vypíše.",
+          "Opravte ho v aplikaci, než výsledky přidáte do Zdraví. Některá vyšetření do Zdraví přidat nejde a aplikace vám řekne která.",
           "Pokud se to u stejné laboratoře opakuje, napište nám název laboratoře a vyšetření. Zprávu nám prosím neposílejte: nepotřebujeme ji a je soukromá."
         ]
       },
@@ -112,7 +119,7 @@
       {
         "h": "Vysvětlí mi výsledky?",
         "p": [
-          "Ne. Lab Import přenese výsledky z PDF do Zdraví. Na jejich význam se zeptejte lékaře."
+          "Ne. Lab Import jen přidá výsledky do Zdraví. Na jejich význam se zeptejte lékaře."
         ]
       }
     ]
@@ -138,13 +145,13 @@
       {
         "h": "Apple Zdraví",
         "p": [
-          "Výsledky se do Zdraví dostanou, až když přidáte kartu. Od té chvíle je uchovává Zdraví podle zásad ochrany soukromí společnosti Apple: {apple}. Lab Import nečte, co už ve Zdraví máte."
+          "Výsledky se do Zdraví dostanou, až když je přidáte. Od té chvíle je uchovává Zdraví podle zásad ochrany soukromí společnosti Apple: {apple}. Lab Import nečte, co už ve Zdraví máte."
         ]
       },
       {
-        "h": "Klíč, který kartu podepisuje",
+        "h": "Klíč, který podepisuje vaše výsledky",
         "p": [
-          "Zdraví přijímá jen podepsané karty. Aplikace vytvoří klíč ve vašem zařízení, uchovává ho v klíčence a nikdy ho nikam neposílá."
+          "Zdraví přijímá jen výsledky s digitálním podpisem, který dokazuje, že je nikdo nezměnil. Aplikace vytvoří klíč ve vašem zařízení, uchovává ho v klíčence a nikdy ho nikam neposílá."
         ]
       },
       {
@@ -163,7 +170,7 @@
       {
         "h": "Když sdílíte",
         "p": [
-          "Pokud sdílíte kartu nebo zprávu, dostane ji aplikace nebo osoba, kterou vyberete."
+          "Pokud sdílíte výsledky nebo zprávu, dostane je aplikace nebo osoba, kterou vyberete."
         ]
       },
       {

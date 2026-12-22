@@ -1,24 +1,37 @@
 {
   "language_label": "Nyelv",
-  "home_link": "Kezdőlap",
   "home_title": "Lab Import: vérkép PDF-ből az Egészségbe",
   "home_description": "A Lab Import az iPhone-odon vagy iPadeden olvassa be a laborlelet PDF-jét, és az eredményeket az Apple Egészség appba teszi. Fiók nélkül, a PDF feltöltése nélkül.",
   "home_h1": "Laborlelet PDF‑ből az Apple Egészség appba",
-  "home_lede": "Válaszd ki a labortól kapott PDF-et. A Lab Import minden eredményt az iPhone-odon vagy iPadeden olvas be, te pedig hozzáadod őket az Egészség apphoz.",
+  "home_lede": "Válaszd ki a labor PDF-jét. A Lab Import beolvassa az eredményeket, te pedig ellenőrzöd és hozzáadod őket az Egészség apphoz.",
   "home_soon": "Hamarosan iPhone-ra és iPadre",
   "home_store": "Letöltés az App Store-ból",
-  "read_h": "Úgy olvassa a leletet, ahogy ki van nyomtatva",
-  "read_p": "Egy oldal vagy húsz, digitális vagy szkennelt. Minden eredmény megőrzi az értékét, a mértékegységét és a tartományát, és megkapja azt a szabványos kódot, amelyről az Egészség felismeri a vizsgálatot.",
-  "check_h": "Kérdez, ha valami nem stimmel",
-  "check_p": "Az elveszett tizedesvesszőt vagy a dátumot, amely márciusi és áprilisi is lehet, nem találgatja. Az értéket a lelet adott sora mellett látod, és te döntesz.",
-  "card_h": "Aztán az Egészségbe kerül",
-  "card_p": "Az eredményekből egy kártya lesz, amelyet hozzáadsz az Egészség apphoz. Ha valamelyiknek ki kell maradnia, az app megmondja, melyik az és miért.",
-  "private_h": "A PDF az eszközödön marad",
-  "private_p": "Nincs fiók, és a leletet nem küldjük el semmilyen szerverre. Az iPhone-od vagy iPaded olvas, ellenőriz és készíti el a kártyát.",
-  "languages_h": "Leletek 27 nyelven",
-  "languages_p": "Külföldön vettek tőled vért? A leletnek nem kell az iPhone-od nyelvén lennie.",
-  "price_h": "Az első lelet ingyenes",
-  "price_p": "Utána egyszer fizetsz, és annyit importálsz, amennyit szeretnél. Nincs előfizetés és nincs reklám.",
+  "nav_how": "Így működik",
+  "nav_price": "Ár",
+  "flow_h": "Így működik.",
+  "flow_p": "Három lépés, az eredmények begépelése nélkül.",
+  "read_h": "Válaszd ki a PDF-et, és az app megtalálja az eredményeket",
+  "read_p": "Lehet egy- vagy húszoldalas, digitális vagy szkennelt. Az app megkeresi az összes vizsgálatot, és kimásolja az értéket, a mértékegységet és a referenciatartományt.",
+  "duo_p": "iPhone Duón és iPaden egymás mellett látod a leletet és az eredményeket.",
+  "check_h": "Ha egy érték hibásnak tűnik, megkérdez",
+  "check_p": "A 41-es kálium valószínűleg 4,1, amelyből eltűnt a tizedesvessző. Az app megmutatja a leletnek azt a sorát, és te döntöd el, hogy ki kell-e javítani.",
+  "card_h": "Add hozzá az eredményeket az Apple Egészség apphoz",
+  "card_p": "Koppints a gombra, és megnyílik az Egészség a mentésre kész eredményekkel. Ha egy vizsgálat nem adható hozzá, az app megmondja, melyik az és miért.",
+  "private_h": "A PDF-et sehová nem töltjük fel.",
+  "private_p": "A Lab Import az iPhone-odon vagy iPadeden olvassa be, és nincs szükséged fiókra.",
+  "languages_h": "27 nyelven olvas leleteket.",
+  "languages_p": "Ha egy másik országban vettek tőled vért, azt is hozzáadhatod.",
+  "price_h": "Az első lelet ingyenes.",
+  "price_p": "A továbbiakért egyszer fizetsz.",
+  "price_first": "Első lelet",
+  "price_free": "Ingyenes",
+  "price_free_p": "Olvasd be, ellenőrizd, és add hozzá az Egészség apphoz fizetés nélkül.",
+  "price_rest": "Korlátlan számú lelet",
+  "price_once": "Egyetlen fizetés",
+  "price_once_p": "Az appban fizetsz, és annyi leletet adhatsz hozzá, amennyit szeretnél. Nincs előfizetés és nincs reklám.",
+  "faq_h": "Kérdések.",
+  "faq_p": "Ha a tiéd nincs itt, írj nekünk.",
+  "end_h": "Tartsd a leleteidet az Apple Egészség appban",
   "ui": {
     "lab": "Minta Labor",
     "person": "Minta Mária",
@@ -27,13 +40,7 @@
     "result": "Eredmény",
     "unit": "Egység",
     "range": "Tartomány",
-    "section": "Klinikai kémia",
-    "we_read": "Ezt olvastuk",
-    "too_high": "Túl magas ahhoz, hogy hihető legyen. Lehet, hogy hiányzik egy tizedesvessző.",
-    "looks_right": "Így jó",
-    "fix": "Javítás",
-    "card": "Laborlelet",
-    "count": "{n} eredmény"
+    "section": "Klinikai kémia"
   },
   "guide_slug": "laboreredmenyek-hozzaadasa-az-egeszseg-apphoz-iphone",
   "guide": {
@@ -55,14 +62,14 @@
       {
         "h": "Ha a lelet megvan PDF-ben",
         "p": [
-          "A Lab Import a PDF-ből olyan kártyát készít, amelyet az Egészség elfogad, minden eredménnyel a helyén."
+          "A Lab Import beolvassa a PDF-et, és előkészíti az eredményeket, hogy hozzáadhasd őket az Egészség apphoz."
         ],
         "steps": [
           "Töltsd le a PDF-et a labor weboldaláról vagy e-mailjéből, és mentsd a Fájlok appba.",
           "Nyisd meg a Lab Importot, és válaszd ki a PDF-et.",
           "Ellenőrizd azokat az értékeket, amelyekben az app nem volt biztos.",
-          "Erősítsd meg a nevedet és a születési dátumodat, mert ezek rákerülnek a kártyára.",
-          "Add hozzá a kártyát az Egészség apphoz."
+          "Erősítsd meg a nevedet és a születési dátumodat, amelyeket az Egészség az eredményekkel együtt tárol.",
+          "Add hozzá az eredményeket az Egészség apphoz."
         ]
       },
       {
@@ -99,7 +106,7 @@
       {
         "h": "Egy eredmény hibás vagy hiányzik",
         "p": [
-          "Javítsd ki az appban, mielőtt a kártyát hozzáadod az Egészség apphoz. A szabványos kód nélküli eredmények nem kerülhetnek a kártyára, ezeket az app felsorolja.",
+          "Javítsd ki az appban, mielőtt az eredményeket hozzáadod az Egészség apphoz. Néhány vizsgálat nem adható hozzá az Egészséghez, és az app megmondja, melyek ezek.",
           "Ha ugyanannál a labornál újra előfordul, írd meg nekünk a labor és a vizsgálat nevét. A leletedet kérjük, ne küldd el: nincs rá szükségünk, és magánjellegű."
         ]
       },
@@ -112,7 +119,7 @@
       {
         "h": "Elmagyarázza az eredményeimet?",
         "p": [
-          "Nem. A Lab Import a PDF-ből az Egészségbe viszi az eredményeket. Hogy mit jelentenek, azt az orvosodtól kérdezd meg."
+          "Nem. A Lab Import csak hozzáadja az eredményeket az Egészség apphoz. Hogy mit jelentenek, azt az orvosodtól kérdezd meg."
         ]
       }
     ]
@@ -138,13 +145,13 @@
       {
         "h": "Apple Egészség",
         "p": [
-          "Az eredmények csak akkor kerülnek az Egészség appba, amikor hozzáadod a kártyát. Onnantól az Egészség tárolja őket az Apple adatvédelmi irányelvei szerint: {apple}. A Lab Import nem olvassa, ami már az Egészség appban van."
+          "Az eredmények csak akkor kerülnek az Egészség appba, amikor hozzáadod őket. Onnantól az Egészség tárolja őket az Apple adatvédelmi irányelvei szerint: {apple}. A Lab Import nem olvassa, ami már az Egészség appban van."
         ]
       },
       {
-        "h": "A kártyát aláíró kulcs",
+        "h": "Az eredményeidet aláíró kulcs",
         "p": [
-          "Az Egészség csak aláírt kártyát fogad el. Az app az eszközödön hozza létre a kulcsot, a kulcskarikán őrzi, és soha sehová nem küldi el."
+          "Az Egészség csak digitális aláírással ellátott eredményeket fogad el. Az aláírás mutatja, hogy senki nem változtatta meg őket. Az app az eszközödön hozza létre a kulcsot, a kulcskarikán őrzi, és soha sehová nem küldi el."
         ]
       },
       {
@@ -163,7 +170,7 @@
       {
         "h": "Amikor megosztasz",
         "p": [
-          "Ha megosztasz egy kártyát vagy leletet, az az általad választott apphoz vagy személyhez kerül."
+          "Ha megosztod az eredményeidet vagy egy leletet, azok az általad választott apphoz vagy személyhez kerülnek."
         ]
       },
       {
