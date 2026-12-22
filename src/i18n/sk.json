@@ -14,7 +14,7 @@
   "card_h": "A potom do Zdravia",
   "card_p": "Z výsledkov vznikne karta, ktorú pridáte do Zdravia. Ak sa niektorý výsledok musí vynechať, aplikácia povie ktorý a prečo.",
   "private_h": "PDF zostáva vo vašom zariadení",
-  "private_p": "Nie je tu žiadny účet ani server. Čítanie, kontrolu aj kartu zvládne váš iPhone alebo iPad.",
+  "private_p": "Nie je tu žiadny účet a správa sa neposiela na žiadny server. Čítanie, kontrolu aj kartu zvládne váš iPhone alebo iPad.",
   "languages_h": "Správy v 27 jazykoch",
   "languages_p": "Boli ste na odbere v inej krajine? Správa nemusí byť v jazyku vášho iPhonu.",
   "price_h": "Prvá správa je zadarmo",
@@ -121,12 +121,13 @@
   "privacy_summary": [
     "Bez účtu. Nepýtame si váš e-mail ani heslo.",
     "Bez nášho servera. Vaše správy sa čítajú vo vašom zariadení a nikdy sa k nám nedostanú.",
+    "Dve externé služby dostávajú údaje o nákupoch a o používaní aplikácie. Vaše správy ani výsledky nikdy nedostanú.",
     "Bez reklám a bez sledovania."
   ],
   "privacy": {
     "title": "Súkromie",
     "description": "Zásady ochrany súkromia Lab Import: bez účtu a bez nášho servera. Vaše správy sa čítajú na iPhone alebo iPade a nikdy sa k nám nedostanú.",
-    "intro": "Lab Import číta laboratórne správy, ktoré patria k vašim najsúkromnejším dokumentom. Preto sa všetko deje vo vašom zariadení.",
+    "intro": "Lab Import číta laboratórne správy, ktoré patria k vašim najsúkromnejším dokumentom. Preto sa čítajú vo vašom zariadení a nikdy sa k nám nedostanú.",
     "sections": [
       {
         "h": "Vaše správy",
@@ -149,7 +150,14 @@
       {
         "h": "Nákupy",
         "p": [
-          "Platbu zabezpečuje Apple. Vašu platobnú kartu ani platobné údaje nikdy nevidíme."
+          "Platbu zabezpečuje Apple. Vašu platobnú kartu ani platobné údaje nikdy nevidíme.",
+          "Aby aplikácia vedela, čo ste kúpili, používa RevenueCat. Táto služba dostáva potvrdenie o nákupe od Applu, typ zariadenia a jeho systém, čas posledného použitia aplikácie a náhodný identifikátor. Z pripojenia môže odvodiť vašu krajinu. Tieto údaje uchováva v Spojených štátoch: {revenuecat}. Nikdy jej neposielame vaše meno, správy ani výsledky."
+        ]
+      },
+      {
+        "h": "Ako sa aplikácia používa",
+        "p": [
+          "Na zlepšovanie aplikácie používame TelemetryDeck. Táto služba nám hovorí, čo sa v aplikácii deje, napríklad či sa import dokončil, spolu s časom, modelom zariadenia, systémom, verziou aplikácie a nastaveniami, ako sú jazyk, región a veľkosť textu. Vaše zariadenie svoj identifikátor pred odoslaním nevratne zašifruje, takže ani my, ani TelemetryDeck nevieme, kto ste. TelemetryDeck neukladá vašu IP adresu a údaje uchováva v Európskej únii: {telemetrydeck}. Nikdy jej neposielame vaše správy, výsledky, meno ani dátum narodenia."
         ]
       },
       {

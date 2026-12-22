@@ -14,7 +14,7 @@
   "card_h": "Ja sitten Terveyteen",
   "card_p": "Tuloksista tulee kortti, jonka lisäät Terveyteen. Jos jokin tulos on jätettävä pois, appi kertoo mikä ja miksi.",
   "private_h": "PDF pysyy laitteessasi",
-  "private_p": "Tiliä tai palvelinta ei ole. iPhonesi tai iPadisi lukee, tarkistaa ja luo kortin.",
+  "private_p": "Tiliä ei ole, eikä raporttia lähetetä millekään palvelimelle. iPhonesi tai iPadisi lukee, tarkistaa ja luo kortin.",
   "languages_h": "Tulokset 27 kielellä",
   "languages_p": "Kävitkö verikokeessa toisessa maassa? Tulosten ei tarvitse olla iPhonesi kielellä.",
   "price_h": "Ensimmäinen raportti on ilmainen",
@@ -121,12 +121,13 @@
   "privacy_summary": [
     "Ei tiliä. Emme kysy sähköpostiasi tai salasanaa.",
     "Ei omaa palvelinta. Raporttisi luetaan laitteessasi, eivätkä ne koskaan päädy meille.",
+    "Kaksi ulkopuolista palvelua saa tietoja ostoista ja sovelluksen käytöstä. Raporttejasi tai tuloksiasi ne eivät saa koskaan.",
     "Ei mainoksia eikä seurantaa."
   ],
   "privacy": {
     "title": "Tietosuoja",
     "description": "Lab Importin tietosuojakäytäntö: ei tiliä eikä omaa palvelinta. Laboratoriotuloksesi luetaan iPhonessa tai iPadissa, eivätkä ne koskaan päädy meille.",
-    "intro": "Lab Import lukee laboratoriotuloksia, jotka kuuluvat yksityisimpiin asiakirjoihisi. Siksi kaikki tapahtuu laitteessasi.",
+    "intro": "Lab Import lukee laboratoriotuloksia, jotka kuuluvat yksityisimpiin asiakirjoihisi. Siksi ne luetaan laitteessasi, eivätkä ne koskaan päädy meille.",
     "sections": [
       {
         "h": "Raporttisi",
@@ -149,7 +150,14 @@
       {
         "h": "Ostot",
         "p": [
-          "Apple hoitaa maksun. Emme koskaan näe maksukorttiasi tai maksutietojasi."
+          "Apple hoitaa maksun. Emme koskaan näe maksukorttiasi tai maksutietojasi.",
+          "Sovellus käyttää RevenueCatia tietääkseen, mitä olet ostanut. Palvelu saa Applen ostokuitin, laitteen tyypin ja järjestelmän, ajankohdan, jolloin käytit sovellusta viimeksi, ja satunnaisen tunnisteen. Se voi päätellä maasi yhteydestä. Se säilyttää tiedot Yhdysvalloissa: {revenuecat}. Emme koskaan lähetä sille nimeäsi, raporttejasi tai tuloksiasi."
+        ]
+      },
+      {
+        "h": "Miten sovellusta käytetään",
+        "p": [
+          "Käytämme TelemetryDeckiä sovelluksen parantamiseen. Se kertoo meille, mitä sovelluksessa tehdään, esimerkiksi valmistuiko tuonti, sekä kellonajan, laitteen mallin, järjestelmän, sovelluksen version ja asetuksia, kuten kielen, alueen ja tekstin koon. Laitteesi salaa tunnisteensa peruuttamattomasti ennen lähettämistä, joten me tai TelemetryDeck emme tiedä, kuka olet. TelemetryDeck ei tallenna IP-osoitettasi ja säilyttää tiedot Euroopan unionissa: {telemetrydeck}. Emme koskaan lähetä sille raporttejasi, tuloksiasi, nimeäsi tai syntymäaikaasi."
         ]
       },
       {

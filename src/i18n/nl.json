@@ -14,7 +14,7 @@
   "card_h": "En dan naar Gezondheid",
   "card_p": "De resultaten worden een kaart die je aan Gezondheid toevoegt. Moet er een resultaat afvallen, dan zegt de app welk en waarom.",
   "private_h": "De pdf blijft op je apparaat",
-  "private_p": "Er is geen account en geen server. Je iPhone of iPad leest, controleert en maakt de kaart.",
+  "private_p": "Er is geen account en je uitslag wordt naar geen enkele server gestuurd. Je iPhone of iPad leest, controleert en maakt de kaart.",
   "languages_h": "Uitslagen in 27 talen",
   "languages_p": "Bloed laten prikken in een ander land? De uitslag hoeft niet in de taal van je iPhone te zijn.",
   "price_h": "De eerste uitslag is gratis",
@@ -121,12 +121,13 @@
   "privacy_summary": [
     "Geen account. We vragen niet om je e-mailadres of een wachtwoord.",
     "Geen eigen server. Je uitslagen worden op je apparaat gelezen en bereiken ons nooit.",
+    "Twee externe diensten ontvangen gegevens over aankopen en over het gebruik van de app. Je uitslagen en resultaten ontvangen ze nooit.",
     "Geen reclame en geen tracking."
   ],
   "privacy": {
     "title": "Privacy",
     "description": "Privacybeleid van Lab Import: geen account en geen eigen server. Je labuitslagen worden op je iPhone of iPad gelezen en bereiken ons nooit.",
-    "intro": "Lab Import leest labuitslagen, en die horen bij je meest persoonlijke documenten. Daarom gebeurt alles op je apparaat.",
+    "intro": "Lab Import leest labuitslagen, en die horen bij je meest persoonlijke documenten. Daarom worden ze op je apparaat gelezen en bereiken ze ons nooit.",
     "sections": [
       {
         "h": "Je uitslagen",
@@ -149,7 +150,14 @@
       {
         "h": "Aankopen",
         "p": [
-          "Apple regelt de betaling. Wij zien je kaart en je betaalgegevens nooit."
+          "Apple regelt de betaling. Wij zien je kaart en je betaalgegevens nooit.",
+          "Om te weten wat je hebt gekocht, gebruikt de app RevenueCat. Die dienst ontvangt het aankoopbewijs van Apple, het type apparaat en het systeem, wanneer je de app voor het laatst hebt gebruikt en een willekeurige code. Uit de verbinding kan de dienst je land afleiden. De gegevens worden bewaard in de Verenigde Staten: {revenuecat}. We sturen nooit je naam, je uitslagen of je resultaten."
+        ]
+      },
+      {
+        "h": "Hoe de app wordt gebruikt",
+        "p": [
+          "Om de app te verbeteren gebruiken we TelemetryDeck. Die dienst vertelt ons wat er in de app gebeurt, bijvoorbeeld of een import is afgerond, samen met de tijd, het model van het apparaat, het systeem, de appversie en instellingen zoals taal, regio en tekstgrootte. Je apparaat versleutelt zijn identificatiecode onomkeerbaar voordat die wordt verstuurd, dus wij noch TelemetryDeck weten wie je bent. TelemetryDeck slaat je IP-adres niet op en bewaart de gegevens in de Europese Unie: {telemetrydeck}. We sturen nooit je uitslagen, je resultaten, je naam of je geboortedatum."
         ]
       },
       {

@@ -14,7 +14,7 @@
   "card_h": "E poi va in Salute",
   "card_p": "I risultati diventano una scheda che aggiungi a Salute. Se un risultato deve restare fuori, l’app ti dice quale e perché.",
   "private_h": "Il PDF resta sul tuo dispositivo",
-  "private_p": "Non ci sono account né server. È il tuo iPhone o iPad a leggere, controllare e creare la scheda.",
+  "private_p": "Non ci sono account e il referto non viene inviato a nessun server. È il tuo iPhone o iPad a leggere, controllare e creare la scheda.",
   "languages_h": "Referti in 27 lingue",
   "languages_p": "Hai fatto gli esami in un altro Paese? Il referto non deve essere nella lingua del tuo iPhone.",
   "price_h": "Il primo referto è gratis",
@@ -121,12 +121,13 @@
   "privacy_summary": [
     "Nessun account. Non chiediamo e-mail né password.",
     "Nessun server nostro. I tuoi referti vengono letti sul tuo dispositivo e non ci arrivano mai.",
+    "Due servizi esterni ricevono dati sugli acquisti e sull’uso dell’app. Non ricevono mai i tuoi referti né i tuoi risultati.",
     "Niente pubblicità e niente tracciamento."
   ],
   "privacy": {
     "title": "Privacy",
     "description": "Informativa sulla privacy di Lab Import: nessun account e nessun server nostro. I tuoi referti vengono letti su iPhone o iPad e non ci arrivano mai.",
-    "intro": "Lab Import legge referti di laboratorio, che sono tra i documenti più privati che hai. Per questo tutto avviene sul tuo dispositivo.",
+    "intro": "Lab Import legge referti di laboratorio, che sono tra i documenti più privati che hai. Per questo vengono letti sul tuo dispositivo e non ci arrivano mai.",
     "sections": [
       {
         "h": "I tuoi referti",
@@ -149,7 +150,14 @@
       {
         "h": "Acquisti",
         "p": [
-          "Apple gestisce il pagamento. Non vediamo mai la tua carta né i dati di pagamento."
+          "Apple gestisce il pagamento. Non vediamo mai la tua carta né i dati di pagamento.",
+          "Per sapere che cosa hai acquistato, l’app usa RevenueCat. Riceve la ricevuta d’acquisto di Apple, il tipo di dispositivo e il suo sistema, quando hai usato l’app l’ultima volta e un identificativo casuale. Può dedurre il tuo paese dalla connessione. Conserva questi dati negli Stati Uniti: {revenuecat}. Non gli inviamo mai il tuo nome, i tuoi referti né i tuoi risultati."
+        ]
+      },
+      {
+        "h": "Come viene usata l’app",
+        "p": [
+          "Per migliorare l’app usiamo TelemetryDeck. Ci dice che cosa si fa nell’app, per esempio se un’importazione è terminata, insieme all’ora, al modello del dispositivo, al sistema, alla versione dell’app e a impostazioni come lingua, regione e dimensione del testo. Il tuo dispositivo cifra il proprio identificativo in modo irreversibile prima di inviarlo, quindi né noi né TelemetryDeck sappiamo chi sei. TelemetryDeck non salva il tuo indirizzo IP e conserva i dati nell’Unione europea: {telemetrydeck}. Non gli inviamo mai i tuoi referti, i tuoi risultati, il tuo nome né la tua data di nascita."
         ]
       },
       {

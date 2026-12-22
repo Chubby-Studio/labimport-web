@@ -14,7 +14,7 @@
   "card_h": "Sedan in i Hälsa",
   "card_p": "Resultaten blir ett kort som du lägger till i Hälsa. Om något måste utelämnas säger appen vilket och varför.",
   "private_h": "PDF:en stannar på din enhet",
-  "private_p": "Det finns inget konto och ingen server. Din iPhone eller iPad läser, kontrollerar och skapar kortet.",
+  "private_p": "Det finns inget konto, och provsvaret skickas inte till någon server. Din iPhone eller iPad läser, kontrollerar och skapar kortet.",
   "languages_h": "Provsvar på 27 språk",
   "languages_p": "Tagit blodprov i ett annat land? Provsvaret behöver inte vara på samma språk som din iPhone.",
   "price_h": "Det första provsvaret är gratis",
@@ -121,12 +121,13 @@
   "privacy_summary": [
     "Inget konto. Vi ber inte om din e-post eller något lösenord.",
     "Ingen egen server. Dina provsvar läses på din enhet och når aldrig oss.",
+    "Två externa tjänster får uppgifter om köp och om hur appen används. De får aldrig dina provsvar eller resultat.",
     "Ingen reklam och ingen spårning."
   ],
   "privacy": {
     "title": "Integritet",
     "description": "Integritetspolicy för Lab Import: inget konto och ingen egen server. Dina provsvar läses på din iPhone eller iPad och når aldrig oss.",
-    "intro": "Lab Import läser provsvar, som hör till dina mest privata dokument. Därför sker allt på din enhet.",
+    "intro": "Lab Import läser provsvar, som hör till dina mest privata dokument. Därför läses de på din enhet och når aldrig oss.",
     "sections": [
       {
         "h": "Dina provsvar",
@@ -149,7 +150,14 @@
       {
         "h": "Köp",
         "p": [
-          "Apple sköter betalningen. Vi ser aldrig ditt betalkort eller dina betalningsuppgifter."
+          "Apple sköter betalningen. Vi ser aldrig ditt betalkort eller dina betalningsuppgifter.",
+          "För att veta vad du har köpt använder appen RevenueCat. Tjänsten får Apples köpkvitto, typen av enhet och dess system, när du senast använde appen och en slumpmässig identifierare. Den kan härleda ditt land från anslutningen. Uppgifterna lagras i USA: {revenuecat}. Vi skickar aldrig ditt namn, dina provsvar eller dina resultat dit."
+        ]
+      },
+      {
+        "h": "Hur appen används",
+        "p": [
+          "För att förbättra appen använder vi TelemetryDeck. Tjänsten berättar vad som görs i appen, till exempel om en import blev klar, tillsammans med tidpunkt, enhetsmodell, system, appversion och inställningar som språk, region och textstorlek. Din enhet krypterar sin identifierare oåterkalleligt innan den skickas, så varken vi eller TelemetryDeck vet vem du är. TelemetryDeck sparar inte din IP-adress och lagrar uppgifterna i Europeiska unionen: {telemetrydeck}. Vi skickar aldrig dina provsvar, dina resultat, ditt namn eller ditt födelsedatum dit."
         ]
       },
       {

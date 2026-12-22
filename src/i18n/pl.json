@@ -14,7 +14,7 @@
   "card_h": "A potem do aplikacji Zdrowie",
   "card_p": "Wyniki stają się kartą, którą dodajesz do aplikacji Zdrowie. Jeśli któryś trzeba pominąć, aplikacja powie, który i dlaczego.",
   "private_h": "PDF zostaje na Twoim urządzeniu",
-  "private_p": "Nie ma konta ani serwera. To Twój iPhone lub iPad odczytuje, sprawdza i tworzy kartę.",
+  "private_p": "Nie ma konta, a wyniki nie są wysyłane na żaden serwer. To Twój iPhone lub iPad odczytuje, sprawdza i tworzy kartę.",
   "languages_h": "Wyniki w 27 językach",
   "languages_p": "Badanie krwi w innym kraju? Dokument nie musi być w języku Twojego iPhone’a.",
   "price_h": "Pierwszy dokument jest za darmo",
@@ -121,12 +121,13 @@
   "privacy_summary": [
     "Bez konta. Nie prosimy o e-mail ani hasło.",
     "Bez naszego serwera. Twoje wyniki są odczytywane na Twoim urządzeniu i nigdy do nas nie trafiają.",
+    "Dwie zewnętrzne usługi otrzymują dane o zakupach i korzystaniu z aplikacji. Nigdy nie otrzymują Twoich wyników badań.",
     "Bez reklam i bez śledzenia."
   ],
   "privacy": {
     "title": "Prywatność",
     "description": "Polityka prywatności Lab Import: bez konta i bez naszego serwera. Twoje wyniki są odczytywane na iPhonie lub iPadzie i nigdy do nas nie trafiają.",
-    "intro": "Lab Import odczytuje wyniki badań, które należą do Twoich najbardziej prywatnych dokumentów. Dlatego wszystko dzieje się na Twoim urządzeniu.",
+    "intro": "Lab Import odczytuje wyniki badań, które należą do Twoich najbardziej prywatnych dokumentów. Dlatego są odczytywane na Twoim urządzeniu i nigdy do nas nie trafiają.",
     "sections": [
       {
         "h": "Twoje wyniki",
@@ -149,7 +150,14 @@
       {
         "h": "Zakupy",
         "p": [
-          "Płatność obsługuje Apple. Nigdy nie widzimy Twojej karty płatniczej ani danych płatności."
+          "Płatność obsługuje Apple. Nigdy nie widzimy Twojej karty płatniczej ani danych płatności.",
+          "Aby wiedzieć, co zostało kupione, aplikacja korzysta z RevenueCat. Usługa otrzymuje potwierdzenie zakupu od Apple, typ urządzenia i jego system, datę ostatniego użycia aplikacji oraz losowy identyfikator. Na podstawie połączenia może ustalić Twój kraj. Przechowuje te dane w Stanach Zjednoczonych: {revenuecat}. Nigdy nie wysyłamy jej Twojego imienia i nazwiska ani wyników badań."
+        ]
+      },
+      {
+        "h": "Jak używana jest aplikacja",
+        "p": [
+          "Aby ulepszać aplikację, korzystamy z TelemetryDeck. Usługa informuje nas, co dzieje się w aplikacji, na przykład czy import się zakończył, a także podaje godzinę, model urządzenia, system, wersję aplikacji oraz ustawienia takie jak język, region i rozmiar tekstu. Urządzenie nieodwracalnie szyfruje swój identyfikator przed wysłaniem, więc ani my, ani TelemetryDeck nie wiemy, kim jesteś. TelemetryDeck nie zapisuje Twojego adresu IP i przechowuje dane w Unii Europejskiej: {telemetrydeck}. Nigdy nie wysyłamy tam Twoich wyników badań, imienia i nazwiska ani daty urodzenia."
         ]
       },
       {

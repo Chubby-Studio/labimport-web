@@ -14,7 +14,7 @@
   "card_h": "I d’aquí, a Salut",
   "card_p": "Els resultats es converteixen en una targeta que afegeixes a Salut. Si algun n’ha de quedar fora, l’app et diu quin i per què.",
   "private_h": "El PDF no surt del teu dispositiu",
-  "private_p": "No hi ha compte ni servidor. L’iPhone o l’iPad llegeix l’informe, el comprova i crea la targeta.",
+  "private_p": "No hi ha compte i l’informe no s’envia a cap servidor. L’iPhone o l’iPad llegeix l’informe, el comprova i crea la targeta.",
   "languages_h": "Informes en 27 idiomes",
   "languages_p": "T’has fet una anàlisi en un altre país? L’informe no ha d’estar en l’idioma del teu iPhone.",
   "price_h": "El primer informe és gratuït",
@@ -121,12 +121,13 @@
   "privacy_summary": [
     "Sense compte. No et demanem el correu ni cap contrasenya.",
     "Sense servidor propi. Els teus informes es llegeixen al teu dispositiu i no ens arriben mai.",
+    "Dos serveis externs reben dades de les compres i de l’ús de l’app. No reben mai els teus informes ni els teus resultats.",
     "Sense anuncis i sense seguiment."
   ],
   "privacy": {
     "title": "Privacitat",
     "description": "Política de privacitat de Lab Import: sense compte i sense servidor propi. Les teves anàlisis es llegeixen a l’iPhone o l’iPad i no ens arriben mai.",
-    "intro": "Lab Import llegeix anàlisis, que són dels documents més privats que tens. Per això tot passa al teu dispositiu.",
+    "intro": "Lab Import llegeix anàlisis, que són dels documents més privats que tens. Per això es llegeixen al teu dispositiu i no ens arriben mai.",
     "sections": [
       {
         "h": "Els teus informes",
@@ -149,7 +150,14 @@
       {
         "h": "Compres",
         "p": [
-          "Apple gestiona el pagament. No veiem mai la teva targeta ni les dades de pagament."
+          "Apple gestiona el pagament. No veiem mai la teva targeta ni les dades de pagament.",
+          "Per saber què has comprat, l’app fa servir RevenueCat. Rep el rebut de compra d’Apple, el tipus de dispositiu i el seu sistema, quan vas fer servir l’app per última vegada i un identificador aleatori. Pot deduir el teu país per la connexió. Desa aquestes dades als Estats Units: {revenuecat}. No li enviem mai el teu nom, els teus informes ni els teus resultats."
+        ]
+      },
+      {
+        "h": "Com es fa servir l’app",
+        "p": [
+          "Per millorar l’app fem servir TelemetryDeck. Ens diu què s’hi fa, per exemple si una importació ha acabat, juntament amb l’hora, el model de dispositiu, el sistema, la versió de l’app i ajustos com l’idioma, la regió i la mida del text. El teu dispositiu xifra el seu identificador de manera irreversible abans d’enviar-lo, de manera que ni nosaltres ni TelemetryDeck sabem qui ets. TelemetryDeck no desa la teva adreça IP i conserva les dades a la Unió Europea: {telemetrydeck}. No li enviem mai els teus informes, els teus resultats, el teu nom ni la teva data de naixement."
         ]
       },
       {

@@ -14,7 +14,7 @@
   "card_h": "Og så ind i Sundhed",
   "card_p": "Resultaterne bliver til et kort, som du føjer til Sundhed. Hvis et resultat må udelades, siger appen hvilket og hvorfor.",
   "private_h": "PDF’en bliver på din enhed",
-  "private_p": "Der er ingen konto og ingen server. Din iPhone eller iPad læser, kontrollerer og laver kortet.",
+  "private_p": "Der er ingen konto, og prøvesvaret sendes ikke til nogen server. Din iPhone eller iPad læser, kontrollerer og laver kortet.",
   "languages_h": "Prøvesvar på 27 sprog",
   "languages_p": "Fået taget blodprøve i et andet land? Prøvesvaret behøver ikke være på samme sprog som din iPhone.",
   "price_h": "Det første prøvesvar er gratis",
@@ -121,12 +121,13 @@
   "privacy_summary": [
     "Ingen konto. Vi beder ikke om din mail eller en adgangskode.",
     "Ingen server hos os. Dine prøvesvar læses på din enhed og når aldrig frem til os.",
+    "To eksterne tjenester modtager data om køb og om brugen af appen. De modtager aldrig dine prøvesvar eller resultater.",
     "Ingen reklamer og ingen sporing."
   ],
   "privacy": {
     "title": "Privatliv",
     "description": "Privatlivspolitik for Lab Import: ingen konto og ingen server hos os. Dine prøvesvar læses på din iPhone eller iPad og når aldrig frem til os.",
-    "intro": "Lab Import læser prøvesvar, som hører til dine mest private dokumenter. Derfor sker alt på din enhed.",
+    "intro": "Lab Import læser prøvesvar, som hører til dine mest private dokumenter. Derfor læses de på din enhed og når aldrig frem til os.",
     "sections": [
       {
         "h": "Dine prøvesvar",
@@ -149,7 +150,14 @@
       {
         "h": "Køb",
         "p": [
-          "Apple står for betalingen. Vi ser aldrig dit betalingskort eller dine betalingsoplysninger."
+          "Apple står for betalingen. Vi ser aldrig dit betalingskort eller dine betalingsoplysninger.",
+          "For at vide, hvad du har købt, bruger appen RevenueCat. Tjenesten modtager Apples købskvittering, typen af enhed og dens system, hvornår du sidst brugte appen, og en tilfældig identifikator. Den kan udlede dit land af forbindelsen. Den opbevarer disse data i USA: {revenuecat}. Vi sender den aldrig dit navn, dine prøvesvar eller dine resultater."
+        ]
+      },
+      {
+        "h": "Hvordan appen bruges",
+        "p": [
+          "For at forbedre appen bruger vi TelemetryDeck. Tjenesten fortæller os, hvad der sker i appen, for eksempel om en import blev færdig, sammen med tidspunktet, enhedens model, systemet, appens version og indstillinger som sprog, område og tekststørrelse. Din enhed krypterer sin identifikator uigenkaldeligt, før den sendes, så hverken vi eller TelemetryDeck ved, hvem du er. TelemetryDeck gemmer ikke din IP-adresse og opbevarer dataene i Den Europæiske Union: {telemetrydeck}. Vi sender den aldrig dine prøvesvar, dine resultater, dit navn eller din fødselsdato."
         ]
       },
       {

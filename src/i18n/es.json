@@ -14,7 +14,7 @@
   "card_h": "Y de ahí, a Salud",
   "card_p": "Los resultados se convierten en una tarjeta que añades a Salud. Si alguno tiene que quedarse fuera, la app te dice cuál y por qué.",
   "private_h": "El PDF no sale de tu dispositivo",
-  "private_p": "No hay cuenta ni servidor. Tu iPhone o tu iPad lee el informe, lo comprueba y crea la tarjeta.",
+  "private_p": "No hay cuenta y el informe no se envía a ningún servidor. Tu iPhone o tu iPad lee el informe, lo comprueba y crea la tarjeta.",
   "languages_h": "Informes en 27 idiomas",
   "languages_p": "¿Te hiciste un análisis en otro país? El informe no tiene que estar en el idioma de tu iPhone.",
   "price_h": "El primer informe es gratis",
@@ -121,12 +121,13 @@
   "privacy_summary": [
     "Sin cuenta. No te pedimos el correo ni una contraseña.",
     "Sin servidor propio. Tus informes se leen en tu dispositivo y nunca nos llegan.",
+    "Dos servicios externos reciben datos de las compras y del uso de la app. Nunca reciben tus informes ni tus resultados.",
     "Sin anuncios y sin seguimiento."
   ],
   "privacy": {
     "title": "Privacidad",
     "description": "Política de privacidad de Lab Import: sin cuenta y sin servidor propio. Tus analíticas se leen en tu iPhone o iPad y nunca nos llegan.",
-    "intro": "Lab Import lee analíticas, que están entre los documentos más privados que tienes. Por eso todo ocurre en tu dispositivo.",
+    "intro": "Lab Import lee analíticas, que están entre los documentos más privados que tienes. Por eso se leen en tu dispositivo y nunca nos llegan.",
     "sections": [
       {
         "h": "Tus informes",
@@ -149,7 +150,14 @@
       {
         "h": "Compras",
         "p": [
-          "Apple gestiona el pago. Nunca vemos tu tarjeta ni tus datos de pago."
+          "Apple gestiona el pago. Nunca vemos tu tarjeta ni tus datos de pago.",
+          "Para saber qué has comprado, la app usa RevenueCat. Recibe el recibo de compra de Apple, el tipo de dispositivo y su sistema, cuándo usaste la app por última vez y un identificador aleatorio. Puede deducir tu país por la conexión. Guarda estos datos en Estados Unidos: {revenuecat}. Nunca le enviamos tu nombre, tus informes ni tus resultados."
+        ]
+      },
+      {
+        "h": "Cómo se usa la app",
+        "p": [
+          "Para mejorar la app usamos TelemetryDeck. Nos dice qué se hace en ella, por ejemplo si una importación terminó, junto con la hora, el modelo de dispositivo, el sistema, la versión de la app y ajustes como el idioma, la región y el tamaño del texto. Tu dispositivo cifra su identificador de forma irreversible antes de enviarlo, así que ni nosotros ni TelemetryDeck sabemos quién eres. TelemetryDeck no guarda tu dirección IP y conserva los datos en la Unión Europea: {telemetrydeck}. Nunca le enviamos tus informes, tus resultados, tu nombre ni tu fecha de nacimiento."
         ]
       },
       {

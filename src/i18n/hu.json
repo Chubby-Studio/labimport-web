@@ -14,7 +14,7 @@
   "card_h": "Aztán az Egészségbe kerül",
   "card_p": "Az eredményekből egy kártya lesz, amelyet hozzáadsz az Egészség apphoz. Ha valamelyiknek ki kell maradnia, az app megmondja, melyik az és miért.",
   "private_h": "A PDF az eszközödön marad",
-  "private_p": "Nincs fiók és nincs szerver. Az iPhone-od vagy iPaded olvas, ellenőriz és készíti el a kártyát.",
+  "private_p": "Nincs fiók, és a leletet nem küldjük el semmilyen szerverre. Az iPhone-od vagy iPaded olvas, ellenőriz és készíti el a kártyát.",
   "languages_h": "Leletek 27 nyelven",
   "languages_p": "Külföldön vettek tőled vért? A leletnek nem kell az iPhone-od nyelvén lennie.",
   "price_h": "Az első lelet ingyenes",
@@ -121,12 +121,13 @@
   "privacy_summary": [
     "Nincs fiók. Nem kérünk e-mail-címet vagy jelszót.",
     "Nincs saját szerverünk. A leleteidet az eszközöd olvassa be, és soha nem jutnak el hozzánk.",
+    "Két külső szolgáltatás kap adatokat a vásárlásokról és az app használatáról. A leleteidet és az eredményeidet soha nem kapják meg.",
     "Nincs reklám és nincs követés."
   ],
   "privacy": {
     "title": "Adatvédelem",
     "description": "A Lab Import adatvédelmi irányelvei: nincs fiók és nincs saját szerver. A leleteidet az iPhone-od vagy iPaded olvassa be, és soha nem jutnak el hozzánk.",
-    "intro": "A Lab Import laborleleteket olvas, amelyek a legszemélyesebb dokumentumaid közé tartoznak. Ezért minden az eszközödön történik.",
+    "intro": "A Lab Import laborleleteket olvas, amelyek a legszemélyesebb dokumentumaid közé tartoznak. Ezért az eszközöd olvassa be őket, és soha nem jutnak el hozzánk.",
     "sections": [
       {
         "h": "A leleteid",
@@ -149,7 +150,14 @@
       {
         "h": "Vásárlások",
         "p": [
-          "A fizetést az Apple intézi. A bankkártyádat és a fizetési adataidat soha nem látjuk."
+          "A fizetést az Apple intézi. A bankkártyádat és a fizetési adataidat soha nem látjuk.",
+          "Az app a RevenueCat segítségével tudja, mit vásároltál. A szolgáltatás megkapja az Apple vásárlási bizonylatát, az eszköz típusát és rendszerét, az app legutóbbi használatának idejét és egy véletlenszerű azonosítót. A kapcsolatból következtethet az országodra. Ezeket az adatokat az Egyesült Államokban tárolja: {revenuecat}. A nevedet, a leleteidet és az eredményeidet soha nem küldjük el neki."
+        ]
+      },
+      {
+        "h": "Hogyan használják az appot",
+        "p": [
+          "Az app fejlesztéséhez a TelemetryDecket használjuk. Megmutatja, mi történik az appban, például hogy befejeződött-e egy importálás, az időponttal, az eszköz modelljével, a rendszerrel, az app verziójával és olyan beállításokkal együtt, mint a nyelv, a régió és a szövegméret. Az eszközöd küldés előtt visszafordíthatatlanul titkosítja az azonosítóját, így sem mi, sem a TelemetryDeck nem tudjuk, ki vagy. A TelemetryDeck nem tárolja az IP-címedet, és az adatokat az Európai Unióban őrzi: {telemetrydeck}. A leleteidet, az eredményeidet, a nevedet és a születési dátumodat soha nem küldjük el neki."
         ]
       },
       {

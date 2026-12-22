@@ -14,7 +14,7 @@
   "card_h": "Apoi ajung în Sănătate",
   "card_p": "Rezultatele devin un card pe care îl adaugi în Sănătate. Dacă un rezultat trebuie lăsat deoparte, aplicația îți spune care și de ce.",
   "private_h": "PDF-ul rămâne pe dispozitivul tău",
-  "private_p": "Nu există cont și nici server. iPhone-ul sau iPad-ul tău citește, verifică și creează cardul.",
+  "private_p": "Nu există cont, iar buletinul nu este trimis către niciun server. iPhone-ul sau iPad-ul tău citește, verifică și creează cardul.",
   "languages_h": "Buletine în 27 de limbi",
   "languages_p": "Ai făcut analize în altă țară? Buletinul nu trebuie să fie în limba iPhone-ului tău.",
   "price_h": "Primul buletin este gratuit",
@@ -121,12 +121,13 @@
   "privacy_summary": [
     "Fără cont. Nu îți cerem e-mailul sau o parolă.",
     "Fără server al nostru. Buletinele tale sunt citite pe dispozitivul tău și nu ajung niciodată la noi.",
+    "Două servicii externe primesc date despre achiziții și despre folosirea aplicației. Nu primesc niciodată buletinele sau rezultatele tale.",
     "Fără reclame și fără urmărire."
   ],
   "privacy": {
     "title": "Confidențialitate",
     "description": "Politica de confidențialitate Lab Import: fără cont și fără server al nostru. Analizele tale sunt citite pe iPhone sau iPad și nu ajung niciodată la noi.",
-    "intro": "Lab Import citește analize medicale, care se numără printre cele mai private documente ale tale. De aceea totul se întâmplă pe dispozitivul tău.",
+    "intro": "Lab Import citește analize medicale, care se numără printre cele mai private documente ale tale. De aceea sunt citite pe dispozitivul tău și nu ajung niciodată la noi.",
     "sections": [
       {
         "h": "Buletinele tale",
@@ -149,7 +150,14 @@
       {
         "h": "Achiziții",
         "p": [
-          "Apple se ocupă de plată. Nu vedem niciodată cardul tău bancar sau datele de plată."
+          "Apple se ocupă de plată. Nu vedem niciodată cardul tău bancar sau datele de plată.",
+          "Ca să știe ce ai cumpărat, aplicația folosește RevenueCat. Serviciul primește chitanța de achiziție de la Apple, tipul de dispozitiv și sistemul lui, când ai folosit ultima dată aplicația și un identificator aleatoriu. Poate deduce țara ta din conexiune. Păstrează aceste date în Statele Unite: {revenuecat}. Nu îi trimitem niciodată numele, buletinele sau rezultatele tale."
+        ]
+      },
+      {
+        "h": "Cum este folosită aplicația",
+        "p": [
+          "Ca să îmbunătățim aplicația, folosim TelemetryDeck. Serviciul ne spune ce se face în aplicație, de exemplu dacă un import s-a încheiat, împreună cu ora, modelul dispozitivului, sistemul, versiunea aplicației și configurări precum limba, regiunea și dimensiunea textului. Dispozitivul tău își criptează ireversibil identificatorul înainte de a-l trimite, așa că nici noi, nici TelemetryDeck nu știm cine ești. TelemetryDeck nu stochează adresa ta IP și păstrează datele în Uniunea Europeană: {telemetrydeck}. Nu îi trimitem niciodată buletinele, rezultatele, numele sau data ta de naștere."
         ]
       },
       {

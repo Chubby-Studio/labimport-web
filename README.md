@@ -20,8 +20,8 @@ prefers another language, a notice offers it.
 ## Where things are
 
 - `src/i18n/<code>.json`: every text. English is the reference, and the build fails if another
-  language is missing a text or has one too many. `{mail}`, `{apple}`, `{github}` and `{n}` are
-  filled in by the site.
+  language is missing a text or has one too many. `{n}` and the names of links such as
+  `{mail}` are filled in by the site.
 - `src/lib/i18n.ts`: the list of languages, the domain and the contact address.
 - `src/lib/sample.ts`: the invented report of the pictures. Never use a real one.
 - `src/lib/analytes.json`: names of the tests in each language, taken from LabReportKit. Traditional
@@ -45,5 +45,15 @@ The site is not published. When it is time:
 2. In Settings, Pages, choose GitHub Actions as the source and set `labimport.app` as the domain.
 3. Run the Deploy workflow by hand, or add the push to `main` to its triggers.
 
-Before launch, check the privacy page against the app. It says that there is no account, no server,
-no analytics, that Apple handles the payments and that the app does not read Health.
+### Pending before launch: confirm the privacy page
+
+The page already describes TelemetryDeck and RevenueCat, which the app does not have yet. The text
+comes from their documentation, read on 22 December 2026. Once both are in the app, check that:
+
+- RevenueCat runs with its anonymous identifiers, without a user identifier of ours or attribution.
+- No TelemetryDeck event carries report contents, results, test names, a name or a date of birth.
+- Nothing else leaves the device, and the app does not read Health.
+- The App Store privacy labels say the same as the page.
+
+RevenueCat's documentation does not say whether it stores IP addresses, so the page only says that it
+may work out the country.

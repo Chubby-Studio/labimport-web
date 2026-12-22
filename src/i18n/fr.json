@@ -14,7 +14,7 @@
   "card_h": "Et ensuite, dans Santé",
   "card_p": "Les résultats deviennent une carte que vous ajoutez à Santé. Si un résultat doit être laissé de côté, l’app vous dit lequel et pourquoi.",
   "private_h": "Le PDF reste sur votre appareil",
-  "private_p": "Il n’y a ni compte ni serveur. C’est votre iPhone ou iPad qui lit, vérifie et crée la carte.",
+  "private_p": "Il n’y a pas de compte, et votre compte rendu n’est envoyé à aucun serveur. C’est votre iPhone ou iPad qui lit, vérifie et crée la carte.",
   "languages_h": "Des comptes rendus en 27 langues",
   "languages_p": "Une prise de sang faite à l’étranger ? Le compte rendu n’a pas besoin d’être dans la langue de votre iPhone.",
   "price_h": "Le premier compte rendu est gratuit",
@@ -121,12 +121,13 @@
   "privacy_summary": [
     "Pas de compte. Nous ne demandons ni e-mail ni mot de passe.",
     "Pas de serveur à nous. Vos comptes rendus sont lus sur votre appareil et ne nous parviennent jamais.",
+    "Deux services externes reçoivent des données sur les achats et l’utilisation de l’app. Ils ne reçoivent jamais vos comptes rendus ni vos résultats.",
     "Ni publicité ni suivi."
   ],
   "privacy": {
     "title": "Confidentialité",
     "description": "Politique de confidentialité de Lab Import : ni compte ni serveur à nous. Vos analyses sont lues sur votre iPhone ou iPad et ne nous parviennent jamais.",
-    "intro": "Lab Import lit des analyses médicales, qui comptent parmi vos documents les plus privés. C’est pourquoi tout se passe sur votre appareil.",
+    "intro": "Lab Import lit des analyses médicales, qui comptent parmi vos documents les plus privés. C’est pourquoi elles sont lues sur votre appareil et ne nous parviennent jamais.",
     "sections": [
       {
         "h": "Vos comptes rendus",
@@ -149,7 +150,14 @@
       {
         "h": "Achats",
         "p": [
-          "Apple gère le paiement. Nous ne voyons jamais votre carte bancaire ni vos informations de paiement."
+          "Apple gère le paiement. Nous ne voyons jamais votre carte bancaire ni vos informations de paiement.",
+          "Pour savoir ce que vous avez acheté, l’app utilise RevenueCat. Ce service reçoit le reçu d’achat d’Apple, le type d’appareil et son système, la date de votre dernière utilisation de l’app et un identifiant aléatoire. Il peut déduire votre pays de la connexion. Il conserve ces données aux États-Unis : {revenuecat}. Nous ne lui envoyons jamais votre nom, vos comptes rendus ni vos résultats."
+        ]
+      },
+      {
+        "h": "Utilisation de l’app",
+        "p": [
+          "Pour améliorer l’app, nous utilisons TelemetryDeck. Ce service nous indique ce qui est fait dans l’app, par exemple si une importation s’est terminée, avec l’heure, le modèle d’appareil, le système, la version de l’app et des réglages comme la langue, la région et la taille du texte. Votre appareil chiffre son identifiant de façon irréversible avant de l’envoyer : ni nous ni TelemetryDeck ne savons qui vous êtes. TelemetryDeck n’enregistre pas votre adresse IP et conserve les données dans l’Union européenne : {telemetrydeck}. Nous ne lui envoyons jamais vos comptes rendus, vos résultats, votre nom ni votre date de naissance."
         ]
       },
       {
