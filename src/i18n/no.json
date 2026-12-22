@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Leser prøvesvaret slik det er trykt",
   "read_p": "Én side eller tjue, digitalt eller skannet. Hvert resultat beholder verdi, enhet og referanseområde og får standardkoden som Helse kjenner igjen prøven på.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Spør når noe ikke stemmer",
   "check_p": "Et komma som er borte, eller en dato som kan være i mars eller april, blir aldri gjettet. Du ser verdien ved siden av linjen i prøvesvaret, og du bestemmer.",
   "card_h": "Og så inn i Helse",

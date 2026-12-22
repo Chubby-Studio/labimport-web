@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Czyta wyniki tak, jak je wydrukowano",
   "read_p": "Jedna strona albo dwadzieścia, plik cyfrowy albo skan. Każdy wynik zachowuje wartość, jednostkę i zakres oraz dostaje standardowy kod, po którym Zdrowie rozpoznaje badanie.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Pyta, gdy coś się nie zgadza",
   "check_p": "Zgubiony przecinek albo data, która może oznaczać marzec lub kwiecień, nie są zgadywane. Widzisz wartość obok tego wiersza w dokumencie i decydujesz.",
   "card_h": "A potem do aplikacji Zdrowie",

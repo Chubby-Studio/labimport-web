@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Legge il referto così com’è stampato",
   "read_p": "Una pagina o venti, digitale o scansionato. Ogni risultato mantiene valore, unità e intervallo, e riceve il codice standard con cui Salute riconosce l’esame.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Chiede quando qualcosa non torna",
   "check_p": "Una virgola persa o una data che potrebbe essere di marzo o di aprile non si indovinano. Vedi il valore accanto a quella riga del referto e decidi tu.",
   "card_h": "E poi va in Salute",

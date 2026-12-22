@@ -1,5 +1,0 @@
----
-// An iPhone cut by the edge of its panel, with a screen of the app inside.
-const { dark = false } = Astro.props as { dark?: boolean };
----
-<div class:list={["phone", { dark }]} aria-hidden="true"><div class="screen"><slot /></div></div>

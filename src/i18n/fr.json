@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Il lit le compte rendu tel qu’il est imprimé",
   "read_p": "Une page ou vingt, numérique ou scannée. Chaque résultat garde sa valeur, son unité et son intervalle, et reçoit le code standard qui permet à Santé de reconnaître l’analyse.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Il demande quand quelque chose cloche",
   "check_p": "Une virgule perdue ou une date qui pourrait être en mars ou en avril ne se devine pas. Vous voyez la valeur à côté de la ligne du compte rendu, et vous décidez.",
   "card_h": "Et ensuite, dans Santé",

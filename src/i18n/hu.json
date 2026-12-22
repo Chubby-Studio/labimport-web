@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Úgy olvassa a leletet, ahogy ki van nyomtatva",
   "read_p": "Egy oldal vagy húsz, digitális vagy szkennelt. Minden eredmény megőrzi az értékét, a mértékegységét és a tartományát, és megkapja azt a szabványos kódot, amelyről az Egészség felismeri a vizsgálatot.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Kérdez, ha valami nem stimmel",
   "check_p": "Az elveszett tizedesvesszőt vagy a dátumot, amely márciusi és áprilisi is lehet, nem találgatja. Az értéket a lelet adott sora mellett látod, és te döntesz.",
   "card_h": "Aztán az Egészségbe kerül",

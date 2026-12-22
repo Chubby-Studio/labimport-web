@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "依照報告上印的內容讀取",
   "read_p": "一頁或二十頁，電子檔或掃描檔都可以。每項結果都保留數值、單位和參考範圍，並配上「健康」用來辨識檢驗項目的標準代碼。",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "發現不對勁，就會問您",
   "check_p": "遺失的小數點，或是既像三月又像四月的日期，絕不靠猜測。您可以對照報告上的那一行查看數值，由您決定。",
   "card_h": "然後進入「健康」",

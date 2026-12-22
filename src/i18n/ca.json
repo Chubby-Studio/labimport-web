@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Llegeix l’informe tal com està imprès",
   "read_p": "Una pàgina o vint, digital o escanejat. Cada resultat conserva el valor, la unitat i el rang, i rep el codi estàndard amb què Salut reconeix la prova.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Pregunta quan alguna cosa no quadra",
   "check_p": "Una coma perduda o una data que podria ser de març o d’abril no s’endevinen. Veus el valor al costat d’aquella línia de l’informe i decideixes tu.",
   "card_h": "I d’aquí, a Salut",

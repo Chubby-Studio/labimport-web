@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Čte zprávu tak, jak je vytištěná",
   "read_p": "Jedna strana, nebo dvacet, digitální, nebo naskenovaná. Každý výsledek si nechá hodnotu, jednotku i rozmezí a dostane standardní kód, podle kterého Zdraví vyšetření pozná.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Zeptá se, když něco nesedí",
   "check_p": "Ztracená desetinná čárka nebo datum, které může být v březnu i v dubnu, se nehádají. Vidíte hodnotu vedle daného řádku zprávy a rozhodnete vy.",
   "card_h": "A pak do Zdraví",

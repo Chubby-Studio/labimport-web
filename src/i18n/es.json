@@ -13,6 +13,7 @@
   "flow_p": "Sin copiar un solo número.",
   "read_h": "Lee el informe tal como está impreso",
   "read_p": "Una página o veinte, digital o escaneado. Cada resultado conserva su valor, su unidad y su rango, y recibe el código estándar con el que Salud reconoce la prueba.",
+  "duo_p": "En el iPhone Duo y en el iPad, el informe y sus resultados comparten pantalla.",
   "check_h": "Pregunta cuando algo no cuadra",
   "check_p": "Una coma perdida o una fecha que podría ser de marzo o de abril no se adivinan. Ves el valor junto a esa línea de tu informe y decides tú.",
   "card_h": "Y de ahí, a Salud",

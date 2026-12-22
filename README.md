@@ -30,6 +30,8 @@ prefers another language, a notice offers it.
   filled in, it shows the download button.
 - `public/assets/`: styles, icon, fonts and social previews. Apple devices use SF Pro from the system
   and the rest Roboto Flex, whose license is in the same folder.
+- `tools/frames.mjs`: puts a capture of the app inside the picture of a real iPhone. The pictures are
+  not in the repository; `FRAMES` is the folder that has them.
 - `tools/og.mjs`: renders the social previews. Run it again after changing a `home_h1`.
 
 ## Translations

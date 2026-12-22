@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Čita nalaz onako kako je ispisan",
   "read_p": "Jedna stranica ili dvadeset, digitalno ili skenirano. Svaki rezultat zadržava vrijednost, jedinicu i raspon te dobiva standardni kod po kojem Zdravlje prepoznaje pretragu.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Pita kad nešto ne izgleda dobro",
   "check_p": "Izgubljeni zarez ili datum koji može biti u ožujku ili travnju ne pogađaju se. Vidite vrijednost uz taj redak nalaza i sami odlučujete.",
   "card_h": "A zatim u Zdravlje",

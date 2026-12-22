@@ -1,12 +1,9 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Bar from "../../components/Bar.astro";
-import HealthCard from "../../components/HealthCard.astro";
+import Horizon from "../../components/Horizon.astro";
 import Paper from "../../components/Paper.astro";
-import Phone from "../../components/Phone.astro";
-import Report from "../../components/Report.astro";
 import Result from "../../components/Result.astro";
-import Scale from "../../components/Scale.astro";
 import { EMAIL, LANGUAGES, alternates, codeFromParam, language, localized, pagePath, routeParam, texts } from "../../lib/i18n";
 import { row, type TestID } from "../../lib/sample";
 import { app, organization, website } from "../../lib/schema";
@@ -23,28 +20,29 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [organization, website(inLanguage), app(t.home_description, inLanguage)],
 };
-const tiles: TestID[] = ["glucose", "creatinine", "sodium", "potassium", "calcium", "ferritin", "tsh", "vitamin_d"];
-const around = (["sodium", "potassium", "calcium"] as TestID[]).map((id) => row(code, id));
-const potassium = around[1];
+const read: TestID[] = ["glucose", "tsh", "calcium"];
 // The wall of names: glucose and creatinine as each language writes them, without repeats.
 const wall = ["es", "el", "ja", "ru", "de", "ko", "fi", "tr", "zh-hans", "uk", "hu", "pl"];
 const seen = new Set<string>();
 const names = wall
   .flatMap((c) => (["glucose", "creatinine"] as TestID[]).map((id) => ({ name: row(c, id).name, lang: language(c).hreflang })))
   .filter(({ name }) => !seen.has(name) && seen.add(name));
-const lines = Array.from({ length: 6 }, (_, i) => names.slice(i * 3, i * 3 + 4));
+const lines = Array.from({ length: 3 }, (_, i) => names.slice(i * 5, i * 5 + 7));
 ---
 <Base code={code} page="home" title={t.home_title} description={t.home_description} path={localized(code)} alternates={alternates("home")} jsonLd={jsonLd}>
   <Bar code={code} home />
   <div class="hero">
-    <div class="hero-text sheet">
+    <Horizon />
+    <div class="sheet hero-text">
       <h1 class="wide">{t.home_h1}</h1>
-      <div>
-        <p class="lede">{t.home_lede}</p>
-        {appStoreURL ? <a class="button" href={appStoreURL}>{t.home_store}</a> : <p class="soon">{t.home_soon}</p>}
-      </div>
+      <p class="lede">{t.home_lede}</p>
+      {appStoreURL ? <a class="button" href={appStoreURL}>{t.home_store}</a> : <p class="button">{t.home_soon}</p>}
     </div>
-    <Report code={code} />
+    <div class="stage" aria-hidden="true">
+      <Paper code={code} />
+      <img class="device" src="/assets/app/report.webp" width="900" height="1855" alt="">
+      {read.map((id) => <Result code={code} id={id} />)}
+    </div>
   </div>
 
   <main>
@@ -52,54 +50,33 @@ const lines = Array.from({ length: 6 }, (_, i) => names.slice(i * 3, i * 3 + 4))
       <h2 class="wide duo">{t.flow_h} <span>{t.flow_p}</span></h2>
       <div class="panels">
         <article class="panel night broad">
-          <h3 class="wide">{t.read_h}</h3><p>{t.read_p}</p>
-          <Phone dark>
-            <p class="wide screen-title">{t.ui.reading}</p>
-            <Paper code={code} rows={3} />
-            <p class="wide screen-count">{t.ui.count.replace("{n}", "24")}</p>
-            <div class="tiles">{tiles.map((id) => row(code, id)).map((r) => <span><small>{r.short}</small><span class="wide">{r.value}</span></span>)}</div>
-          </Phone>
+          <Horizon />
+          <div class="panel-text"><h3 class="wide">{t.read_h}</h3><p>{t.read_p}</p></div>
+          <img class="device open" src="/assets/app/duo-open.webp" width="2000" height="1433" alt="" loading="lazy">
+          <p class="note">{t.duo_p}</p>
         </article>
 
         <article class="panel pale">
-          <h3 class="wide">{t.check_h}</h3><p>{t.check_p}</p>
-          <Phone>
-            <p class="wide screen-title">{t.ui.is_right}</p>
-            <div class="extract">
-              {around.map((r) => <div class:list={{ picked: r.id === "potassium" }}><span>{r.name}</span><span>{r.value}</span><span>{r.unit}</span>{r.id === "potassium" && <span class="corners" />}</div>)}
-            </div>
-            <div class="doubt-box">
-              <div class="doubt-head">
-                <span class="tag">K</span>
-                <span><span class="wide">{potassium.name}</span><small>{t.ui.we_read}</small></span>
-                <span class="read"><span class="wide">41</span> <small>{potassium.unit}</small></span>
-              </div>
-              <Scale position={8} ticks={40} from={0.12} to={0.23} doubt />
-              <small>{t.ui.too_high}</small>
-            </div>
-            <div class="choices"><span>{t.ui.looks_right}</span><span>{t.ui.fix}</span></div>
-          </Phone>
+          <div class="panel-text"><h3 class="wide">{t.check_h}</h3><p>{t.check_p}</p></div>
+          <img class="device" src="/assets/app/check.webp" width="900" height="1855" alt="" loading="lazy">
         </article>
 
-        <article class="panel pale">
-          <h3 class="wide">{t.languages_h}</h3><p>{t.languages_p}</p>
-          <div class="names wide" aria-hidden="true">{lines.map((line) => <div>{line.map((n) => <span lang={n.lang}>{n.name}</span>)}</div>)}</div>
-        </article>
-
-        <article class="panel blue broad">
-          <h3 class="wide">{t.card_h}</h3><p>{t.card_p}</p>
-          <p><a href={pagePath(code, "guide")}>{t.guide.title}</a></p>
-          <Phone><HealthCard code={code} /><p class="wide screen-ready">{t.ui.ready}</p></Phone>
+        <article class="panel blue">
+          <div class="panel-text"><h3 class="wide">{t.card_h}</h3><p>{t.card_p}</p><p><a href={pagePath(code, "guide")}>{t.guide.title}</a></p></div>
+          <img class="device" src="/assets/app/ready.webp" width="900" height="1855" alt="" loading="lazy">
         </article>
       </div>
     </section>
 
-    <div class="belt" aria-hidden="true"><div>{[...tiles, ...tiles].map((id) => <Result code={code} id={id} />)}</div></div>
+    <section class="languages">
+      <div class="sheet"><h2 class="wide duo">{t.languages_h}. <span>{t.languages_p}</span></h2></div>
+      <div class="names wide" aria-hidden="true">{lines.map((line) => <div>{line.map((n) => <span lang={n.lang}>{n.name}</span>)}</div>)}</div>
+    </section>
 
     <section class="sheet">
       <div class="panel private">
-        <div><h2 class="wide duo">{t.private_h}. <span>{t.private_p}</span></h2><p><a href={pagePath(code, "privacy")}>{t.privacy.title}</a></p></div>
-        <div class="kept" aria-hidden="true"><Paper code={code} /></div>
+        <div class="panel-text"><h2 class="wide duo">{t.private_h}. <span>{t.private_p}</span></h2><p><a href={pagePath(code, "privacy")}>{t.privacy.title}</a></p></div>
+        <img class="device" src="/assets/app/home.webp" width="900" height="1855" alt="" loading="lazy">
       </div>
     </section>
 
@@ -118,11 +95,11 @@ const lines = Array.from({ length: 6 }, (_, i) => names.slice(i * 3, i * 3 + 4))
   </main>
 
   <div class="end">
+    <Horizon />
     <div class="sheet">
       <h2 class="wide">{t.end_h}</h2>
-      {appStoreURL ? <a class="button" href={appStoreURL}>{t.home_store}</a> : <p class="soon">{t.home_soon}</p>}
-      <ul>{LANGUAGES.map((l) => <li><a href={localized(l.code)} hreflang={l.hreflang} lang={l.hreflang} aria-current={l.code === code ? "page" : undefined}>{l.name}</a></li>)}</ul>
+      {appStoreURL ? <a class="button" href={appStoreURL}>{t.home_store}</a> : <p class="button">{t.home_soon}</p>}
     </div>
-    <Scale position={0.76} ticks={96} />
+    <ul class="sheet">{LANGUAGES.map((l) => <li><a href={localized(l.code)} hreflang={l.hreflang} lang={l.hreflang} aria-current={l.code === code ? "page" : undefined}>{l.name}</a></li>)}</ul>
   </div>
 </Base>

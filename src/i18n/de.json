@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Liest den Befund, wie er gedruckt ist",
   "read_p": "Eine Seite oder zwanzig, digital oder gescannt. Jedes Ergebnis behält Wert, Einheit und Referenzbereich und bekommt den Standardcode, an dem Health den Test erkennt.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Fragt nach, wenn etwas nicht stimmt",
   "check_p": "Ein verlorenes Komma oder ein Datum, das im März oder April liegen könnte, wird nie geraten. Du siehst den Wert neben der Zeile deines Befunds und entscheidest.",
   "card_h": "Und dann in Health",

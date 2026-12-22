@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "按照化验单上印的内容读取",
   "read_p": "一页或二十页，电子版或扫描件都可以。每项结果都保留数值、单位和参考范围，并配上“健康”用来识别检验项目的标准代码。",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "发现不对劲，就会问您",
   "check_p": "丢失的小数点，或者既像三月又像四月的日期，绝不靠猜。您可以对照化验单上的那一行查看数值，由您决定。",
   "card_h": "然后进入“健康”",

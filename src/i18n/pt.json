@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Lê o relatório tal como está impresso",
   "read_p": "Uma página ou vinte, digital ou digitalizado. Cada resultado mantém o valor, a unidade e o intervalo, e recebe o código padrão com que a app Saúde reconhece a análise.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Pergunta quando algo não bate certo",
   "check_p": "Uma vírgula perdida ou uma data que tanto pode ser de março como de abril não se adivinham. Vê o valor ao lado dessa linha do relatório e decide.",
   "card_h": "E daí para a app Saúde",

@@ -69,6 +69,7 @@ export interface Texts {
   flow_p: string;
   read_h: string;
   read_p: string;
+  duo_p: string;
   check_h: string;
   check_p: string;
   card_h: string;

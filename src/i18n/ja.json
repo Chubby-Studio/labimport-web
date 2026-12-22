@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "印刷されたとおりに読み取ります",
   "read_p": "1ページでも20ページでも、デジタルでもスキャンでも。どの結果も値、単位、基準範囲をそのまま保ち、ヘルスケアが検査を見分けるための標準コードが付きます。",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "おかしいときは確認します",
   "check_p": "消えた小数点や、3月とも4月とも読める日付を推測で決めることはありません。報告書のその行と値を並べて見て、あなたが決めます。",
   "card_h": "そしてヘルスケアへ",

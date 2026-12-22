@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Le o informe tal como está impreso",
   "read_p": "Unha páxina ou vinte, dixital ou escaneado. Cada resultado conserva o seu valor, a súa unidade e o seu rango, e recibe o código estándar co que Salud recoñece a proba.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Pregunta cando algo non cadra",
   "check_p": "Unha coma perdida ou unha data que podería ser de marzo ou de abril non se adiviñan. Ves o valor ao lado desa liña do teu informe e decides ti.",
   "card_h": "E de aí, a Salud",

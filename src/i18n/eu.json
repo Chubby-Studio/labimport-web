@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Txostena inprimatuta dagoen bezala irakurtzen du",
   "read_p": "Orrialde bat edo hogei, digitala edo eskaneatua. Emaitza bakoitzak bere balioa, unitatea eta tartea gordetzen ditu, eta Salud aplikazioak proba ezagutzeko erabiltzen duen kode estandarra jasotzen du.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Zerbait arraroa denean, galdetu egiten du",
   "check_p": "Galdutako koma bat edo martxokoa nahiz apirilekoa izan daitekeen data bat ez dira asmatzen. Balioa txosteneko lerro horren ondoan ikusten duzu, eta zuk erabakitzen duzu.",
   "card_h": "Eta hortik, Salud aplikaziora",

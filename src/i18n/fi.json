@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "Lukee tulokset niin kuin ne on painettu",
   "read_p": "Yksi sivu tai kaksikymmentä, digitaalinen tai skannattu. Jokainen tulos säilyttää arvonsa, yksikkönsä ja viitevälinsä ja saa vakiokoodin, josta Terveys tunnistaa tutkimuksen.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "Kysyy, kun jokin ei täsmää",
   "check_p": "Kadonnutta desimaalipilkkua tai päivämäärää, joka voi olla maalis- tai huhtikuussa, ei arvata. Näet arvon raportin rivin vieressä ja päätät itse.",
   "card_h": "Ja sitten Terveyteen",

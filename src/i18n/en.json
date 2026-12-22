@@ -13,6 +13,7 @@
   "flow_p": "Without copying a single number.",
   "read_h": "It reads the report as printed",
   "read_p": "One page or twenty, digital or scanned. Each result keeps its value, unit and range, and gets the standard code that Health uses to recognise the test.",
+  "duo_p": "On iPhone Duo and iPad, the report and its results share the screen.",
   "check_h": "It asks when something looks wrong",
   "check_p": "A lost decimal point or a date that could be March or April is never guessed. You see the value beside that line of your report, and you decide.",
   "card_h": "Then it goes to Health",
