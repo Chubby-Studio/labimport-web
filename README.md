@@ -41,13 +41,12 @@ English are AI translations that no native speaker has reviewed yet.
 
 ## Publishing
 
-The site is not published. When it is time:
+The site is live at https://labimport.app since 22 December 2026, on GitHub Pages. The domain is at
+Hover: four A records to GitHub and a `www` CNAME that redirects to the bare domain.
 
-1. Make the repository public, as Libretta's is, or pay for a GitHub plan with Pages for private ones.
-2. In Settings, Pages, choose GitHub Actions as the source and set `labimport.app` as the domain.
-3. Run the Deploy workflow by hand, or add the push to `main` to its triggers.
+Merging to `main` does not publish. To publish, run the Deploy workflow by hand.
 
-### Pending before launch: confirm the privacy page
+### Pending before the app launches: confirm the privacy page
 
 The page already describes TelemetryDeck and RevenueCat, which the app does not have yet. The text
 comes from their documentation, read on 22 December 2026. Once both are in the app, check that:
