@@ -3,35 +3,35 @@
   "home_title": "Lab Import：把抽血報告 PDF 匯入「健康」",
   "home_description": "Lab Import 在 iPhone 或 iPad 上讀取檢驗報告 PDF，並把結果加入 Apple「健康」。不需要帳號，PDF 也不會上傳。",
   "home_h1": "把檢驗報告 PDF 加入 Apple「健康」",
-  "home_lede": "選擇檢驗所給您的 PDF。Lab Import 在您的 iPhone 或 iPad 上讀取每一項結果，由您加入「健康」。",
+  "home_lede": "選擇檢驗所提供的 PDF。Lab Import 讀取結果，您核對後加入「健康」。",
   "home_soon": "即將在 iPhone 和 iPad 推出",
   "home_store": "從 App Store 下載",
-  "nav_how": "How it works",
-  "nav_price": "Price",
-  "flow_h": "How it works.",
-  "flow_p": "Three steps, without typing your results by hand.",
-  "read_h": "依照報告上印的內容讀取",
-  "read_p": "一頁或二十頁，電子檔或掃描檔都可以。每項結果都保留數值、單位和參考範圍，並配上「健康」用來辨識檢驗項目的標準代碼。",
-  "duo_p": "On iPhone Duo and iPad, you see the report and the results side by side.",
-  "check_h": "發現不對勁，就會問您",
-  "check_p": "遺失的小數點，或是既像三月又像四月的日期，絕不靠猜測。您可以對照報告上的那一行查看數值，由您決定。",
-  "card_h": "然後進入「健康」",
-  "card_p": "結果會變成一張卡片，由您加入「健康」。如果有結果無法放入，App 會告訴您是哪一項以及原因。",
-  "private_h": "PDF 不會離開您的裝置",
-  "private_p": "沒有帳號，報告也不會傳送到任何伺服器。讀取、核對和製作卡片都由您的 iPhone 或 iPad 完成。",
-  "languages_h": "支援 27 種語言的報告",
-  "languages_p": "在其他國家抽過血？報告不必和 iPhone 使用同一種語言。",
-  "price_h": "第一份報告免費",
-  "price_p": "之後只需付費一次，想匯入多少就匯入多少。沒有訂閱，也沒有廣告。",
-  "price_first": "First report",
-  "price_free": "Free",
-  "price_free_p": "Read it, check it and add it to Health without paying.",
-  "price_rest": "Unlimited reports",
-  "price_once": "One payment",
-  "price_once_p": "You pay in the app and can add all the reports you want. There is no subscription and there are no ads.",
-  "faq_h": "Questions.",
-  "faq_p": "If yours is not here, write to us.",
-  "end_h": "Keep your lab results in Apple Health",
+  "nav_how": "使用方式",
+  "nav_price": "價格",
+  "flow_h": "使用方式。",
+  "flow_p": "只需三個步驟，不必手動輸入結果。",
+  "read_h": "選擇 PDF，App 會找到結果",
+  "read_p": "一頁或二十頁，電子檔或掃描檔都可以。App 會找到每一項檢驗，並複製它的數值、單位和參考範圍。",
+  "duo_p": "在 iPhone Duo 和 iPad 上，報告和結果會並排顯示。",
+  "check_h": "如果數值看起來有誤，App 會問您",
+  "check_p": "鉀 41 很可能是少了小數點的 4.1。App 會顯示報告上的那一行，由您決定是否更正。",
+  "card_h": "把結果加入 Apple「健康」",
+  "card_p": "點一下按鈕，「健康」就會開啟，結果已準備好儲存。如果某項檢驗無法加入，App 會告訴您是哪一項以及原因。",
+  "private_h": "PDF 不會上傳到任何地方。",
+  "private_p": "Lab Import 在您的 iPhone 或 iPad 上讀取 PDF，您不需要註冊帳號。",
+  "languages_h": "可讀取 27 種語言的報告。",
+  "languages_p": "如果您在其他國家驗過血，也可以把結果加進來。",
+  "price_h": "第一份報告免費。",
+  "price_p": "想加入更多，只需付費一次。",
+  "price_first": "第一份報告",
+  "price_free": "免費",
+  "price_free_p": "讀取、核對並加入「健康」，不必付費。",
+  "price_rest": "報告數量不限",
+  "price_once": "一次付費",
+  "price_once_p": "在 App 中付費後，想加入多少報告都可以。沒有訂閱，也沒有廣告。",
+  "faq_h": "常見問題。",
+  "faq_p": "如果這裡沒有您的問題，請寫信給我們。",
+  "end_h": "把檢驗結果保存在 Apple「健康」中",
   "ui": {
     "lab": "範例檢驗所",
     "person": "林範例",
@@ -40,16 +40,7 @@
     "result": "結果",
     "unit": "單位",
     "range": "參考範圍",
-    "section": "生化",
-    "we_read": "讀取到",
-    "too_high": "數值過高，不可信。可能漏了小數點。",
-    "looks_right": "沒問題",
-    "fix": "修改",
-    "card": "檢驗結果",
-    "count": "{n} 項結果",
-    "reading": "Reading your report",
-    "is_right": "Is this value right?",
-    "ready": "Your card is ready"
+    "section": "生化"
   },
   "guide_slug": "ba-chouxue-baogao-jiaru-iphone-jiankang",
   "guide": {
@@ -71,14 +62,14 @@
       {
         "h": "如果您有報告 PDF",
         "p": [
-          "Lab Import 會把 PDF 變成「健康」可以接收的卡片，每項結果都放在正確的位置。"
+          "Lab Import 讀取 PDF 並準備好結果，讓您加入「健康」。"
         ],
         "steps": [
           "從檢驗所的網站或電子郵件下載 PDF，儲存到「檔案」。",
           "打開 Lab Import，選擇該 PDF。",
           "核對 App 沒有把握的數值。",
-          "確認您的姓名和出生日期，它們會顯示在卡片上。",
-          "把卡片加入「健康」。"
+          "確認您的姓名和出生日期，「健康」會將它們與結果一起保存。",
+          "把結果加入「健康」。"
         ]
       },
       {
@@ -115,7 +106,7 @@
       {
         "h": "結果有誤或缺少",
         "p": [
-          "請在把卡片加入「健康」之前，先在 App 中更正。沒有標準代碼的結果無法放入卡片，App 會將它們列出。",
+          "請在把結果加入「健康」之前，先在 App 中更正。有些檢驗無法加入「健康」，App 會告訴您是哪些。",
           "如果同一家檢驗所再次發生這種情況，請告訴我們檢驗所名稱和項目名稱。請不要把報告寄給我們：我們不需要它，而且它屬於您的隱私。"
         ]
       },
@@ -128,7 +119,7 @@
       {
         "h": "它會解釋我的結果嗎？",
         "p": [
-          "不會。Lab Import 只負責把結果從 PDF 轉到「健康」。結果的意義請諮詢醫師。"
+          "不會。Lab Import 只負責把結果加入「健康」。結果的意義請諮詢醫師。"
         ]
       }
     ]
@@ -154,13 +145,13 @@
       {
         "h": "Apple「健康」",
         "p": [
-          "只有在您加入卡片時，結果才會進入「健康」。此後由「健康」依照 Apple 的隱私權政策保存：{apple}。Lab Import 不會讀取「健康」中已有的內容。"
+          "只有在您加入時，結果才會進入「健康」。此後由「健康」依照 Apple 的隱私權政策保存：{apple}。Lab Import 不會讀取「健康」中已有的內容。"
         ]
       },
       {
-        "h": "為卡片簽署的密鑰",
+        "h": "為您的結果簽署的密鑰",
         "p": [
-          "「健康」只接受經過簽署的卡片。App 在您的裝置上產生密鑰，保存在鑰匙圈中，絕不會傳送到任何地方。"
+          "「健康」只接受帶有數位簽章的結果，簽章表示沒有人更改過它們。App 在您的裝置上產生密鑰，保存在鑰匙圈中，絕不會傳送到任何地方。"
         ]
       },
       {
@@ -179,7 +170,7 @@
       {
         "h": "當您分享時",
         "p": [
-          "如果您分享卡片或報告，它會傳送給您選擇的 App 或對象。"
+          "如果您分享結果或報告，它們會傳送給您選擇的 App 或對象。"
         ]
       },
       {

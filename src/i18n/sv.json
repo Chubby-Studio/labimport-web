@@ -3,35 +3,35 @@
   "home_title": "Lab Import: blodprov från PDF till Hälsa",
   "home_description": "Lab Import läser PDF:en med dina provsvar på din iPhone eller iPad och lägger till resultaten i Apple Hälsa. Inget konto, och PDF:en laddas aldrig upp.",
   "home_h1": "Provsvar från PDF till Apple Hälsa",
-  "home_lede": "Välj PDF:en du fick från labbet. Lab Import läser varje resultat på din iPhone eller iPad och du lägger till dem i Hälsa.",
+  "home_lede": "Välj PDF:en från ditt labb. Lab Import läser resultaten, du kontrollerar dem och lägger till dem i Hälsa.",
   "home_soon": "Kommer snart till iPhone och iPad",
   "home_store": "Hämta i App Store",
-  "nav_how": "How it works",
-  "nav_price": "Price",
-  "flow_h": "How it works.",
-  "flow_p": "Three steps, without typing your results by hand.",
-  "read_h": "Läser provsvaret som det är tryckt",
-  "read_p": "En sida eller tjugo, digitalt eller skannat. Varje resultat behåller värde, enhet och referensintervall och får den standardkod som Hälsa känner igen provet på.",
-  "duo_p": "On iPhone Duo and iPad, you see the report and the results side by side.",
-  "check_h": "Frågar när något inte stämmer",
-  "check_p": "Ett borttappat decimalkomma eller ett datum som kan vara i mars eller april gissas aldrig. Du ser värdet bredvid raden i provsvaret, och du bestämmer.",
-  "card_h": "Sedan in i Hälsa",
-  "card_p": "Resultaten blir ett kort som du lägger till i Hälsa. Om något måste utelämnas säger appen vilket och varför.",
-  "private_h": "PDF:en stannar på din enhet",
-  "private_p": "Det finns inget konto, och provsvaret skickas inte till någon server. Din iPhone eller iPad läser, kontrollerar och skapar kortet.",
-  "languages_h": "Provsvar på 27 språk",
-  "languages_p": "Tagit blodprov i ett annat land? Provsvaret behöver inte vara på samma språk som din iPhone.",
-  "price_h": "Det första provsvaret är gratis",
-  "price_p": "Sedan betalar du en gång och importerar så många du vill. Ingen prenumeration och ingen reklam.",
-  "price_first": "First report",
-  "price_free": "Free",
-  "price_free_p": "Read it, check it and add it to Health without paying.",
-  "price_rest": "Unlimited reports",
-  "price_once": "One payment",
-  "price_once_p": "You pay in the app and can add all the reports you want. There is no subscription and there are no ads.",
-  "faq_h": "Questions.",
-  "faq_p": "If yours is not here, write to us.",
-  "end_h": "Keep your lab results in Apple Health",
+  "nav_how": "Så fungerar det",
+  "nav_price": "Pris",
+  "flow_h": "Så fungerar det.",
+  "flow_p": "Tre steg, utan att skriva in resultaten för hand.",
+  "read_h": "Välj PDF:en så hittar appen resultaten",
+  "read_p": "Den kan ha en sida eller tjugo, vara digital eller inskannad. Appen hittar varje prov och kopierar dess värde, enhet och referensintervall.",
+  "duo_p": "På iPhone Duo och iPad ser du provsvaret och resultaten sida vid sida.",
+  "check_h": "Om ett värde ser fel ut frågar den dig",
+  "check_p": "Ett kalium på 41 är förmodligen 4,1 där kommat har försvunnit. Appen visar dig den raden i provsvaret, och du avgör om den ska rättas.",
+  "card_h": "Lägg till resultaten i Apple Hälsa",
+  "card_p": "Tryck på knappen så öppnas Hälsa med resultaten redo att sparas. Om ett prov inte kan läggas till talar appen om vilket och varför.",
+  "private_h": "PDF:en laddas inte upp någonstans.",
+  "private_p": "Lab Import läser den på din iPhone eller iPad, och du behöver inget konto.",
+  "languages_h": "Läser provsvar på 27 språk.",
+  "languages_p": "Om du har tagit blodprov i ett annat land kan du lägga till det också.",
+  "price_h": "Det första provsvaret är gratis.",
+  "price_p": "Vill du lägga till fler betalar du en gång.",
+  "price_first": "Första provsvaret",
+  "price_free": "Gratis",
+  "price_free_p": "Läs det, kontrollera det och lägg till det i Hälsa utan att betala.",
+  "price_rest": "Obegränsat antal provsvar",
+  "price_once": "En betalning",
+  "price_once_p": "Du betalar i appen och kan lägga till så många provsvar du vill. Det finns ingen prenumeration och ingen reklam.",
+  "faq_h": "Frågor.",
+  "faq_p": "Om din inte finns här, skriv till oss.",
+  "end_h": "Ha dina provsvar i Apple Hälsa",
   "ui": {
     "lab": "Exempellabbet",
     "person": "Maria Exempel",
@@ -40,16 +40,7 @@
     "result": "Resultat",
     "unit": "Enhet",
     "range": "Referens",
-    "section": "Klinisk kemi",
-    "we_read": "Vi läste",
-    "too_high": "För högt för att vara troligt. Ett decimalkomma kan saknas.",
-    "looks_right": "Det stämmer",
-    "fix": "Rätta",
-    "card": "Provsvar",
-    "count": "{n} resultat",
-    "reading": "Reading your report",
-    "is_right": "Is this value right?",
-    "ready": "Your card is ready"
+    "section": "Klinisk kemi"
   },
   "guide_slug": "lagg-till-provsvar-i-halsa-iphone",
   "guide": {
@@ -71,14 +62,14 @@
       {
         "h": "Om du har provsvaret som PDF",
         "p": [
-          "Lab Import gör om PDF:en till ett kort som Hälsa tar emot, med varje resultat på sin plats."
+          "Lab Import läser PDF:en och förbereder resultaten så att du kan lägga till dem i Hälsa."
         ],
         "steps": [
           "Hämta PDF:en från labbets webbplats eller mejl och spara den i Filer.",
           "Öppna Lab Import och välj PDF:en.",
           "Kontrollera de värden som appen var osäker på.",
-          "Bekräfta ditt namn och födelsedatum, som står på kortet.",
-          "Lägg till kortet i Hälsa."
+          "Bekräfta ditt namn och födelsedatum, som Hälsa sparar tillsammans med resultaten.",
+          "Lägg till resultaten i Hälsa."
         ]
       },
       {
@@ -115,7 +106,7 @@
       {
         "h": "Ett resultat är fel eller saknas",
         "p": [
-          "Rätta det i appen innan du lägger till kortet i Hälsa. Resultat utan standardkod kan inte vara med på kortet, och appen listar dem.",
+          "Rätta det i appen innan du lägger till resultaten i Hälsa. Vissa prover kan inte läggas till i Hälsa, och appen talar om vilka.",
           "Om det händer igen med samma labb, berätta vad labbet och analysen heter. Skicka inte provsvaret till oss: vi behöver det inte, och det är privat."
         ]
       },
@@ -128,7 +119,7 @@
       {
         "h": "Förklarar den mina resultat?",
         "p": [
-          "Nej. Lab Import flyttar resultaten från PDF:en till Hälsa. Fråga din läkare vad de betyder."
+          "Nej. Lab Import lägger bara till resultaten i Hälsa. Fråga din läkare vad de betyder."
         ]
       }
     ]
@@ -154,13 +145,13 @@
       {
         "h": "Apple Hälsa",
         "p": [
-          "Resultaten hamnar i Hälsa först när du lägger till kortet. Därefter lagras de av Hälsa enligt Apples integritetspolicy: {apple}. Lab Import läser inte det du redan har i Hälsa."
+          "Resultaten hamnar i Hälsa först när du lägger till dem. Därefter lagras de av Hälsa enligt Apples integritetspolicy: {apple}. Lab Import läser inte det du redan har i Hälsa."
         ]
       },
       {
-        "h": "Nyckeln som signerar kortet",
+        "h": "Nyckeln som signerar dina resultat",
         "p": [
-          "Hälsa tar bara emot signerade kort. Appen skapar nyckeln på din enhet, sparar den i nyckelringen och skickar den aldrig någonstans."
+          "Hälsa tar bara emot resultat med en digital signatur, som visar att ingen har ändrat dem. Appen skapar nyckeln på din enhet, sparar den i nyckelringen och skickar den aldrig någonstans."
         ]
       },
       {
@@ -179,7 +170,7 @@
       {
         "h": "När du delar",
         "p": [
-          "Om du delar ett kort eller ett provsvar går det till den app eller person du väljer."
+          "Om du delar dina resultat eller ett provsvar går de till den app eller person du väljer."
         ]
       },
       {

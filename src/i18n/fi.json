@@ -2,36 +2,36 @@
   "language_label": "Kieli",
   "home_title": "Lab Import: verikokeet PDF:stä Terveyteen",
   "home_description": "Lab Import lukee laboratoriotulostesi PDF:n iPhonessa tai iPadissa ja lisää tulokset Applen Terveys-appiin. Ei tiliä, eikä PDF:ää lähetetä minnekään.",
-  "home_h1": "Laboratoriotulokset PDF:stä Applen Terveys-appiin",
-  "home_lede": "Valitse laboratoriosta saamasi PDF. Lab Import lukee jokaisen tuloksen iPhonessasi tai iPadissasi, ja sinä lisäät ne Terveyteen.",
+  "home_h1": "Laboratorio­tulokset PDF:stä Applen Terveys-appiin",
+  "home_lede": "Valitse laboratoriosi PDF. Lab Import lukee tulokset, sinä tarkistat ne ja lisäät ne Terveyteen.",
   "home_soon": "Tulossa pian iPhonelle ja iPadille",
   "home_store": "Lataa App Storesta",
-  "nav_how": "How it works",
-  "nav_price": "Price",
-  "flow_h": "How it works.",
-  "flow_p": "Three steps, without typing your results by hand.",
-  "read_h": "Lukee tulokset niin kuin ne on painettu",
-  "read_p": "Yksi sivu tai kaksikymmentä, digitaalinen tai skannattu. Jokainen tulos säilyttää arvonsa, yksikkönsä ja viitevälinsä ja saa vakiokoodin, josta Terveys tunnistaa tutkimuksen.",
-  "duo_p": "On iPhone Duo and iPad, you see the report and the results side by side.",
-  "check_h": "Kysyy, kun jokin ei täsmää",
-  "check_p": "Kadonnutta desimaalipilkkua tai päivämäärää, joka voi olla maalis- tai huhtikuussa, ei arvata. Näet arvon raportin rivin vieressä ja päätät itse.",
-  "card_h": "Ja sitten Terveyteen",
-  "card_p": "Tuloksista tulee kortti, jonka lisäät Terveyteen. Jos jokin tulos on jätettävä pois, appi kertoo mikä ja miksi.",
-  "private_h": "PDF pysyy laitteessasi",
-  "private_p": "Tiliä ei ole, eikä raporttia lähetetä millekään palvelimelle. iPhonesi tai iPadisi lukee, tarkistaa ja luo kortin.",
-  "languages_h": "Tulokset 27 kielellä",
-  "languages_p": "Kävitkö verikokeessa toisessa maassa? Tulosten ei tarvitse olla iPhonesi kielellä.",
-  "price_h": "Ensimmäinen raportti on ilmainen",
-  "price_p": "Sen jälkeen maksat kerran ja tuot niin monta kuin haluat. Ei tilausta eikä mainoksia.",
-  "price_first": "First report",
-  "price_free": "Free",
-  "price_free_p": "Read it, check it and add it to Health without paying.",
-  "price_rest": "Unlimited reports",
-  "price_once": "One payment",
-  "price_once_p": "You pay in the app and can add all the reports you want. There is no subscription and there are no ads.",
-  "faq_h": "Questions.",
-  "faq_p": "If yours is not here, write to us.",
-  "end_h": "Keep your lab results in Apple Health",
+  "nav_how": "Näin se toimii",
+  "nav_price": "Hinta",
+  "flow_h": "Näin se toimii.",
+  "flow_p": "Kolme vaihetta, eikä tuloksia tarvitse kirjoittaa käsin.",
+  "read_h": "Valitse PDF, niin appi löytää tulokset",
+  "read_p": "Sivuja voi olla yksi tai kaksikymmentä, ja PDF voi olla digitaalinen tai skannattu. Appi etsii jokaisen kokeen ja kopioi sen arvon, yksikön ja viitevälin.",
+  "duo_p": "iPhone Duossa ja iPadissa näet raportin ja tulokset vierekkäin.",
+  "check_h": "Jos arvo näyttää virheeltä, appi kysyy sinulta",
+  "check_p": "Kalium 41 on luultavasti 4,1, josta on kadonnut pilkku. Appi näyttää sinulle sen rivin raportista, ja sinä päätät, korjataanko se.",
+  "card_h": "Lisää tulokset Applen Terveyteen",
+  "card_p": "Napauta painiketta, niin Terveys avautuu ja tulokset ovat valmiina tallennettaviksi. Jos jotakin koetta ei voi lisätä, appi kertoo minkä ja miksi.",
+  "private_h": "PDF:ää ei lähetetä minnekään.",
+  "private_p": "Lab Import lukee sen iPhonessasi tai iPadissasi, etkä tarvitse tiliä.",
+  "languages_h": "Lukee raportteja 27 kielellä.",
+  "languages_p": "Jos kävit verikokeessa toisessa maassa, voit lisätä senkin.",
+  "price_h": "Ensimmäinen raportti on ilmainen.",
+  "price_p": "Jos haluat lisätä useampia, maksat kerran.",
+  "price_first": "Ensimmäinen raportti",
+  "price_free": "Ilmainen",
+  "price_free_p": "Lue se, tarkista se ja lisää se Terveyteen maksamatta.",
+  "price_rest": "Rajattomasti raportteja",
+  "price_once": "Yksi maksu",
+  "price_once_p": "Maksat apissa ja voit lisätä niin monta raporttia kuin haluat. Ei tilausta eikä mainoksia.",
+  "faq_h": "Kysymyksiä.",
+  "faq_p": "Jos omasi ei ole täällä, kirjoita meille.",
+  "end_h": "Pidä tuloksesi Applen Terveydessä",
   "ui": {
     "lab": "Esimerkkilaboratorio",
     "person": "Maria Esimerkki",
@@ -40,16 +40,7 @@
     "result": "Tulos",
     "unit": "Yksikkö",
     "range": "Viiteväli",
-    "section": "Kliininen kemia",
-    "we_read": "Luettu",
-    "too_high": "Liian suuri ollakseen uskottava. Desimaalipilkku saattaa puuttua.",
-    "looks_right": "Oikein",
-    "fix": "Korjaa",
-    "card": "Tulokset",
-    "count": "{n} tulosta",
-    "reading": "Reading your report",
-    "is_right": "Is this value right?",
-    "ready": "Your card is ready"
+    "section": "Kliininen kemia"
   },
   "guide_slug": "lisaa-laboratoriotulokset-terveys-appiin-iphone",
   "guide": {
@@ -71,14 +62,14 @@
       {
         "h": "Jos sinulla on tulokset PDF:nä",
         "p": [
-          "Lab Import tekee PDF:stä kortin, jonka Terveys hyväksyy, ja jokainen tulos on paikallaan."
+          "Lab Import lukee PDF:n ja valmistelee tulokset, jotta voit lisätä ne Terveyteen."
         ],
         "steps": [
           "Lataa PDF laboratorion verkkosivuilta tai sähköpostista ja tallenna se Tiedostoihin.",
           "Avaa Lab Import ja valitse PDF.",
           "Tarkista arvot, joista appi ei ollut varma.",
-          "Vahvista nimesi ja syntymäaikasi, jotka tulevat korttiin.",
-          "Lisää kortti Terveyteen."
+          "Vahvista nimesi ja syntymäaikasi, jotka Terveys tallentaa tulosten kanssa.",
+          "Lisää tulokset Terveyteen."
         ]
       },
       {
@@ -115,7 +106,7 @@
       {
         "h": "Tulos on väärin tai puuttuu",
         "p": [
-          "Korjaa se apissa ennen kuin lisäät kortin Terveyteen. Tulokset, joilla ei ole vakiokoodia, eivät voi olla kortissa, ja appi luettelee ne.",
+          "Korjaa se apissa ennen kuin lisäät tulokset Terveyteen. Joitakin kokeita ei voi lisätä Terveyteen, ja appi kertoo mitkä.",
           "Jos sama toistuu saman laboratorion kanssa, kerro meille laboratorion ja tutkimuksen nimi. Älä lähetä meille raporttiasi: emme tarvitse sitä, ja se on yksityinen."
         ]
       },
@@ -128,7 +119,7 @@
       {
         "h": "Selittääkö se tulokseni?",
         "p": [
-          "Ei. Lab Import siirtää tulokset PDF:stä Terveyteen. Kysy lääkäriltäsi, mitä ne tarkoittavat."
+          "Ei. Lab Import vain lisää tulokset Terveyteen. Kysy lääkäriltäsi, mitä ne tarkoittavat."
         ]
       }
     ]
@@ -154,13 +145,13 @@
       {
         "h": "Applen Terveys",
         "p": [
-          "Tulokset siirtyvät Terveyteen vasta, kun lisäät kortin. Siitä lähtien Terveys säilyttää ne Applen tietosuojakäytännön mukaisesti: {apple}. Lab Import ei lue sitä, mitä Terveydessä jo on."
+          "Tulokset siirtyvät Terveyteen vasta, kun lisäät ne. Siitä lähtien Terveys säilyttää ne Applen tietosuojakäytännön mukaisesti: {apple}. Lab Import ei lue sitä, mitä Terveydessä jo on."
         ]
       },
       {
-        "h": "Avain, joka allekirjoittaa kortin",
+        "h": "Avain, joka allekirjoittaa tuloksesi",
         "p": [
-          "Terveys hyväksyy vain allekirjoitettuja kortteja. Appi luo avaimen laitteessasi, säilyttää sen avainnipussa eikä koskaan lähetä sitä minnekään."
+          "Terveys hyväksyy vain tuloksia, joissa on digitaalinen allekirjoitus. Se osoittaa, ettei kukaan ole muuttanut niitä. Appi luo avaimen laitteessasi, säilyttää sen avainnipussa eikä koskaan lähetä sitä minnekään."
         ]
       },
       {
@@ -179,7 +170,7 @@
       {
         "h": "Kun jaat",
         "p": [
-          "Jos jaat kortin tai raportin, se menee valitsemallesi apille tai henkilölle."
+          "Jos jaat tuloksesi tai raportin, ne menevät valitsemallesi apille tai henkilölle."
         ]
       },
       {

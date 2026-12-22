@@ -3,35 +3,35 @@
   "home_title": "Lab Import: badania krwi z PDF do aplikacji Zdrowie",
   "home_description": "Lab Import odczytuje PDF z wynikami badań na iPhonie lub iPadzie i dodaje wyniki do aplikacji Zdrowie firmy Apple. Bez konta, a PDF nigdy nie jest wysyłany do sieci.",
   "home_h1": "Wyniki badań z PDF w aplikacji Zdrowie",
-  "home_lede": "Wybierz PDF z laboratorium. Lab Import odczyta każdy wynik na Twoim iPhonie lub iPadzie, a Ty dodasz je do aplikacji Zdrowie.",
+  "home_lede": "Wybierz PDF z laboratorium. Lab Import odczyta wyniki, a Ty je sprawdzisz i dodasz do aplikacji Zdrowie.",
   "home_soon": "Wkrótce na iPhone’a i iPada",
   "home_store": "Pobierz w App Store",
-  "nav_how": "How it works",
-  "nav_price": "Price",
-  "flow_h": "How it works.",
-  "flow_p": "Three steps, without typing your results by hand.",
-  "read_h": "Czyta wyniki tak, jak je wydrukowano",
-  "read_p": "Jedna strona albo dwadzieścia, plik cyfrowy albo skan. Każdy wynik zachowuje wartość, jednostkę i zakres oraz dostaje standardowy kod, po którym Zdrowie rozpoznaje badanie.",
-  "duo_p": "On iPhone Duo and iPad, you see the report and the results side by side.",
-  "check_h": "Pyta, gdy coś się nie zgadza",
-  "check_p": "Zgubiony przecinek albo data, która może oznaczać marzec lub kwiecień, nie są zgadywane. Widzisz wartość obok tego wiersza w dokumencie i decydujesz.",
-  "card_h": "A potem do aplikacji Zdrowie",
-  "card_p": "Wyniki stają się kartą, którą dodajesz do aplikacji Zdrowie. Jeśli któryś trzeba pominąć, aplikacja powie, który i dlaczego.",
-  "private_h": "PDF zostaje na Twoim urządzeniu",
-  "private_p": "Nie ma konta, a wyniki nie są wysyłane na żaden serwer. To Twój iPhone lub iPad odczytuje, sprawdza i tworzy kartę.",
-  "languages_h": "Wyniki w 27 językach",
-  "languages_p": "Badanie krwi w innym kraju? Dokument nie musi być w języku Twojego iPhone’a.",
-  "price_h": "Pierwszy dokument jest za darmo",
-  "price_p": "Potem płacisz raz i importujesz, ile chcesz. Bez subskrypcji i bez reklam.",
-  "price_first": "First report",
-  "price_free": "Free",
-  "price_free_p": "Read it, check it and add it to Health without paying.",
-  "price_rest": "Unlimited reports",
-  "price_once": "One payment",
-  "price_once_p": "You pay in the app and can add all the reports you want. There is no subscription and there are no ads.",
-  "faq_h": "Questions.",
-  "faq_p": "If yours is not here, write to us.",
-  "end_h": "Keep your lab results in Apple Health",
+  "nav_how": "Jak to działa",
+  "nav_price": "Cena",
+  "flow_h": "Jak to działa.",
+  "flow_p": "Trzy kroki, bez ręcznego przepisywania wyników.",
+  "read_h": "Wybierz PDF, a aplikacja znajdzie wyniki",
+  "read_p": "Może mieć jedną stronę albo dwadzieścia, być cyfrowy lub zeskanowany. Aplikacja znajduje każde badanie i kopiuje jego wartość, jednostkę i zakres referencyjny.",
+  "duo_p": "Na iPhonie Duo i iPadzie widzisz dokument i wyniki obok siebie.",
+  "check_h": "Jeśli wartość wygląda na błędną, zapyta Cię",
+  "check_p": "Potas 41 to prawdopodobnie 4,1 bez przecinka. Aplikacja pokazuje Ci ten wiersz dokumentu, a Ty decydujesz, czy go poprawić.",
+  "card_h": "Dodaj wyniki do aplikacji Zdrowie",
+  "card_p": "Stuknij przycisk, a otworzy się Zdrowie z wynikami gotowymi do zapisania. Jeśli jakiegoś badania nie da się dodać, aplikacja powie Ci którego i dlaczego.",
+  "private_h": "PDF nie jest nigdzie wysyłany.",
+  "private_p": "Lab Import odczytuje go na Twoim iPhonie lub iPadzie i nie potrzebujesz konta.",
+  "languages_h": "Odczytuje wyniki w 27 językach.",
+  "languages_p": "Jeśli badanie krwi było robione w innym kraju, też możesz je dodać.",
+  "price_h": "Pierwszy dokument jest za darmo.",
+  "price_p": "Żeby dodać więcej, płacisz tylko raz.",
+  "price_first": "Pierwszy dokument",
+  "price_free": "Za darmo",
+  "price_free_p": "Odczytaj go, sprawdź i dodaj do aplikacji Zdrowie bez płacenia.",
+  "price_rest": "Dokumenty bez limitu",
+  "price_once": "Jedna płatność",
+  "price_once_p": "Płacisz w aplikacji i możesz dodać tyle dokumentów, ile chcesz. Nie ma subskrypcji ani reklam.",
+  "faq_h": "Pytania.",
+  "faq_p": "Jeśli nie ma tu Twojego, napisz do nas.",
+  "end_h": "Trzymaj wyniki badań w aplikacji Zdrowie",
   "ui": {
     "lab": "Laboratorium Przykład",
     "person": "Maria Przykładowa",
@@ -40,16 +40,7 @@
     "result": "Wynik",
     "unit": "Jednostka",
     "range": "Zakres",
-    "section": "Biochemia",
-    "we_read": "Odczytano",
-    "too_high": "Zbyt wysoka, by była wiarygodna. Może brakować przecinka.",
-    "looks_right": "Zgadza się",
-    "fix": "Popraw",
-    "card": "Wyniki badań",
-    "count": "Wyniki: {n}",
-    "reading": "Reading your report",
-    "is_right": "Is this value right?",
-    "ready": "Your card is ready"
+    "section": "Biochemia"
   },
   "guide_slug": "jak-dodac-wyniki-badan-krwi-do-aplikacji-zdrowie",
   "guide": {
@@ -71,14 +62,14 @@
       {
         "h": "Jeśli masz wyniki w pliku PDF",
         "p": [
-          "Lab Import zamienia PDF w kartę, którą przyjmuje Zdrowie, z każdym wynikiem na swoim miejscu."
+          "Lab Import odczytuje PDF i przygotowuje wyniki, żeby można je było dodać do aplikacji Zdrowie."
         ],
         "steps": [
           "Pobierz PDF ze strony lub z e-maila laboratorium i zapisz go w aplikacji Pliki.",
           "Otwórz Lab Import i wybierz PDF.",
           "Sprawdź wartości, których aplikacja nie była pewna.",
-          "Potwierdź imię, nazwisko i datę urodzenia, które znajdą się na karcie.",
-          "Dodaj kartę do aplikacji Zdrowie."
+          "Potwierdź imię, nazwisko i datę urodzenia, które Zdrowie zapisuje razem z wynikami.",
+          "Dodaj wyniki do aplikacji Zdrowie."
         ]
       },
       {
@@ -115,7 +106,7 @@
       {
         "h": "Wynik jest błędny albo go brakuje",
         "p": [
-          "Popraw go w aplikacji, zanim dodasz kartę do aplikacji Zdrowie. Wyniki bez standardowego kodu nie mogą trafić na kartę, a aplikacja je wymienia.",
+          "Popraw go w aplikacji, zanim dodasz wyniki do aplikacji Zdrowie. Niektórych badań nie da się dodać do aplikacji Zdrowie, a Lab Import powie Ci których.",
           "Jeśli to się powtarza z tym samym laboratorium, podaj nam nazwę laboratorium i badania. Prosimy, nie przysyłaj nam swoich wyników: nie są nam potrzebne i są prywatne."
         ]
       },
@@ -128,7 +119,7 @@
       {
         "h": "Czy wyjaśnia moje wyniki?",
         "p": [
-          "Nie. Lab Import przenosi wyniki z PDF do aplikacji Zdrowie. O ich znaczenie zapytaj lekarza."
+          "Nie. Lab Import tylko dodaje wyniki do aplikacji Zdrowie. O ich znaczenie zapytaj lekarza."
         ]
       }
     ]
@@ -154,13 +145,13 @@
       {
         "h": "Zdrowie firmy Apple",
         "p": [
-          "Wyniki trafiają do aplikacji Zdrowie dopiero wtedy, gdy dodasz kartę. Od tej chwili przechowuje je Zdrowie, zgodnie z polityką prywatności Apple: {apple}. Lab Import nie odczytuje tego, co już masz w aplikacji Zdrowie."
+          "Wyniki trafiają do aplikacji Zdrowie dopiero wtedy, gdy je dodasz. Od tej chwili przechowuje je Zdrowie, zgodnie z polityką prywatności Apple: {apple}. Lab Import nie odczytuje tego, co już masz w aplikacji Zdrowie."
         ]
       },
       {
-        "h": "Klucz, który podpisuje kartę",
+        "h": "Klucz, który podpisuje Twoje wyniki",
         "p": [
-          "Zdrowie przyjmuje tylko podpisane karty. Aplikacja tworzy klucz na Twoim urządzeniu, trzyma go w pęku kluczy i nigdy nigdzie go nie wysyła."
+          "Zdrowie przyjmuje tylko wyniki z podpisem cyfrowym, który pokazuje, że nikt ich nie zmienił. Aplikacja tworzy klucz na Twoim urządzeniu, trzyma go w pęku kluczy i nigdy nigdzie go nie wysyła."
         ]
       },
       {
@@ -179,7 +170,7 @@
       {
         "h": "Gdy coś udostępniasz",
         "p": [
-          "Jeśli udostępnisz kartę lub wyniki, trafią do wybranej przez Ciebie aplikacji lub osoby."
+          "Jeśli udostępnisz swoje wyniki lub dokument, trafią do wybranej przez Ciebie aplikacji lub osoby."
         ]
       },
       {

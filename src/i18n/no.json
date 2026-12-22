@@ -3,35 +3,35 @@
   "home_title": "Lab Import: blodprøver fra PDF til Helse",
   "home_description": "Lab Import leser PDF-en med prøvesvarene dine på iPhone eller iPad og legger resultatene til i Apple Helse. Ingen konto, og PDF-en blir aldri lastet opp.",
   "home_h1": "Prøvesvar fra PDF til Apple Helse",
-  "home_lede": "Velg PDF-en du fikk fra laboratoriet. Lab Import leser hvert resultat på din iPhone eller iPad, og du legger dem til i Helse.",
+  "home_lede": "Velg PDF-en fra laboratoriet. Lab Import leser resultatene, du sjekker dem og legger dem til i Helse.",
   "home_soon": "Kommer snart til iPhone og iPad",
   "home_store": "Last ned fra App Store",
-  "nav_how": "How it works",
-  "nav_price": "Price",
-  "flow_h": "How it works.",
-  "flow_p": "Three steps, without typing your results by hand.",
-  "read_h": "Leser prøvesvaret slik det er trykt",
-  "read_p": "Én side eller tjue, digitalt eller skannet. Hvert resultat beholder verdi, enhet og referanseområde og får standardkoden som Helse kjenner igjen prøven på.",
-  "duo_p": "On iPhone Duo and iPad, you see the report and the results side by side.",
-  "check_h": "Spør når noe ikke stemmer",
-  "check_p": "Et komma som er borte, eller en dato som kan være i mars eller april, blir aldri gjettet. Du ser verdien ved siden av linjen i prøvesvaret, og du bestemmer.",
-  "card_h": "Og så inn i Helse",
-  "card_p": "Resultatene blir et kort som du legger til i Helse. Hvis et resultat må utelates, sier appen hvilket og hvorfor.",
-  "private_h": "PDF-en blir på enheten din",
-  "private_p": "Det finnes ingen konto, og prøvesvaret sendes ikke til noen server. Din iPhone eller iPad leser, kontrollerer og lager kortet.",
-  "languages_h": "Prøvesvar på 27 språk",
-  "languages_p": "Tatt blodprøve i et annet land? Prøvesvaret trenger ikke å være på samme språk som iPhonen din.",
-  "price_h": "Det første prøvesvaret er gratis",
-  "price_p": "Etterpå betaler du én gang og importerer så mange du vil. Ikke noe abonnement og ingen reklame.",
-  "price_first": "First report",
-  "price_free": "Free",
-  "price_free_p": "Read it, check it and add it to Health without paying.",
-  "price_rest": "Unlimited reports",
-  "price_once": "One payment",
-  "price_once_p": "You pay in the app and can add all the reports you want. There is no subscription and there are no ads.",
-  "faq_h": "Questions.",
-  "faq_p": "If yours is not here, write to us.",
-  "end_h": "Keep your lab results in Apple Health",
+  "nav_how": "Slik fungerer det",
+  "nav_price": "Pris",
+  "flow_h": "Slik fungerer det.",
+  "flow_p": "Tre trinn, uten å skrive inn resultatene for hånd.",
+  "read_h": "Velg PDF-en, så finner appen resultatene",
+  "read_p": "Den kan ha én side eller tjue, være digital eller skannet. Appen finner hver prøve og kopierer verdien, enheten og referanseområdet.",
+  "duo_p": "På iPhone Duo og iPad ser du prøvesvaret og resultatene side om side.",
+  "check_h": "Hvis en verdi ser feil ut, spør den deg",
+  "check_p": "Et kalium på 41 er sannsynligvis 4,1 der kommaet har falt bort. Appen viser deg den linjen i prøvesvaret, og du avgjør om den skal rettes.",
+  "card_h": "Legg til resultatene i Apple Helse",
+  "card_p": "Trykk på knappen, så åpnes Helse med resultatene klare til å lagres. Hvis en prøve ikke kan legges til, forteller appen deg hvilken og hvorfor.",
+  "private_h": "PDF-en blir ikke lastet opp noe sted.",
+  "private_p": "Lab Import leser den på din iPhone eller iPad, og du trenger ingen konto.",
+  "languages_h": "Leser prøvesvar på 27 språk.",
+  "languages_p": "Hvis du har tatt en blodprøve i et annet land, kan du legge til den også.",
+  "price_h": "Det første prøvesvaret er gratis.",
+  "price_p": "Vil du legge til flere, betaler du én gang.",
+  "price_first": "Første prøvesvar",
+  "price_free": "Gratis",
+  "price_free_p": "Les det, sjekk det og legg det til i Helse uten å betale.",
+  "price_rest": "Ubegrenset antall prøvesvar",
+  "price_once": "Én betaling",
+  "price_once_p": "Du betaler i appen og kan legge til så mange prøvesvar du vil. Det er ikke noe abonnement og ingen reklame.",
+  "faq_h": "Spørsmål.",
+  "faq_p": "Hvis ditt ikke er her, kan du skrive til oss.",
+  "end_h": "Ha prøvesvarene dine i Apple Helse",
   "ui": {
     "lab": "Eksempellaboratoriet",
     "person": "Maria Eksempel",
@@ -40,16 +40,7 @@
     "result": "Resultat",
     "unit": "Enhet",
     "range": "Referanse",
-    "section": "Klinisk kjemi",
-    "we_read": "Vi leste",
-    "too_high": "For høyt til å være troverdig. Det kan mangle et komma.",
-    "looks_right": "Det stemmer",
-    "fix": "Rett",
-    "card": "Prøvesvar",
-    "count": "{n} resultater",
-    "reading": "Reading your report",
-    "is_right": "Is this value right?",
-    "ready": "Your card is ready"
+    "section": "Klinisk kjemi"
   },
   "guide_slug": "legg-til-blodprovesvar-i-helse-iphone",
   "guide": {
@@ -71,14 +62,14 @@
       {
         "h": "Hvis du har prøvesvaret som PDF",
         "p": [
-          "Lab Import gjør PDF-en om til et kort som Helse godtar, med hvert resultat på sin plass."
+          "Lab Import leser PDF-en og gjør resultatene klare, slik at du kan legge dem til i Helse."
         ],
         "steps": [
           "Last ned PDF-en fra nettstedet eller e-posten til laboratoriet og arkiver den i Filer.",
           "Åpne Lab Import og velg PDF-en.",
           "Kontroller verdiene appen var usikker på.",
-          "Bekreft navnet og fødselsdatoen din, som står på kortet.",
-          "Legg til kortet i Helse."
+          "Bekreft navnet og fødselsdatoen din, som Helse lagrer sammen med resultatene.",
+          "Legg til resultatene i Helse."
         ]
       },
       {
@@ -115,7 +106,7 @@
       {
         "h": "Et resultat er feil eller mangler",
         "p": [
-          "Rett det i appen før du legger til kortet i Helse. Resultater uten standardkode kan ikke være med på kortet, og appen lister dem opp.",
+          "Rett det i appen før du legger til resultatene i Helse. Noen prøver kan ikke legges til i Helse, og appen forteller deg hvilke.",
           "Hvis det skjer igjen med samme laboratorium, kan du fortelle oss navnet på laboratoriet og analysen. Ikke send oss prøvesvaret: vi trenger det ikke, og det er privat."
         ]
       },
@@ -128,7 +119,7 @@
       {
         "h": "Forklarer den resultatene mine?",
         "p": [
-          "Nei. Lab Import flytter resultatene fra PDF-en til Helse. Spør legen din hva de betyr."
+          "Nei. Lab Import legger bare til resultatene i Helse. Spør legen din hva de betyr."
         ]
       }
     ]
@@ -154,13 +145,13 @@
       {
         "h": "Apple Helse",
         "p": [
-          "Resultatene kommer inn i Helse først når du legger til kortet. Deretter lagres de av Helse etter Apples personvernregler: {apple}. Lab Import leser ikke det du allerede har i Helse."
+          "Resultatene kommer inn i Helse først når du legger dem til. Deretter lagres de av Helse etter Apples personvernregler: {apple}. Lab Import leser ikke det du allerede har i Helse."
         ]
       },
       {
-        "h": "Nøkkelen som signerer kortet",
+        "h": "Nøkkelen som signerer resultatene dine",
         "p": [
-          "Helse godtar bare signerte kort. Appen lager nøkkelen på enheten din, oppbevarer den i nøkkelringen og sender den aldri noe sted."
+          "Helse godtar bare resultater med en digital signatur, som viser at ingen har endret dem. Appen lager nøkkelen på enheten din, oppbevarer den i nøkkelringen og sender den aldri noe sted."
         ]
       },
       {
@@ -179,7 +170,7 @@
       {
         "h": "Når du deler",
         "p": [
-          "Hvis du deler et kort eller et prøvesvar, går det til appen eller personen du velger."
+          "Hvis du deler resultatene dine eller et prøvesvar, går de til appen eller personen du velger."
         ]
       },
       {

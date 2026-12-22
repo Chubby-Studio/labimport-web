@@ -69,19 +69,19 @@ const lines = Array.from({ length: 3 }, (_, i) => names.slice(i * 5, i * 5 + 7))
     </section>
 
     <section class="languages">
-      <div class="sheet"><h2 class="wide duo">{t.languages_h}. <span>{t.languages_p}</span></h2></div>
+      <div class="sheet"><h2 class="wide duo">{t.languages_h} <span>{t.languages_p}</span></h2></div>
       <div class="names wide" aria-hidden="true">{lines.map((line) => <div>{line.map((n) => <span lang={n.lang}>{n.name}</span>)}</div>)}</div>
     </section>
 
     <section class="sheet">
       <div class="panel private">
-        <div class="panel-text"><h2 class="wide duo">{t.private_h}. <span>{t.private_p}</span></h2><p><a href={pagePath(code, "privacy")}>{t.privacy.title}</a></p></div>
+        <div class="panel-text"><h2 class="wide duo">{t.private_h} <span>{t.private_p}</span></h2><p><a href={pagePath(code, "privacy")}>{t.privacy.title}</a></p></div>
         <img class="device" src="/assets/app/duo-closed.webp" width="1000" height="1396" alt="" loading="lazy">
       </div>
     </section>
 
     <section class="sheet" id="price">
-      <h2 class="wide duo">{t.price_h}. <span>{t.price_p}</span></h2>
+      <h2 class="wide duo">{t.price_h} <span>{t.price_p}</span></h2>
       <div class="prices">
         <div><h3>{t.price_first}</h3><p class="wide amount">{t.price_free}</p><p>{t.price_free_p}</p></div>
         <div><h3>{t.price_rest}</h3><p class="wide amount">{t.price_once}</p><p>{t.price_once_p}</p></div>

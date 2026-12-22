@@ -3,35 +3,35 @@
   "home_title": "Lab Import: bloeduitslagen uit pdf in Gezondheid",
   "home_description": "Lab Import leest de pdf van je labuitslag op je iPhone of iPad en zet de resultaten in Apple Gezondheid. Zonder account, en de pdf wordt nooit geüpload.",
   "home_h1": "Van labuitslag in pdf naar Apple Gezondheid",
-  "home_lede": "Kies de pdf die je van het lab hebt gekregen. Lab Import leest elk resultaat op je iPhone of iPad en jij voegt ze toe aan Gezondheid.",
+  "home_lede": "Kies de pdf van je lab. Lab Import leest de resultaten, jij controleert ze en voegt ze toe aan Gezondheid.",
   "home_soon": "Binnenkort voor iPhone en iPad",
   "home_store": "Download in de App Store",
-  "nav_how": "How it works",
-  "nav_price": "Price",
-  "flow_h": "How it works.",
-  "flow_p": "Three steps, without typing your results by hand.",
-  "read_h": "Leest de uitslag zoals die gedrukt is",
-  "read_p": "Eén pagina of twintig, digitaal of gescand. Elk resultaat houdt zijn waarde, eenheid en referentie, en krijgt de standaardcode waaraan Gezondheid de test herkent.",
-  "duo_p": "On iPhone Duo and iPad, you see the report and the results side by side.",
-  "check_h": "Vraagt het als er iets niet klopt",
-  "check_p": "Een verdwenen komma of een datum die in maart of april kan zijn, wordt nooit gegokt. Je ziet de waarde naast die regel van je uitslag en jij beslist.",
-  "card_h": "En dan naar Gezondheid",
-  "card_p": "De resultaten worden een kaart die je aan Gezondheid toevoegt. Moet er een resultaat afvallen, dan zegt de app welk en waarom.",
-  "private_h": "De pdf blijft op je apparaat",
-  "private_p": "Er is geen account en je uitslag wordt naar geen enkele server gestuurd. Je iPhone of iPad leest, controleert en maakt de kaart.",
-  "languages_h": "Uitslagen in 27 talen",
-  "languages_p": "Bloed laten prikken in een ander land? De uitslag hoeft niet in de taal van je iPhone te zijn.",
-  "price_h": "De eerste uitslag is gratis",
-  "price_p": "Daarna betaal je één keer en importeer je er zoveel als je wilt. Geen abonnement en geen reclame.",
-  "price_first": "First report",
-  "price_free": "Free",
-  "price_free_p": "Read it, check it and add it to Health without paying.",
-  "price_rest": "Unlimited reports",
-  "price_once": "One payment",
-  "price_once_p": "You pay in the app and can add all the reports you want. There is no subscription and there are no ads.",
-  "faq_h": "Questions.",
-  "faq_p": "If yours is not here, write to us.",
-  "end_h": "Keep your lab results in Apple Health",
+  "nav_how": "Zo werkt het",
+  "nav_price": "Prijs",
+  "flow_h": "Zo werkt het.",
+  "flow_p": "Drie stappen, zonder de resultaten over te typen.",
+  "read_h": "Kies de pdf en de app vindt de resultaten",
+  "read_p": "Hij kan één pagina hebben of twintig, digitaal of gescand zijn. De app vindt elke test en neemt de waarde, de eenheid en het referentie-interval over.",
+  "duo_p": "Op de iPhone Duo en iPad zie je de uitslag en de resultaten naast elkaar.",
+  "check_h": "Lijkt een waarde niet te kloppen, dan vraagt de app het je",
+  "check_p": "Een kalium van 41 is waarschijnlijk een 4,1 waarvan de komma is weggevallen. De app laat je die regel van de uitslag zien en jij beslist of je hem verbetert.",
+  "card_h": "Voeg de resultaten toe aan Apple Gezondheid",
+  "card_p": "Tik op de knop en Gezondheid gaat open met de resultaten klaar om te bewaren. Als een test niet kan worden toegevoegd, vertelt de app je welke en waarom.",
+  "private_h": "De pdf wordt nergens naartoe geüpload.",
+  "private_p": "Lab Import leest hem op je iPhone of iPad, en je hebt geen account nodig.",
+  "languages_h": "Leest uitslagen in 27 talen.",
+  "languages_p": "Heb je in een ander land bloed laten prikken? Die uitslag kun je ook toevoegen.",
+  "price_h": "De eerste uitslag is gratis.",
+  "price_p": "Wil je er meer toevoegen, dan betaal je één keer.",
+  "price_first": "Eerste uitslag",
+  "price_free": "Gratis",
+  "price_free_p": "Lees hem in, controleer hem en voeg hem toe aan Gezondheid zonder te betalen.",
+  "price_rest": "Onbeperkt uitslagen",
+  "price_once": "Eén betaling",
+  "price_once_p": "Je betaalt in de app en kunt zoveel uitslagen toevoegen als je wilt. Er is geen abonnement en geen reclame.",
+  "faq_h": "Vragen.",
+  "faq_p": "Staat die van jou er niet bij? Schrijf ons.",
+  "end_h": "Bewaar je labuitslagen in Apple Gezondheid",
   "ui": {
     "lab": "Voorbeeldlab",
     "person": "Maria Voorbeeld",
@@ -40,16 +40,7 @@
     "result": "Resultaat",
     "unit": "Eenheid",
     "range": "Referentie",
-    "section": "Klinische chemie",
-    "we_read": "Gelezen",
-    "too_high": "Te hoog om geloofwaardig te zijn. Misschien ontbreekt er een komma.",
-    "looks_right": "Klopt",
-    "fix": "Verbeter",
-    "card": "Labuitslag",
-    "count": "{n} resultaten",
-    "reading": "Reading your report",
-    "is_right": "Is this value right?",
-    "ready": "Your card is ready"
+    "section": "Klinische chemie"
   },
   "guide_slug": "bloeduitslagen-toevoegen-aan-gezondheid-iphone",
   "guide": {
@@ -71,14 +62,14 @@
       {
         "h": "Als je de uitslag als pdf hebt",
         "p": [
-          "Lab Import maakt van de pdf een kaart die Gezondheid accepteert, met elk resultaat op zijn plek."
+          "Lab Import leest de pdf en zet de resultaten klaar, zodat je ze aan Gezondheid kunt toevoegen."
         ],
         "steps": [
           "Download de pdf van de website of uit de e-mail van je lab en bewaar hem in Bestanden.",
           "Open Lab Import en kies de pdf.",
           "Controleer de waarden waar de app niet zeker van was.",
-          "Bevestig je naam en geboortedatum, die op de kaart komen.",
-          "Voeg de kaart toe aan Gezondheid."
+          "Bevestig je naam en geboortedatum, die Gezondheid bij de resultaten bewaart.",
+          "Voeg de resultaten toe aan Gezondheid."
         ]
       },
       {
@@ -115,7 +106,7 @@
       {
         "h": "Een resultaat klopt niet of ontbreekt",
         "p": [
-          "Verbeter het in de app voordat je de kaart aan Gezondheid toevoegt. Resultaten zonder standaardcode kunnen niet op de kaart, en de app noemt ze.",
+          "Verbeter het in de app voordat je de resultaten aan Gezondheid toevoegt. Sommige tests kunnen niet aan Gezondheid worden toegevoegd, en de app vertelt je welke.",
           "Gebeurt het weer bij hetzelfde lab, laat ons dan de naam van het lab en van de test weten. Stuur ons je uitslag niet: we hebben hem niet nodig en hij is privé."
         ]
       },
@@ -128,7 +119,7 @@
       {
         "h": "Legt het mijn uitslagen uit?",
         "p": [
-          "Nee. Lab Import zet de resultaten van de pdf over naar Gezondheid. Vraag je arts wat ze betekenen."
+          "Nee. Lab Import voegt de resultaten alleen toe aan Gezondheid. Vraag je arts wat ze betekenen."
         ]
       }
     ]
@@ -154,13 +145,13 @@
       {
         "h": "Apple Gezondheid",
         "p": [
-          "De resultaten komen pas in Gezondheid als je de kaart toevoegt. Vanaf dan bewaart Gezondheid ze volgens het privacybeleid van Apple: {apple}. Lab Import leest niet wat er al in Gezondheid staat."
+          "De resultaten komen pas in Gezondheid als jij ze toevoegt. Vanaf dan bewaart Gezondheid ze volgens het privacybeleid van Apple: {apple}. Lab Import leest niet wat er al in Gezondheid staat."
         ]
       },
       {
-        "h": "De sleutel die de kaart ondertekent",
+        "h": "De sleutel die je resultaten ondertekent",
         "p": [
-          "Gezondheid accepteert alleen ondertekende kaarten. De app maakt de sleutel op je apparaat, bewaart hem in de sleutelhanger en stuurt hem nooit ergens heen."
+          "Gezondheid accepteert alleen resultaten met een digitale handtekening, die laat zien dat niemand ze heeft gewijzigd. De app maakt de sleutel op je apparaat, bewaart hem in de sleutelhanger en stuurt hem nooit ergens heen."
         ]
       },
       {
@@ -179,7 +170,7 @@
       {
         "h": "Als je deelt",
         "p": [
-          "Deel je een kaart of een uitslag, dan gaat die naar de app of persoon die je kiest."
+          "Deel je je resultaten of een uitslag, dan gaan die naar de app of persoon die je kiest."
         ]
       },
       {

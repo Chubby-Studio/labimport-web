@@ -3,35 +3,35 @@
   "home_title": "Lab Import: Blutwerte aus PDF in Apple Health",
   "home_description": "Lab Import liest das PDF deines Laborbefunds auf deinem iPhone oder iPad und fügt die Werte zu Apple Health hinzu. Ohne Konto, und das PDF wird nie hochgeladen.",
   "home_h1": "Vom Laborbefund als PDF in Apple Health",
-  "home_lede": "Wähle das PDF, das du vom Labor bekommen hast. Lab Import liest jeden Wert auf deinem iPhone oder iPad, und du fügst sie zu Health hinzu.",
+  "home_lede": "Wähle das PDF von deinem Labor. Lab Import liest die Werte, du prüfst sie und fügst sie zu Health hinzu.",
   "home_soon": "Bald für iPhone und iPad",
   "home_store": "Im App Store laden",
-  "nav_how": "How it works",
-  "nav_price": "Price",
-  "flow_h": "How it works.",
-  "flow_p": "Three steps, without typing your results by hand.",
-  "read_h": "Liest den Befund, wie er gedruckt ist",
-  "read_p": "Eine Seite oder zwanzig, digital oder gescannt. Jedes Ergebnis behält Wert, Einheit und Referenzbereich und bekommt den Standardcode, an dem Health den Test erkennt.",
-  "duo_p": "On iPhone Duo and iPad, you see the report and the results side by side.",
-  "check_h": "Fragt nach, wenn etwas nicht stimmt",
-  "check_p": "Ein verlorenes Komma oder ein Datum, das im März oder April liegen könnte, wird nie geraten. Du siehst den Wert neben der Zeile deines Befunds und entscheidest.",
-  "card_h": "Und dann in Health",
-  "card_p": "Aus den Ergebnissen wird eine Karte, die du zu Health hinzufügst. Muss ein Ergebnis fehlen, sagt dir die App, welches und warum.",
-  "private_h": "Das PDF bleibt auf deinem Gerät",
-  "private_p": "Es gibt kein Konto, und dein Befund wird an keinen Server gesendet. Dein iPhone oder iPad liest, prüft und erstellt die Karte.",
-  "languages_h": "Befunde in 27 Sprachen",
-  "languages_p": "Blut im Ausland abnehmen lassen? Der Befund muss nicht in der Sprache deines iPhone sein.",
-  "price_h": "Der erste Befund ist kostenlos",
-  "price_p": "Danach zahlst du einmal und importierst so viele, wie du willst. Kein Abo und keine Werbung.",
-  "price_first": "First report",
-  "price_free": "Free",
-  "price_free_p": "Read it, check it and add it to Health without paying.",
-  "price_rest": "Unlimited reports",
-  "price_once": "One payment",
-  "price_once_p": "You pay in the app and can add all the reports you want. There is no subscription and there are no ads.",
-  "faq_h": "Questions.",
-  "faq_p": "If yours is not here, write to us.",
-  "end_h": "Keep your lab results in Apple Health",
+  "nav_how": "So funktioniert’s",
+  "nav_price": "Preis",
+  "flow_h": "So funktioniert’s.",
+  "flow_p": "Drei Schritte, ohne die Werte abzutippen.",
+  "read_h": "Wähle das PDF, und die App findet die Werte",
+  "read_p": "Es kann eine Seite haben oder zwanzig, digital oder gescannt sein. Die App findet jeden Test und übernimmt Wert, Einheit und Referenzbereich.",
+  "duo_p": "Auf dem iPhone Duo und dem iPad siehst du Befund und Werte nebeneinander.",
+  "check_h": "Wenn ein Wert falsch aussieht, fragt sie dich",
+  "check_p": "Ein Kalium von 41 ist wahrscheinlich eine 4,1, der das Komma fehlt. Die App zeigt dir diese Zeile im Befund, und du entscheidest, ob du sie korrigierst.",
+  "card_h": "Füge die Werte zu Apple Health hinzu",
+  "card_p": "Tippe auf den Knopf, und Health öffnet sich mit den Werten, bereit zum Sichern. Wenn sich ein Test nicht hinzufügen lässt, sagt dir die App, welcher und warum.",
+  "private_h": "Das PDF wird nirgendwo hochgeladen.",
+  "private_p": "Lab Import liest es auf deinem iPhone oder iPad, und du brauchst kein Konto.",
+  "languages_h": "Liest Befunde in 27 Sprachen.",
+  "languages_p": "Wenn du in einem anderen Land Blut abnehmen lassen hast, kannst du auch diesen Befund hinzufügen.",
+  "price_h": "Der erste Befund ist kostenlos.",
+  "price_p": "Für weitere zahlst du ein einziges Mal.",
+  "price_first": "Erster Befund",
+  "price_free": "Kostenlos",
+  "price_free_p": "Lies ihn ein, prüfe ihn und füge ihn zu Health hinzu, ohne zu zahlen.",
+  "price_rest": "Unbegrenzt viele Befunde",
+  "price_once": "Einmal zahlen",
+  "price_once_p": "Du zahlst in der App und kannst so viele Befunde hinzufügen, wie du willst. Es gibt kein Abo und keine Werbung.",
+  "faq_h": "Fragen.",
+  "faq_p": "Wenn deine hier fehlt, schreib uns.",
+  "end_h": "Deine Laborwerte in Apple Health",
   "ui": {
     "lab": "Musterlabor",
     "person": "Maria Muster",
@@ -40,16 +40,7 @@
     "result": "Ergebnis",
     "unit": "Einheit",
     "range": "Referenz",
-    "section": "Klinische Chemie",
-    "we_read": "Gelesen",
-    "too_high": "Zu hoch, um glaubhaft zu sein. Vielleicht fehlt ein Komma.",
-    "looks_right": "Stimmt so",
-    "fix": "Korrigieren",
-    "card": "Laborwerte",
-    "count": "{n} Ergebnisse",
-    "reading": "Reading your report",
-    "is_right": "Is this value right?",
-    "ready": "Your card is ready"
+    "section": "Klinische Chemie"
   },
   "guide_slug": "blutwerte-in-apple-health-eintragen",
   "guide": {
@@ -71,14 +62,14 @@
       {
         "h": "Wenn du den Befund als PDF hast",
         "p": [
-          "Lab Import macht aus dem PDF eine Karte, die Health annimmt, mit jedem Ergebnis an seinem Platz."
+          "Lab Import liest das PDF und bereitet die Werte vor, damit du sie zu Health hinzufügen kannst."
         ],
         "steps": [
           "Lade das PDF von der Website oder aus der E-Mail deines Labors und sichere es in Dateien.",
           "Öffne Lab Import und wähle das PDF.",
           "Prüfe die Werte, bei denen die App nicht sicher war.",
-          "Bestätige deinen Namen und dein Geburtsdatum, die auf der Karte stehen.",
-          "Füge die Karte zu Health hinzu."
+          "Bestätige deinen Namen und dein Geburtsdatum, die Health zusammen mit den Werten speichert.",
+          "Füge die Werte zu Health hinzu."
         ]
       },
       {
@@ -115,7 +106,7 @@
       {
         "h": "Ein Ergebnis ist falsch oder fehlt",
         "p": [
-          "Korrigiere es in der App, bevor du die Karte zu Health hinzufügst. Ergebnisse ohne Standardcode können nicht auf die Karte, und die App listet sie auf.",
+          "Korrigiere es in der App, bevor du die Werte zu Health hinzufügst. Manche Tests lassen sich nicht zu Health hinzufügen, und die App sagt dir, welche.",
           "Wenn es beim selben Labor wieder passiert, nenne uns das Labor und den Test. Bitte schick uns nicht deinen Befund: Wir brauchen ihn nicht, und er ist privat."
         ]
       },
@@ -128,7 +119,7 @@
       {
         "h": "Erklärt es meine Werte?",
         "p": [
-          "Nein. Lab Import bringt die Ergebnisse vom PDF in Health. Was sie bedeuten, weiß dein Arzt oder deine Ärztin."
+          "Nein. Lab Import fügt die Werte nur zu Health hinzu. Was sie bedeuten, weiß dein Arzt oder deine Ärztin."
         ]
       }
     ]
@@ -154,13 +145,13 @@
       {
         "h": "Apple Health",
         "p": [
-          "Die Ergebnisse kommen erst in Health, wenn du die Karte hinzufügst. Ab dann speichert Health sie nach der Datenschutzrichtlinie von Apple: {apple}. Lab Import liest nicht, was schon in Health steht."
+          "Die Werte kommen erst in Health, wenn du sie hinzufügst. Ab dann speichert Health sie nach der Datenschutzrichtlinie von Apple: {apple}. Lab Import liest nicht, was schon in Health steht."
         ]
       },
       {
-        "h": "Der Schlüssel, der die Karte signiert",
+        "h": "Der Schlüssel, der deine Werte signiert",
         "p": [
-          "Health nimmt nur signierte Karten an. Die App erzeugt den Schlüssel auf deinem Gerät, bewahrt ihn im Schlüsselbund auf und sendet ihn nie irgendwohin."
+          "Health nimmt nur Werte mit einer digitalen Signatur an, die zeigt, dass niemand sie verändert hat. Die App erzeugt den Schlüssel auf deinem Gerät, bewahrt ihn im Schlüsselbund auf und sendet ihn nie irgendwohin."
         ]
       },
       {
@@ -179,7 +170,7 @@
       {
         "h": "Wenn du teilst",
         "p": [
-          "Wenn du eine Karte oder einen Befund teilst, geht er an die App oder Person, die du auswählst."
+          "Wenn du deine Werte oder einen Befund teilst, gehen sie an die App oder Person, die du auswählst."
         ]
       },
       {

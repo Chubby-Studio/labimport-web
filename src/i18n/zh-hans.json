@@ -3,35 +3,35 @@
   "home_title": "Lab Import：把化验单 PDF 导入“健康”",
   "home_description": "Lab Import 在 iPhone 或 iPad 上读取化验单 PDF，并把结果添加到 Apple“健康”。无需账户，PDF 也不会上传。",
   "home_h1": "把化验单 PDF 添加到 Apple“健康”",
-  "home_lede": "选择化验机构给您的 PDF。Lab Import 在您的 iPhone 或 iPad 上读取每一项结果，由您添加到“健康”。",
+  "home_lede": "选择化验机构提供的 PDF。Lab Import 读取结果，您核对后添加到“健康”。",
   "home_soon": "即将登陆 iPhone 和 iPad",
   "home_store": "从 App Store 下载",
-  "nav_how": "How it works",
-  "nav_price": "Price",
-  "flow_h": "How it works.",
-  "flow_p": "Three steps, without typing your results by hand.",
-  "read_h": "按照化验单上印的内容读取",
-  "read_p": "一页或二十页，电子版或扫描件都可以。每项结果都保留数值、单位和参考范围，并配上“健康”用来识别检验项目的标准代码。",
-  "duo_p": "On iPhone Duo and iPad, you see the report and the results side by side.",
-  "check_h": "发现不对劲，就会问您",
-  "check_p": "丢失的小数点，或者既像三月又像四月的日期，绝不靠猜。您可以对照化验单上的那一行查看数值，由您决定。",
-  "card_h": "然后进入“健康”",
-  "card_p": "结果会变成一张卡片，由您添加到“健康”。如果有结果无法放入，App 会告诉您是哪一项以及原因。",
-  "private_h": "PDF 不会离开您的设备",
-  "private_p": "没有账户，化验单也不会发送到任何服务器。读取、核对和制作卡片都由您的 iPhone 或 iPad 完成。",
-  "languages_h": "支持 27 种语言的化验单",
-  "languages_p": "在别的国家验过血？化验单不必和 iPhone 使用同一种语言。",
-  "price_h": "第一份化验单免费",
-  "price_p": "之后只需付费一次，想导入多少就导入多少。没有订阅，也没有广告。",
-  "price_first": "First report",
-  "price_free": "Free",
-  "price_free_p": "Read it, check it and add it to Health without paying.",
-  "price_rest": "Unlimited reports",
-  "price_once": "One payment",
-  "price_once_p": "You pay in the app and can add all the reports you want. There is no subscription and there are no ads.",
-  "faq_h": "Questions.",
-  "faq_p": "If yours is not here, write to us.",
-  "end_h": "Keep your lab results in Apple Health",
+  "nav_how": "使用方法",
+  "nav_price": "价格",
+  "flow_h": "使用方法。",
+  "flow_p": "只需三步，无需手动输入结果。",
+  "read_h": "选择 PDF，App 会找到结果",
+  "read_p": "一页或二十页，电子版或扫描件都可以。App 会找到每一项化验，并复制它的数值、单位和参考范围。",
+  "duo_p": "在 iPhone Duo 和 iPad 上，化验单和结果会并排显示。",
+  "check_h": "如果数值看起来有误，App 会问您",
+  "check_p": "钾 41 很可能是丢了小数点的 4.1。App 会显示化验单上的那一行，由您决定是否更正。",
+  "card_h": "把结果添加到 Apple“健康”",
+  "card_p": "轻点按钮，“健康”就会打开，结果已准备好存储。如果某项化验无法添加，App 会告诉您是哪一项以及原因。",
+  "private_h": "PDF 不会上传到任何地方。",
+  "private_p": "Lab Import 在您的 iPhone 或 iPad 上读取 PDF，您无需注册账户。",
+  "languages_h": "可读取 27 种语言的化验单。",
+  "languages_p": "如果您在其他国家验过血，也可以把结果添加进来。",
+  "price_h": "第一份化验单免费。",
+  "price_p": "想添加更多，只需付费一次。",
+  "price_first": "第一份化验单",
+  "price_free": "免费",
+  "price_free_p": "读取、核对并添加到“健康”，无需付费。",
+  "price_rest": "化验单数量不限",
+  "price_once": "一次付费",
+  "price_once_p": "在 App 中付费后，想添加多少化验单都可以。没有订阅，也没有广告。",
+  "faq_h": "常见问题。",
+  "faq_p": "如果这里没有您的问题，请写信给我们。",
+  "end_h": "把化验结果保存在 Apple“健康”中",
   "ui": {
     "lab": "示例检验所",
     "person": "李示例",
@@ -40,16 +40,7 @@
     "result": "结果",
     "unit": "单位",
     "range": "参考范围",
-    "section": "生化",
-    "we_read": "读取到",
-    "too_high": "数值过高，不可信。可能漏了小数点。",
-    "looks_right": "没问题",
-    "fix": "修改",
-    "card": "化验结果",
-    "count": "{n} 项结果",
-    "reading": "Reading your report",
-    "is_right": "Is this value right?",
-    "ready": "Your card is ready"
+    "section": "生化"
   },
   "guide_slug": "ba-huayandan-tianjia-dao-iphone-jiankang",
   "guide": {
@@ -71,14 +62,14 @@
       {
         "h": "如果您有化验单 PDF",
         "p": [
-          "Lab Import 会把 PDF 变成“健康”可以接收的卡片，每项结果都放在正确的位置。"
+          "Lab Import 读取 PDF 并准备好结果，供您添加到“健康”。"
         ],
         "steps": [
           "从化验机构的网站或邮件下载 PDF，存储到“文件”。",
           "打开 Lab Import，选择该 PDF。",
           "核对 App 没有把握的数值。",
-          "确认您的姓名和出生日期，它们会显示在卡片上。",
-          "把卡片添加到“健康”。"
+          "确认您的姓名和出生日期，“健康”会将它们与结果一起保存。",
+          "把结果添加到“健康”。"
         ]
       },
       {
@@ -115,7 +106,7 @@
       {
         "h": "结果有误或缺失",
         "p": [
-          "请在把卡片添加到“健康”之前，先在 App 中更正。没有标准代码的结果无法放入卡片，App 会将它们列出。",
+          "请在把结果添加到“健康”之前，先在 App 中更正。有些化验无法添加到“健康”，App 会告诉您是哪些。",
           "如果同一家化验机构再次出现这种情况，请告诉我们机构名称和项目名称。请不要把化验单发给我们：我们不需要它，而且它属于您的隐私。"
         ]
       },
@@ -128,7 +119,7 @@
       {
         "h": "它会解释我的结果吗？",
         "p": [
-          "不会。Lab Import 只负责把结果从 PDF 转到“健康”。结果的含义请咨询医生。"
+          "不会。Lab Import 只负责把结果添加到“健康”。结果的含义请咨询医生。"
         ]
       }
     ]
@@ -154,13 +145,13 @@
       {
         "h": "Apple“健康”",
         "p": [
-          "只有在您添加卡片时，结果才会进入“健康”。此后由“健康”按照 Apple 的隐私政策保存：{apple}。Lab Import 不会读取“健康”中已有的内容。"
+          "只有在您添加时，结果才会进入“健康”。此后由“健康”按照 Apple 的隐私政策保存：{apple}。Lab Import 不会读取“健康”中已有的内容。"
         ]
       },
       {
-        "h": "为卡片签名的密钥",
+        "h": "为您的结果签名的密钥",
         "p": [
-          "“健康”只接受经过签名的卡片。App 在您的设备上生成密钥，保存在钥匙串中，绝不会发送到任何地方。"
+          "“健康”只接受带有数字签名的结果，签名表明没有人改动过它们。App 在您的设备上生成密钥，保存在钥匙串中，绝不会发送到任何地方。"
         ]
       },
       {
@@ -179,7 +170,7 @@
       {
         "h": "当您共享时",
         "p": [
-          "如果您共享卡片或化验单，它会发送给您选择的 App 或联系人。"
+          "如果您共享结果或化验单，它们会发送给您选择的 App 或联系人。"
         ]
       },
       {

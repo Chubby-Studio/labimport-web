@@ -3,35 +3,35 @@
   "home_title": "Lab Import: PDF kan tahlilini Sağlık’a aktarın",
   "home_description": "Lab Import, tahlil sonuçlarınızın PDF’ini iPhone’unuzda veya iPad’inizde okur ve sonuçları Apple Sağlık’a ekler. Hesap gerekmez, PDF hiçbir yere yüklenmez.",
   "home_h1": "PDF tahlil sonuçlarınız Apple Sağlık’ta",
-  "home_lede": "Laboratuvarın verdiği PDF’i seçin. Lab Import her sonucu iPhone’unuzda veya iPad’inizde okur, siz de Sağlık’a eklersiniz.",
+  "home_lede": "Laboratuvarınızın PDF’ini seçin. Lab Import sonuçları okur, siz de kontrol edip Sağlık’a eklersiniz.",
   "home_soon": "Yakında iPhone ve iPad’de",
   "home_store": "App Store’dan indirin",
-  "nav_how": "How it works",
-  "nav_price": "Price",
-  "flow_h": "How it works.",
-  "flow_p": "Three steps, without typing your results by hand.",
-  "read_h": "Raporu basıldığı gibi okur",
-  "read_p": "Bir sayfa ya da yirmi, dijital ya da taranmış. Her sonuç değerini, birimini ve aralığını korur ve Sağlık’ın testi tanımasını sağlayan standart kodu alır.",
-  "duo_p": "On iPhone Duo and iPad, you see the report and the results side by side.",
-  "check_h": "Bir şey ters görünürse sorar",
-  "check_p": "Kaybolmuş bir virgül ya da mart da nisan da olabilecek bir tarih tahmin edilmez. Değeri raporunuzdaki satırın yanında görür, kararı siz verirsiniz.",
-  "card_h": "Sonra Sağlık’a gider",
-  "card_p": "Sonuçlar, Sağlık’a eklediğiniz bir karta dönüşür. Bir sonucun dışarıda kalması gerekirse uygulama hangisi olduğunu ve nedenini söyler.",
-  "private_h": "PDF aygıtınızda kalır",
-  "private_p": "Hesap yok ve raporunuz hiçbir sunucuya gönderilmez. Okuyan, denetleyen ve kartı oluşturan iPhone’unuz veya iPad’inizdir.",
-  "languages_h": "27 dilde rapor",
-  "languages_p": "Başka bir ülkede kan tahlili mi yaptırdınız? Raporun iPhone’unuzun dilinde olması gerekmez.",
-  "price_h": "İlk rapor ücretsiz",
-  "price_p": "Sonrasında bir kez ödersiniz ve istediğiniz kadar rapor aktarırsınız. Abonelik yok, reklam yok.",
-  "price_first": "First report",
-  "price_free": "Free",
-  "price_free_p": "Read it, check it and add it to Health without paying.",
-  "price_rest": "Unlimited reports",
-  "price_once": "One payment",
-  "price_once_p": "You pay in the app and can add all the reports you want. There is no subscription and there are no ads.",
-  "faq_h": "Questions.",
-  "faq_p": "If yours is not here, write to us.",
-  "end_h": "Keep your lab results in Apple Health",
+  "nav_how": "Nasıl çalışır?",
+  "nav_price": "Fiyat",
+  "flow_h": "Nasıl çalışır?",
+  "flow_p": "Üç adım, sonuçları elle yazmadan.",
+  "read_h": "PDF’i seçin, uygulama sonuçları bulsun",
+  "read_p": "Bir sayfa da olabilir yirmi sayfa da, dijital de olabilir taranmış da. Uygulama her testi bulur ve değerini, birimini ve referans aralığını kopyalar.",
+  "duo_p": "iPhone Duo ve iPad’de raporu ve sonuçları yan yana görürsünüz.",
+  "check_h": "Bir değer yanlış görünüyorsa size sorar",
+  "check_p": "41 çıkan bir potasyum büyük olasılıkla virgülü kaybolmuş bir 4,1’dir. Uygulama raporun o satırını gösterir, düzeltip düzeltmemeye siz karar verirsiniz.",
+  "card_h": "Sonuçları Apple Sağlık’a ekleyin",
+  "card_p": "Düğmeye dokunun, Sağlık kaydedilmeye hazır sonuçlarla açılsın. Bir test eklenemiyorsa uygulama hangisi olduğunu ve nedenini söyler.",
+  "private_h": "PDF hiçbir yere yüklenmez.",
+  "private_p": "Lab Import onu iPhone’unuzda veya iPad’inizde okur, hesap açmanız gerekmez.",
+  "languages_h": "27 dilde rapor okur.",
+  "languages_p": "Başka bir ülkede kan tahlili yaptırdıysanız onu da ekleyebilirsiniz.",
+  "price_h": "İlk rapor ücretsiz.",
+  "price_p": "Daha fazlasını eklemek için bir kez ödersiniz.",
+  "price_first": "İlk rapor",
+  "price_free": "Ücretsiz",
+  "price_free_p": "Okuyun, kontrol edin ve ödeme yapmadan Sağlık’a ekleyin.",
+  "price_rest": "Sınırsız rapor",
+  "price_once": "Tek ödeme",
+  "price_once_p": "Uygulamada ödersiniz ve istediğiniz kadar rapor ekleyebilirsiniz. Abonelik ve reklam yoktur.",
+  "faq_h": "Sorular.",
+  "faq_p": "Sizinki burada yoksa bize yazın.",
+  "end_h": "Tahlil sonuçlarınızı Apple Sağlık’ta saklayın",
   "ui": {
     "lab": "Örnek Laboratuvarı",
     "person": "Meryem Örnek",
@@ -40,16 +40,7 @@
     "result": "Sonuç",
     "unit": "Birim",
     "range": "Aralık",
-    "section": "Biyokimya",
-    "we_read": "Okunan",
-    "too_high": "İnandırıcı olamayacak kadar yüksek. Virgül eksik olabilir.",
-    "looks_right": "Doğru",
-    "fix": "Düzelt",
-    "card": "Tahlil sonuçları",
-    "count": "{n} sonuç",
-    "reading": "Reading your report",
-    "is_right": "Is this value right?",
-    "ready": "Your card is ready"
+    "section": "Biyokimya"
   },
   "guide_slug": "kan-tahlili-sonuclari-iphone-saglik-ekleme",
   "guide": {
@@ -71,14 +62,14 @@
       {
         "h": "Rapor PDF olarak elinizdeyse",
         "p": [
-          "Lab Import, PDF’i Sağlık’ın kabul ettiği bir karta dönüştürür ve her sonucu yerine koyar."
+          "Lab Import PDF’i okur ve Sağlık’a ekleyebilmeniz için sonuçları hazırlar."
         ],
         "steps": [
           "PDF’i laboratuvarınızın web sitesinden veya e-postasından indirip Dosyalar’a kaydedin.",
           "Lab Import’u açın ve PDF’i seçin.",
           "Uygulamanın emin olamadığı değerleri kontrol edin.",
-          "Kartta yer alacak adınızı ve doğum tarihinizi onaylayın.",
-          "Kartı Sağlık’a ekleyin."
+          "Sağlık’ın sonuçlarla birlikte kaydettiği adınızı ve doğum tarihinizi onaylayın.",
+          "Sonuçları Sağlık’a ekleyin."
         ]
       },
       {
@@ -115,7 +106,7 @@
       {
         "h": "Bir sonuç yanlış veya eksik",
         "p": [
-          "Kartı Sağlık’a eklemeden önce uygulamada düzeltin. Standart kodu olmayan sonuçlar karta giremez, uygulama bunları listeler.",
+          "Sonuçları Sağlık’a eklemeden önce uygulamada düzeltin. Bazı testler Sağlık’a eklenemez, uygulama hangileri olduğunu söyler.",
           "Aynı laboratuvarda yeniden olursa bize laboratuvarın ve testin adını yazın. Lütfen raporunuzu göndermeyin: ona ihtiyacımız yok ve özeldir."
         ]
       },
@@ -128,7 +119,7 @@
       {
         "h": "Sonuçlarımı açıklıyor mu?",
         "p": [
-          "Hayır. Lab Import sonuçları PDF’ten Sağlık’a taşır. Ne anlama geldiklerini doktorunuza sorun."
+          "Hayır. Lab Import sonuçları yalnızca Sağlık’a ekler. Ne anlama geldiklerini doktorunuza sorun."
         ]
       }
     ]
@@ -154,13 +145,13 @@
       {
         "h": "Apple Sağlık",
         "p": [
-          "Sonuçlar Sağlık’a ancak siz kartı eklediğinizde girer. O andan itibaren Sağlık onları Apple’ın gizlilik politikasına göre saklar: {apple}. Lab Import, Sağlık’ta zaten bulunanları okumaz."
+          "Sonuçlar Sağlık’a ancak siz eklediğinizde girer. O andan itibaren Sağlık onları Apple’ın gizlilik politikasına göre saklar: {apple}. Lab Import, Sağlık’ta zaten bulunanları okumaz."
         ]
       },
       {
-        "h": "Kartı imzalayan anahtar",
+        "h": "Sonuçlarınızı imzalayan anahtar",
         "p": [
-          "Sağlık yalnızca imzalı kartları kabul eder. Uygulama anahtarı aygıtınızda oluşturur, anahtar zincirinde saklar ve hiçbir yere göndermez."
+          "Sağlık yalnızca dijital imzası olan sonuçları kabul eder. Bu imza, sonuçları kimsenin değiştirmediğini gösterir. Uygulama anahtarı aygıtınızda oluşturur, anahtar zincirinde saklar ve hiçbir yere göndermez."
         ]
       },
       {
@@ -179,7 +170,7 @@
       {
         "h": "Paylaştığınızda",
         "p": [
-          "Bir kartı veya raporu paylaşırsanız seçtiğiniz uygulamaya veya kişiye gider."
+          "Sonuçlarınızı veya bir raporu paylaşırsanız seçtiğiniz uygulamaya veya kişiye gider."
         ]
       },
       {

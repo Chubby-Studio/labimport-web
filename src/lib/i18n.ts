@@ -97,15 +97,6 @@ export interface Texts {
     unit: string;
     range: string;
     section: string;
-    we_read: string;
-    too_high: string;
-    looks_right: string;
-    fix: string;
-    card: string;
-    count: string;
-    reading: string;
-    is_right: string;
-    ready: string;
   };
   // The guide has its address in each language, so its slug is one more text.
   guide_slug: string;

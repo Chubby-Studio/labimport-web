@@ -170,6 +170,7 @@ main > section { padding-top: clamp(5rem, 10vw, 8.5rem); }
 .prices p { margin: 1rem 0 0; max-width: 28rem; }
 .prices .amount { margin-top: 0.4rem; color: #0a0b0f; font-size: clamp(2.125rem, 4.6vw, 3.5rem); line-height: 1.15; }
 .prices > div + div .amount { color: #ffffff; }
+@media (max-width: 22rem) { .prices .amount { font-size: 1.875rem; } }
 @media (prefers-color-scheme: dark) { .prices > div:first-child { background: #dfe6f2; } }
 @media (min-width: 48rem) { .prices { grid-template-columns: 1fr 1fr; } }
 
