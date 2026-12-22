@@ -61,7 +61,7 @@ a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0
 [id] { scroll-margin-top: 1rem; }
 
 /* Home: the backdrop of the app, with its dots drawn by Horizon.astro. */
-.horizon { position: absolute; inset: 0; width: 100%; height: 100%; background: radial-gradient(ellipse 92% 62% at 50% 108%, #ffffff 0 34%, #cfe3fa 46%, #7db4f2 57%, #1f5fdc 71%, #0d2f78 83%, #060709 100%) #060709; }
+.horizon { --reach: 92%; position: absolute; inset: 0; width: 100%; height: 100%; background: radial-gradient(ellipse var(--reach) 62% at 50% 108%, #ffffff 0 34%, #cfe3fa 46%, #7db4f2 57%, #1f5fdc 71%, #0d2f78 83%, #060709 100%) #060709; }
 .hero { position: relative; overflow: hidden; background: #060709; color: #c9d6ee; }
 .hero-text { position: relative; padding-top: clamp(1.75rem, 4vw, 3.25rem); text-align: center; }
 .hero h1 { margin: 0 auto; max-width: 15em; color: #ffffff; font-size: clamp(2.0625rem, 5vw, 4rem); line-height: 1.1; letter-spacing: -0.02em; }
@@ -183,12 +183,14 @@ summary::after { content: "+"; color: var(--link); font-size: 1.5rem; line-heigh
 details[open] summary::after { content: "\2212"; }
 details p { margin: 0 0 1.25rem; max-width: 38rem; }
 
-/* The closing and the footer are one piece: the icon, the way to the app, the links and the reports. */
-.closing { background: #060709; color: #c9d6ee; text-align: center; }
-main:has(+ .closing) { padding-bottom: clamp(5rem, 10vw, 8.5rem); }
-.closing .sheet { padding-block: clamp(5rem, 10vw, 8rem) clamp(4.5rem, 9vw, 7.5rem); }
-.closing img { display: block; margin: 0 auto 2.75rem; }
+/* The closing: the horizon again, wide enough to be white from side to side where the footer starts. */
+.closing { position: relative; height: clamp(36rem, 52vw, 44rem); background: #060709; text-align: center; }
+.closing .horizon { --reach: 155%; }
+.closing .sheet { position: relative; padding-top: clamp(4.5rem, 9vw, 7rem); }
 .closing h2 { margin: 0 auto; max-width: 13em; color: #ffffff; font-size: clamp(2rem, 4.6vw, 3.5rem); line-height: 1.12; letter-spacing: -0.02em; }
+main:has(+ .closing) { padding-bottom: clamp(5rem, 10vw, 8.5rem); }
+[data-page="home"] footer { --ink: #0a0b0f; --page: #ffffff; --quiet: #62656e; --line: #dfe1e6; --link: #1f5fdc; background: #ffffff; }
+[data-page="home"] .foot { border-top: 0; }
 
 /* Guide, support and privacy: the title across, the text in one readable column. */
 .document { padding-block: 2.5rem 6rem; }
@@ -207,7 +209,7 @@ main:has(+ .closing) { padding-bottom: clamp(5rem, 10vw, 8.5rem); }
 .summary li:last-child { border-bottom: 1px solid var(--line); }
 .updated { color: var(--quiet); font-size: 0.9375rem; }
 
-footer { --ink: #ffffff; --page: #14161c; --quiet: #9aa3b8; --line: #262a35; --link: #8fb8fa; background: #060709; color: var(--quiet); font-size: 0.9375rem; }
+footer { color: var(--quiet); font-size: 0.9375rem; }
 .foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 2rem; padding-block: 2rem 2.5rem; border-top: 1px solid var(--line); }
 .foot a { color: var(--quiet); text-decoration: none; }
 .foot a:hover, .foot nav a[aria-current] { color: var(--ink); }
@@ -218,17 +220,6 @@ footer { --ink: #ffffff; --page: #14161c; --quiet: #9aa3b8; --line: #262a35; --l
   .foot-name, .foot nav { flex: 1 0 100%; }
   .foot nav { flex-direction: column; }
 }
-/* The tops of five reports, each in its language, coming up from the edge of the page. */
-.sheets { overflow: clip; display: flex; justify-content: center; height: 13rem; padding-top: 2.5rem; background: radial-gradient(ellipse 60% 100% at 50% 100%, #1f5fdc, #0d2f78 45%, #060709 100%); }
-.sheets > div { flex: none; width: min(20rem, 82vw); margin-inline: -0.9rem; }
-.sheets > :nth-child(1) { rotate: -7deg; translate: 0 3.4rem; }
-.sheets > :nth-child(2) { rotate: -3deg; translate: 0 1.1rem; }
-.sheets > :nth-child(3) { z-index: 1; }
-.sheets > :nth-child(4) { rotate: 3deg; translate: 0 1.1rem; }
-.sheets > :nth-child(5) { rotate: 7deg; translate: 0 3.4rem; }
-.sheets .paper { height: 17rem; font-size: 0.75rem; box-shadow: 0 0 0 1px rgb(20 40 90 / 0.14), 0 14px 40px rgb(0 6 30 / 0.45); }
-.sheets .line { white-space: nowrap; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.3fr); }
-
 /* The languages open upwards from the footer. */
 .lang { position: relative; }
 .lang summary { display: flex; align-items: center; gap: 0.5rem; padding: 0.25rem 0; color: var(--quiet); font-size: inherit; }

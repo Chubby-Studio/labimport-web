@@ -14,10 +14,12 @@
     canvas.height = height * ratio;
     context.scale(ratio, ratio);
     context.fillStyle = "#ffffff";
+    // How wide the ellipse is, as a part of the canvas.
+    const reach = parseFloat(getComputedStyle(canvas).getPropertyValue("--reach")) / 100;
     // The same ellipse as the gradient in style.css: the dots only show on its blue ring.
     for (let y = 0, line = 0; y < height; y += STEP, line++) {
       for (let x = Math.sin(line * 0.35) * 4; x < width; x += STEP) {
-        const distance = Math.hypot((x - width / 2) / (width * 0.92), (y - height * 1.08) / (height * 0.62));
+        const distance = Math.hypot((x - width / 2) / (width * reach), (y - height * 1.08) / (height * 0.62));
         const strength = 1 - Math.abs(distance - 0.74) / 0.24;
         if (strength <= 0) continue;
         context.globalAlpha = strength * 0.6;
