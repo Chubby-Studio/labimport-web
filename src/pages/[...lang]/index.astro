@@ -104,7 +104,11 @@ const lines = Array.from({ length: 6 }, (_, i) => names.slice(i * 3, i * 3 + 4))
     </section>
 
     <section class="sheet" id="price">
-      <h2 class="wide duo big">{t.price_h}. <span>{t.price_p}</span></h2>
+      <h2 class="wide duo">{t.price_h}. <span>{t.price_p}</span></h2>
+      <div class="prices">
+        <div><h3>{t.price_first}</h3><p class="wide amount">{t.price_free}</p><p>{t.price_free_p}</p></div>
+        <div><h3>{t.price_rest}</h3><p class="wide amount">{t.price_once}</p><p>{t.price_once_p}</p></div>
+      </div>
     </section>
 
     <section class="sheet questions">

@@ -128,7 +128,6 @@ main > section { padding-top: clamp(5rem, 10vw, 8.5rem); }
 /* A title and what it means, at the same size and in two tones. */
 .duo { margin: 0; max-width: 30em; font-size: clamp(1.625rem, 3.3vw, 2.5rem); line-height: 1.22; }
 .duo span, .duo a { color: var(--quiet); }
-.duo.big { font-size: clamp(2rem, 5vw, 3.75rem); line-height: 1.14; max-width: 19em; }
 
 .panels { display: grid; gap: 1.25rem; margin-top: clamp(2rem, 4vw, 3.25rem); }
 .panel { position: relative; overflow: hidden; display: flex; flex-direction: column; border-radius: 16px; padding: clamp(1.6rem, 3vw, 2.5rem) clamp(1.4rem, 3vw, 2.5rem) 0; }
@@ -209,6 +208,17 @@ main > section { padding-top: clamp(5rem, 10vw, 8.5rem); }
   .private > div:first-child { padding-bottom: 3.5rem; }
   .private .duo { font-size: 2.25rem; }
 }
+
+/* What is free and what is paid, side by side. */
+.prices { display: grid; gap: 1.25rem; margin-top: clamp(2rem, 4vw, 3.25rem); }
+.prices > div { padding: clamp(1.5rem, 3vw, 2.5rem); border-radius: 16px; background: #f2f5fa; color: #3a3d46; }
+.prices > div + div { background: var(--blue); color: #ffffff; }
+.prices h3 { margin: 0; font-size: 1.1875rem; font-weight: 500; }
+.prices p { margin: 1rem 0 0; max-width: 28rem; }
+.prices .amount { margin-top: 0.4rem; color: #0a0b0f; font-size: clamp(2.125rem, 4.6vw, 3.5rem); line-height: 1.15; }
+.prices > div + div .amount { color: #ffffff; }
+@media (prefers-color-scheme: dark) { .prices > div:first-child { background: #dfe6f2; } }
+@media (min-width: 48rem) { .prices { grid-template-columns: 1fr 1fr; } }
 
 .questions { display: grid; gap: 2rem; padding-bottom: clamp(5rem, 10vw, 8.5rem); }
 @media (min-width: 60rem) { .questions { grid-template-columns: 5fr 7fr; gap: 4rem; } }

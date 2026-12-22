@@ -79,6 +79,12 @@ export interface Texts {
   languages_p: string;
   price_h: string;
   price_p: string;
+  price_first: string;
+  price_free: string;
+  price_free_p: string;
+  price_rest: string;
+  price_once: string;
+  price_once_p: string;
   faq_h: string;
   faq_p: string;
   end_h: string;
