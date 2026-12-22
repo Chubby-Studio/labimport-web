@@ -1,0 +1,191 @@
+{
+  "language_label": "Sprache",
+  "home_link": "Startseite",
+  "home_title": "Lab Import: Blutwerte aus PDF in Apple Health",
+  "home_description": "Lab Import liest das PDF deines Laborbefunds auf deinem iPhone oder iPad und fügt die Werte zu Apple Health hinzu. Ohne Konto, und das PDF wird nie hochgeladen.",
+  "home_h1": "Vom Laborbefund als PDF in Apple Health",
+  "home_lede": "Wähle das PDF, das du vom Labor bekommen hast. Lab Import liest jeden Wert auf deinem iPhone oder iPad, und du fügst sie zu Health hinzu.",
+  "home_soon": "Bald für iPhone und iPad",
+  "home_store": "Im App Store laden",
+  "read_h": "Liest den Befund, wie er gedruckt ist",
+  "read_p": "Eine Seite oder zwanzig, digital oder gescannt. Jedes Ergebnis behält Wert, Einheit und Referenzbereich und bekommt den Standardcode, an dem Health den Test erkennt.",
+  "check_h": "Fragt nach, wenn etwas nicht stimmt",
+  "check_p": "Ein verlorenes Komma oder ein Datum, das im März oder April liegen könnte, wird nie geraten. Du siehst den Wert neben der Zeile deines Befunds und entscheidest.",
+  "card_h": "Und dann in Health",
+  "card_p": "Aus den Ergebnissen wird eine Karte, die du zu Health hinzufügst. Muss ein Ergebnis fehlen, sagt dir die App, welches und warum.",
+  "private_h": "Das PDF bleibt auf deinem Gerät",
+  "private_p": "Es gibt kein Konto, und dein Befund wird an keinen Server gesendet. Dein iPhone oder iPad liest, prüft und erstellt die Karte.",
+  "languages_h": "Befunde in 27 Sprachen",
+  "languages_p": "Blut im Ausland abnehmen lassen? Der Befund muss nicht in der Sprache deines iPhone sein.",
+  "price_h": "Der erste Befund ist kostenlos",
+  "price_p": "Danach zahlst du einmal und importierst so viele, wie du willst. Kein Abo und keine Werbung.",
+  "ui": {
+    "lab": "Musterlabor",
+    "person": "Maria Muster",
+    "collected": "Entnahme",
+    "test": "Test",
+    "result": "Ergebnis",
+    "unit": "Einheit",
+    "range": "Referenz",
+    "section": "Klinische Chemie",
+    "we_read": "Gelesen",
+    "too_high": "Zu hoch, um glaubhaft zu sein. Vielleicht fehlt ein Komma.",
+    "looks_right": "Stimmt so",
+    "fix": "Korrigieren",
+    "card": "Laborwerte",
+    "count": "{n} Ergebnisse"
+  },
+  "guide_slug": "blutwerte-in-apple-health-eintragen",
+  "guide": {
+    "title": "Blutwerte in Apple Health eintragen",
+    "description": "Drei Wege, Blutwerte auf dem iPhone in Apple Health einzutragen: die Praxis oder Klinik verbinden, das PDF des Befunds importieren oder einen Wert von Hand eingeben.",
+    "intro": "Es gibt drei Wege. Welcher passt, hängt davon ab, was du vom Labor bekommst: ein verbundenes Konto, ein PDF oder ein paar Zahlen.",
+    "sections": [
+      {
+        "h": "Wenn sich deine Klinik oder dein Labor mit Health verbindet",
+        "p": [
+          "Das ist am bequemsten, weil neue Ergebnisse von selbst ankommen. Es ist nicht in jedem Land verfügbar, und in der Liste stehen nur teilnehmende Einrichtungen."
+        ],
+        "steps": [
+          "Öffne Health und tippe auf dein Bild oder deine Initialen.",
+          "Gehe zu den Gesundheitsakten und füge einen Account hinzu.",
+          "Suche deine Klinik oder dein Labor und melde dich mit dem Konto an, das du auf deren Website nutzt."
+        ]
+      },
+      {
+        "h": "Wenn du den Befund als PDF hast",
+        "p": [
+          "Lab Import macht aus dem PDF eine Karte, die Health annimmt, mit jedem Ergebnis an seinem Platz."
+        ],
+        "steps": [
+          "Lade das PDF von der Website oder aus der E-Mail deines Labors und sichere es in Dateien.",
+          "Öffne Lab Import und wähle das PDF.",
+          "Prüfe die Werte, bei denen die App nicht sicher war.",
+          "Bestätige deinen Namen und dein Geburtsdatum, die auf der Karte stehen.",
+          "Füge die Karte zu Health hinzu."
+        ]
+      },
+      {
+        "h": "Wenn es nur ein oder zwei Werte sind",
+        "p": [
+          "In Health kannst du manche Daten von Hand eingeben: Öffne die Kategorie, tippe auf die Taste zum Hinzufügen und gib Datum und Wert ein. Für eine einzelne Zahl reicht das, für einen ganzen Befund dauert es lange, und nicht jeder Test hat eine Kategorie."
+        ]
+      },
+      {
+        "h": "Wo du sie später findest",
+        "p": [
+          "Suche in Health nach den Laborergebnissen. Jeder Test hat eine eigene Seite mit den Ergebnissen, die du im Lauf der Zeit hinzugefügt hast."
+        ]
+      },
+      {
+        "h": "Was die Werte bedeuten",
+        "p": [
+          "Lab Import übernimmt, was in deinem Befund steht. Es deutet ihn nicht und gibt keinen medizinischen Rat. Wenn dich ein Wert beunruhigt, sprich mit deinem Arzt oder deiner Ärztin."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Support",
+    "description": "Hilfe zu Lab Import: welche Befunde es liest, was bei einem falschen Ergebnis hilft, wie du den Kauf wiederherstellst und wie du uns erreichst.",
+    "intro": "Wenn deine Frage hier fehlt, schreib uns an {mail}.",
+    "sections": [
+      {
+        "h": "Welche Befunde kann es lesen?",
+        "p": [
+          "PDFs von Laboren, Krankenhäusern und Praxen in jeder der 27 Sprachen dieser Website. Sie können digital oder gescannt sein. Hast du den Befund nur auf Papier, scanne ihn zuerst mit der App Dateien als PDF."
+        ]
+      },
+      {
+        "h": "Ein Ergebnis ist falsch oder fehlt",
+        "p": [
+          "Korrigiere es in der App, bevor du die Karte zu Health hinzufügst. Ergebnisse ohne Standardcode können nicht auf die Karte, und die App listet sie auf.",
+          "Wenn es beim selben Labor wieder passiert, nenne uns das Labor und den Test. Bitte schick uns nicht deinen Befund: Wir brauchen ihn nicht, und er ist privat."
+        ]
+      },
+      {
+        "h": "Wie stelle ich meinen Kauf wieder her?",
+        "p": [
+          "Öffne auf dem neuen Gerät den Kaufbildschirm und tippe auf Kauf wiederherstellen. Verwende den Apple Account, mit dem du bezahlt hast."
+        ]
+      },
+      {
+        "h": "Erklärt es meine Werte?",
+        "p": [
+          "Nein. Lab Import bringt die Ergebnisse vom PDF in Health. Was sie bedeuten, weiß dein Arzt oder deine Ärztin."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Aktualisiert am 22. Dezember 2026",
+  "privacy_summary": [
+    "Kein Konto. Wir fragen weder nach deiner E-Mail noch nach einem Passwort.",
+    "Kein eigener Server. Deine Befunde werden auf deinem Gerät gelesen und erreichen uns nie.",
+    "Zwei externe Dienste erhalten Daten über Käufe und die Nutzung der App. Deine Befunde und Ergebnisse erhalten sie nie.",
+    "Keine Werbung und kein Tracking."
+  ],
+  "privacy": {
+    "title": "Datenschutz",
+    "description": "Datenschutzerklärung von Lab Import: kein Konto und kein eigener Server. Deine Befunde werden auf deinem iPhone oder iPad gelesen und erreichen uns nie.",
+    "intro": "Lab Import liest Laborbefunde, und die gehören zu deinen privatesten Dokumenten. Deshalb werden sie auf deinem Gerät gelesen und erreichen uns nie.",
+    "sections": [
+      {
+        "h": "Deine Befunde",
+        "p": [
+          "Die App liest das PDF auf deinem iPhone oder iPad. Die Ergebnisse, dein Name und dein Geburtsdatum bleiben in der App, bis du sie löschst. Wir können sie nicht sehen."
+        ]
+      },
+      {
+        "h": "Apple Health",
+        "p": [
+          "Die Ergebnisse kommen erst in Health, wenn du die Karte hinzufügst. Ab dann speichert Health sie nach der Datenschutzrichtlinie von Apple: {apple}. Lab Import liest nicht, was schon in Health steht."
+        ]
+      },
+      {
+        "h": "Der Schlüssel, der die Karte signiert",
+        "p": [
+          "Health nimmt nur signierte Karten an. Die App erzeugt den Schlüssel auf deinem Gerät, bewahrt ihn im Schlüsselbund auf und sendet ihn nie irgendwohin."
+        ]
+      },
+      {
+        "h": "Käufe",
+        "p": [
+          "Apple wickelt die Zahlung ab. Wir sehen weder deine Karte noch deine Zahlungsdaten.",
+          "Um zu wissen, was du gekauft hast, nutzt die App RevenueCat. Der Dienst erhält den Kaufbeleg von Apple, den Gerätetyp und das System, den Zeitpunkt der letzten Nutzung der App und eine zufällige Kennung. Aus der Verbindung kann er dein Land ableiten. Er speichert diese Daten in den USA: {revenuecat}. Deinen Namen, deine Befunde und deine Ergebnisse senden wir ihm nie."
+        ]
+      },
+      {
+        "h": "Wie die App genutzt wird",
+        "p": [
+          "Um die App zu verbessern, nutzen wir TelemetryDeck. Der Dienst sagt uns, was in der App geschieht, zum Beispiel ob ein Import abgeschlossen wurde, dazu die Uhrzeit, das Gerätemodell, das System, die App-Version und Einstellungen wie Sprache, Region und Textgröße. Dein Gerät verschlüsselt seine Kennung vor dem Senden unumkehrbar, sodass weder wir noch TelemetryDeck wissen, wer du bist. TelemetryDeck speichert deine IP-Adresse nicht und bewahrt die Daten in der Europäischen Union auf: {telemetrydeck}. Deine Befunde, deine Ergebnisse, deinen Namen und dein Geburtsdatum senden wir ihm nie."
+        ]
+      },
+      {
+        "h": "Wenn du teilst",
+        "p": [
+          "Wenn du eine Karte oder einen Befund teilst, geht er an die App oder Person, die du auswählst."
+        ]
+      },
+      {
+        "h": "Absturzberichte",
+        "p": [
+          "Wenn du in den Einstellungen deines Geräts zugestimmt hast, Analysedaten mit Entwicklern zu teilen, kann Apple uns anonyme Absturzberichte senden. Deine Ergebnisse stehen nicht darin."
+        ]
+      },
+      {
+        "h": "Diese Website",
+        "p": [
+          "labimport.app wird über GitHub Pages bereitgestellt, das Besuche aus Sicherheitsgründen nach seiner Datenschutzerklärung protokolliert: {github}. Die Website nutzt keine Cookies und keine Analysedienste. Wählst du eine Sprache, merkt sie sich dein Browser."
+        ]
+      },
+      {
+        "h": "Änderungen und Kontakt",
+        "p": [
+          "Wenn sich etwas davon ändert, aktualisieren wir diese Seite und ihr Datum. Lab Import ist von Chubby Studio. Fragen zum Datenschutz beantworten wir unter {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Diese Seite auf Deutsch ansehen",
+  "notice_close": "Schließen"
+}

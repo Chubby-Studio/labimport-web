@@ -1,0 +1,191 @@
+{
+  "language_label": "Idioma",
+  "home_link": "Inicio",
+  "home_title": "Lab Import: analíticas en PDF a Salud",
+  "home_description": "Lab Import le o PDF da túa analítica no iPhone ou no iPad e engade os resultados a Apple Salud. Sen conta e sen subir o PDF a ningures.",
+  "home_h1": "A túa analítica en PDF, en Apple Salud",
+  "home_lede": "Escolle o PDF que che deu o laboratorio. Lab Import le todos os resultados no teu iPhone ou iPad e ti engádelos a Salud.",
+  "home_soon": "Moi pronto en iPhone e iPad",
+  "home_store": "Descargar na App Store",
+  "read_h": "Le o informe tal como está impreso",
+  "read_p": "Unha páxina ou vinte, dixital ou escaneado. Cada resultado conserva o seu valor, a súa unidade e o seu rango, e recibe o código estándar co que Salud recoñece a proba.",
+  "check_h": "Pregunta cando algo non cadra",
+  "check_p": "Unha coma perdida ou unha data que podería ser de marzo ou de abril non se adiviñan. Ves o valor ao lado desa liña do teu informe e decides ti.",
+  "card_h": "E de aí, a Salud",
+  "card_p": "Os resultados convértense nunha tarxeta que engades a Salud. Se algún ten que quedar fóra, a app diche cal e por que.",
+  "private_h": "O PDF non sae do teu dispositivo",
+  "private_p": "Non hai conta e o informe non se envía a ningún servidor. O teu iPhone ou iPad le o informe, compróbao e crea a tarxeta.",
+  "languages_h": "Informes en 27 idiomas",
+  "languages_p": "Fixeches unha análise noutro país? O informe non ten que estar no idioma do teu iPhone.",
+  "price_h": "O primeiro informe é de balde",
+  "price_p": "Despois pagas unha soa vez e importas todos os que queiras. Sen subscrición e sen anuncios.",
+  "ui": {
+    "lab": "Laboratorio Exemplo",
+    "person": "María Exemplo",
+    "collected": "Extracción",
+    "test": "Proba",
+    "result": "Resultado",
+    "unit": "Unidade",
+    "range": "Rango",
+    "section": "Bioquímica",
+    "we_read": "Lemos",
+    "too_high": "Demasiado alto para ser crible. Pode que falte unha coma.",
+    "looks_right": "É correcto",
+    "fix": "Corrixir",
+    "card": "Analítica",
+    "count": "{n} resultados"
+  },
+  "guide_slug": "engadir-analitica-a-salud-iphone",
+  "guide": {
+    "title": "Como engadir unha analítica a Salud no iPhone",
+    "description": "Tres formas de levar os resultados da túa analítica a Apple Salud no iPhone: conectar o teu centro, importar o PDF do informe ou escribir un valor a man.",
+    "intro": "Hai tres formas, e a mellor depende do que che dea o laboratorio: unha conta conectada, un PDF ou un par de números.",
+    "sections": [
+      {
+        "h": "Se o teu hospital ou laboratorio se conecta con Salud",
+        "p": [
+          "É a forma máis cómoda, porque os resultados novos chegan sós. Non está dispoñible en todos os países, e na lista só aparecen os centros que participan."
+        ],
+        "steps": [
+          "Abre Salud e toca a túa foto ou as túas iniciais.",
+          "Entra nos historiais médicos e engade unha conta.",
+          "Busca o teu hospital ou laboratorio e inicia sesión coa conta que usas na súa web."
+        ]
+      },
+      {
+        "h": "Se tes o informe en PDF",
+        "p": [
+          "Lab Import converte o PDF nunha tarxeta que Salud acepta, con cada resultado no seu sitio."
+        ],
+        "steps": [
+          "Descarga o PDF da web ou do correo do teu laboratorio e gárdao en Arquivos.",
+          "Abre Lab Import e escolle o PDF.",
+          "Revisa os valores que a app non leu con seguridade.",
+          "Confirma o teu nome e a túa data de nacemento, que van na tarxeta.",
+          "Engade a tarxeta a Salud."
+        ]
+      },
+      {
+        "h": "Se só son un ou dous valores",
+        "p": [
+          "Salud déixache escribir algúns datos a man: abre a categoría, toca o botón de engadir e introduce a data e o valor. Serve para un número solto, pero é lento para un informe enteiro, e non todas as probas teñen categoría."
+        ]
+      },
+      {
+        "h": "Onde atopalos despois",
+        "p": [
+          "En Salud, busca os resultados de laboratorio. Cada proba ten a súa páxina, cos resultados que fuches engadindo."
+        ]
+      },
+      {
+        "h": "Que significan os resultados",
+        "p": [
+          "Lab Import copia o que di o teu informe. Non o interpreta nin dá consellos médicos. Se un resultado te preocupa, fala co teu médico."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Soporte",
+    "description": "Axuda con Lab Import: que informes le, que facer se un resultado está mal, como restaurar a compra e como escribirnos.",
+    "intro": "Se a túa pregunta non está aquí, escríbenos a {mail}.",
+    "sections": [
+      {
+        "h": "Que informes pode ler?",
+        "p": [
+          "Os PDF dun laboratorio, un hospital ou unha clínica, en calquera dos 27 idiomas desta web. Poden ser dixitais ou escaneados. Se só tes o informe en papel, escanéao antes a PDF coa app Arquivos."
+        ]
+      },
+      {
+        "h": "Un resultado está mal ou falta",
+        "p": [
+          "Corríxeo na app antes de engadir a tarxeta a Salud. Os resultados sen código estándar non poden ir na tarxeta, e a app enuméraos.",
+          "Se volve pasar co mesmo laboratorio, dinos o nome do laboratorio e o da proba. Non nos envíes o teu informe, por favor: non o necesitamos e é privado."
+        ]
+      },
+      {
+        "h": "Como restauro a compra?",
+        "p": [
+          "Abre a pantalla de compra no dispositivo novo e toca Restaurar compra. Usa a conta de Apple coa que pagaches."
+        ]
+      },
+      {
+        "h": "Explica os meus resultados?",
+        "p": [
+          "Non. Lab Import pasa os resultados do PDF a Salud. Para saber que significan, pregunta ao teu médico."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Actualizado o 22 de decembro de 2026",
+  "privacy_summary": [
+    "Sen conta. Non che pedimos o correo nin un contrasinal.",
+    "Sen servidor propio. Os teus informes lense no teu dispositivo e nunca nos chegan.",
+    "Dous servizos externos reciben datos das compras e do uso da app. Nunca reciben os teus informes nin os teus resultados.",
+    "Sen anuncios e sen seguimento."
+  ],
+  "privacy": {
+    "title": "Privacidade",
+    "description": "Política de privacidade de Lab Import: sen conta e sen servidor propio. As túas analíticas lense no teu iPhone ou iPad e nunca nos chegan.",
+    "intro": "Lab Import le analíticas, que están entre os documentos máis privados que tes. Por iso se len no teu dispositivo e nunca nos chegan.",
+    "sections": [
+      {
+        "h": "Os teus informes",
+        "p": [
+          "A app le o PDF no teu iPhone ou iPad. Os resultados, o teu nome e a túa data de nacemento gárdanse na app ata que os borras. Nós non podemos velos."
+        ]
+      },
+      {
+        "h": "Apple Salud",
+        "p": [
+          "Os resultados entran en Salud só cando engades a tarxeta. A partir de aí gárdaos Salud, segundo a política de privacidade de Apple: {apple}. Lab Import non le o que xa tes en Salud."
+        ]
+      },
+      {
+        "h": "A clave que asina a tarxeta",
+        "p": [
+          "Salud só acepta tarxetas asinadas. A app crea a clave no teu dispositivo, gárdaa no chaveiro e nunca a envía a ningures."
+        ]
+      },
+      {
+        "h": "Compras",
+        "p": [
+          "Apple xestiona o pagamento. Nunca vemos a túa tarxeta nin os teus datos de pagamento.",
+          "Para saber que compraches, a app usa RevenueCat. Recibe o recibo de compra de Apple, o tipo de dispositivo e o seu sistema, cando usaches a app por última vez e un identificador aleatorio. Pode deducir o teu país pola conexión. Garda estes datos nos Estados Unidos: {revenuecat}. Nunca lle enviamos o teu nome, os teus informes nin os teus resultados."
+        ]
+      },
+      {
+        "h": "Como se usa a app",
+        "p": [
+          "Para mellorar a app usamos TelemetryDeck. Dinos que se fai nela, por exemplo se unha importación rematou, xunto coa hora, o modelo de dispositivo, o sistema, a versión da app e axustes como o idioma, a rexión e o tamaño do texto. O teu dispositivo cifra o seu identificador de forma irreversible antes de envialo, así que nin nós nin TelemetryDeck sabemos quen es. TelemetryDeck non garda o teu enderezo IP e conserva os datos na Unión Europea: {telemetrydeck}. Nunca lle enviamos os teus informes, os teus resultados, o teu nome nin a túa data de nacemento."
+        ]
+      },
+      {
+        "h": "Cando compartes",
+        "p": [
+          "Se compartes unha tarxeta ou un informe, vai á app ou á persoa que escollas."
+        ]
+      },
+      {
+        "h": "Informes de erros",
+        "p": [
+          "Se aceptaches nos axustes do teu dispositivo compartir análises cos desenvolvedores, Apple pode enviarnos informes de erros anónimos. Non conteñen os teus resultados."
+        ]
+      },
+      {
+        "h": "Esta web",
+        "p": [
+          "labimport.app sérvese desde GitHub Pages, que rexistra as visitas por seguridade segundo a súa declaración de privacidade: {github}. A web non usa cookies nin analítica. Se escolles un idioma, o teu navegador lémbrao."
+        ]
+      },
+      {
+        "h": "Cambios e contacto",
+        "p": [
+          "Se algo disto cambia, actualizaremos esta páxina e a súa data. Lab Import é de Chubby Studio. Para calquera dúbida sobre privacidade, escribe a {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Ver esta páxina en galego",
+  "notice_close": "Pechar"
+}

@@ -1,0 +1,12 @@
+---
+// GitHub Pages serves this page for any address that does not exist.
+import Base from "../layouts/Base.astro";
+import Bar from "../components/Bar.astro";
+---
+<Base code="en" page="404" title="Page not found · Lab Import" description="This page does not exist." path="/404.html" alternates={[]}>
+  <Bar code="en" />
+  <main class="document sheet">
+    <h1 class="wide">Page not found</h1>
+    <div class="body"><p class="intro">This page does not exist, or it moved. <a href="/">Go to the home page</a>.</p></div>
+  </main>
+</Base>

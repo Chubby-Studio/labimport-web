@@ -1,0 +1,191 @@
+{
+  "language_label": "Language",
+  "home_link": "Home",
+  "home_title": "Lab Import: Blood Test PDF to Apple Health",
+  "home_description": "Lab Import reads the PDF of your lab report on your iPhone or iPad and adds the results to Apple Health. No account, and the PDF is never uploaded.",
+  "home_h1": "Lab report PDF to Apple Health",
+  "home_lede": "Choose the PDF your lab gave you. Lab Import reads every result on your iPhone or iPad, and you add them to Health.",
+  "home_soon": "Coming soon to iPhone and iPad",
+  "home_store": "Download on the App Store",
+  "read_h": "It reads the report as printed",
+  "read_p": "One page or twenty, digital or scanned. Each result keeps its value, unit and range, and gets the standard code that Health uses to recognise the test.",
+  "check_h": "It asks when something looks wrong",
+  "check_p": "A lost decimal point or a date that could be March or April is never guessed. You see the value beside that line of your report, and you decide.",
+  "card_h": "Then it goes to Health",
+  "card_p": "The results become one card that you add to Health. If a result has to be left out, the app tells you which one and why.",
+  "private_h": "The PDF stays on your device",
+  "private_p": "There is no account, and your report is not sent to any server. Your iPhone or iPad does the reading, the checking and the card.",
+  "languages_h": "Reports in 27 languages",
+  "languages_p": "Had a blood test in another country? The report does not have to be in the language of your iPhone.",
+  "price_h": "Your first report is free",
+  "price_p": "After that you pay once and import as many as you want. No subscription and no ads.",
+  "ui": {
+    "lab": "Example Lab",
+    "person": "Maria Sample",
+    "collected": "Collected",
+    "test": "Test",
+    "result": "Result",
+    "unit": "Unit",
+    "range": "Range",
+    "section": "Biochemistry",
+    "we_read": "We read",
+    "too_high": "Too high to be believable. A decimal point may be missing.",
+    "looks_right": "Looks right",
+    "fix": "Fix it",
+    "card": "Lab results",
+    "count": "{n} results"
+  },
+  "guide_slug": "add-lab-results-to-apple-health",
+  "guide": {
+    "title": "How to add lab results to Apple Health",
+    "description": "Three ways to get blood test results into Apple Health on iPhone: connect your provider, import the PDF of the report or type a value by hand.",
+    "intro": "There are three ways, and the right one depends on what your lab gives you: a connected account, a PDF or a couple of numbers.",
+    "sections": [
+      {
+        "h": "If your hospital or lab connects to Health",
+        "p": [
+          "This is the easiest way, because new results arrive on their own. It is not available in every country, and only the organisations that take part appear in the list."
+        ],
+        "steps": [
+          "Open Health and tap your picture or initials.",
+          "Go to Health Records and add an account.",
+          "Search for your hospital or lab and sign in with the account you use on its website."
+        ]
+      },
+      {
+        "h": "If you have the report as a PDF",
+        "p": [
+          "Lab Import turns the PDF into a card that Health accepts, with every result in its place."
+        ],
+        "steps": [
+          "Download the PDF from the website or email of your lab and save it in Files.",
+          "Open Lab Import and choose the PDF.",
+          "Check the values the app was not sure about.",
+          "Confirm your name and date of birth, which go on the card.",
+          "Add the card to Health."
+        ]
+      },
+      {
+        "h": "If it is only one or two values",
+        "p": [
+          "Health lets you type some data by hand: open the category, tap the add button and enter the date and the value. It works for a single number, but it is slow for a whole report, and not every test has a category."
+        ]
+      },
+      {
+        "h": "Where to find them afterwards",
+        "p": [
+          "In Health, look for Lab Results. Each test has its own page with the results you have added over time."
+        ]
+      },
+      {
+        "h": "What the results mean",
+        "p": [
+          "Lab Import copies what your report says. It does not interpret it or give medical advice. If a result worries you, talk to your doctor."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Support",
+    "description": "Help with Lab Import: which reports it reads, what to do when a result is wrong, how to restore your purchase and how to contact us.",
+    "intro": "If your question is not here, write to us at {mail}.",
+    "sections": [
+      {
+        "h": "Which reports can it read?",
+        "p": [
+          "PDFs from a lab, hospital or clinic, in any of the 27 languages of this website. They can be digital or scanned. If you only have the report on paper, scan it to a PDF first with the Files app."
+        ]
+      },
+      {
+        "h": "A result is wrong or missing",
+        "p": [
+          "Correct it in the app before you add the card to Health. Results without a standard code cannot go on the card, and the app lists them.",
+          "If it happens again with the same lab, tell us the name of the lab and of the test. Please do not send us your report: we do not need it, and it is private."
+        ]
+      },
+      {
+        "h": "How do I restore my purchase?",
+        "p": [
+          "Open the purchase screen on the new device and tap Restore purchase. Use the Apple Account you paid with."
+        ]
+      },
+      {
+        "h": "Does it explain my results?",
+        "p": [
+          "No. Lab Import moves the results from the PDF to Health. For what they mean, ask your doctor."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Updated 22 December 2026",
+  "privacy_summary": [
+    "No account. We do not ask for your email or a password.",
+    "No server of ours. Your reports are read on your device and never reach us.",
+    "Two outside services receive data about purchases and about how the app is used. They never receive your reports or results.",
+    "No ads and no tracking."
+  ],
+  "privacy": {
+    "title": "Privacy",
+    "description": "Lab Import privacy policy: no account and no server of ours. Your lab reports are read on your iPhone or iPad and never reach us.",
+    "intro": "Lab Import reads lab reports, which are among the most private documents you have. That is why they are read on your device and never reach us.",
+    "sections": [
+      {
+        "h": "Your reports",
+        "p": [
+          "The app reads the PDF on your iPhone or iPad. The results, your name and your date of birth are kept in the app until you delete them. We cannot see them."
+        ]
+      },
+      {
+        "h": "Apple Health",
+        "p": [
+          "The results go into Health only when you add the card. From then on Health stores them, under Apple's privacy policy: {apple}. Lab Import does not read what you already have in Health."
+        ]
+      },
+      {
+        "h": "The key that signs the card",
+        "p": [
+          "Health only accepts signed cards. The app creates the key on your device, keeps it in the keychain and never sends it anywhere."
+        ]
+      },
+      {
+        "h": "Purchases",
+        "p": [
+          "Apple handles the payment. We never see your card or your payment details.",
+          "To know what you have bought, the app uses RevenueCat. It receives Apple’s purchase receipt, the type of device and its system, when you last used the app and a random identifier. It may work out your country from the connection. It keeps this data in the United States: {revenuecat}. We never send it your name, your reports or your results."
+        ]
+      },
+      {
+        "h": "How the app is used",
+        "p": [
+          "To improve the app we use TelemetryDeck. It tells us what is done in the app, such as whether an import finished, along with the time, the device model, the system, the app version and settings such as language, region and text size. Your device scrambles its identifier before sending it, so neither we nor TelemetryDeck know who you are. TelemetryDeck does not store your IP address and keeps the data in the European Union: {telemetrydeck}. We never send it your reports, your results, your name or your date of birth."
+        ]
+      },
+      {
+        "h": "When you share",
+        "p": [
+          "If you share a card or a report, it goes to the app or person you choose."
+        ]
+      },
+      {
+        "h": "Crash reports",
+        "p": [
+          "If you have agreed in the settings of your device to share analytics with developers, Apple may send us anonymous crash reports. They do not contain your results."
+        ]
+      },
+      {
+        "h": "This website",
+        "p": [
+          "labimport.app is served by GitHub Pages, which logs visits for security under its privacy statement: {github}. The website uses no cookies and no analytics. If you choose a language, your browser remembers it."
+        ]
+      },
+      {
+        "h": "Changes and contact",
+        "p": [
+          "If any of this changes, we will update this page and its date. Lab Import is made by Chubby Studio. For any question about privacy, write to {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "View this page in English",
+  "notice_close": "Close"
+}

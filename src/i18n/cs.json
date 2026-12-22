@@ -1,0 +1,191 @@
+{
+  "language_label": "Jazyk",
+  "home_link": "Domů",
+  "home_title": "Lab Import: krevní testy z PDF do Zdraví",
+  "home_description": "Lab Import přečte PDF s výsledky z laboratoře na vašem iPhonu nebo iPadu a přidá je do aplikace Zdraví od Applu. Bez účtu a bez nahrávání PDF na internet.",
+  "home_h1": "Výsledky z laboratoře z PDF do Apple Zdraví",
+  "home_lede": "Vyberte PDF, které jste dostali z laboratoře. Lab Import přečte každý výsledek na vašem iPhonu nebo iPadu a vy je přidáte do Zdraví.",
+  "home_soon": "Již brzy pro iPhone a iPad",
+  "home_store": "Stáhnout v App Storu",
+  "read_h": "Čte zprávu tak, jak je vytištěná",
+  "read_p": "Jedna strana, nebo dvacet, digitální, nebo naskenovaná. Každý výsledek si nechá hodnotu, jednotku i rozmezí a dostane standardní kód, podle kterého Zdraví vyšetření pozná.",
+  "check_h": "Zeptá se, když něco nesedí",
+  "check_p": "Ztracená desetinná čárka nebo datum, které může být v březnu i v dubnu, se nehádají. Vidíte hodnotu vedle daného řádku zprávy a rozhodnete vy.",
+  "card_h": "A pak do Zdraví",
+  "card_p": "Z výsledků vznikne karta, kterou přidáte do Zdraví. Pokud se některý výsledek musí vynechat, aplikace řekne který a proč.",
+  "private_h": "PDF zůstává ve vašem zařízení",
+  "private_p": "Není tu žádný účet a zpráva se neposílá na žádný server. Čtení, kontrolu i kartu zvládne váš iPhone nebo iPad.",
+  "languages_h": "Zprávy ve 27 jazycích",
+  "languages_p": "Byli jste na odběru v jiné zemi? Zpráva nemusí být v jazyce vašeho iPhonu.",
+  "price_h": "První zpráva je zdarma",
+  "price_p": "Potom zaplatíte jednou a importujete, kolik chcete. Bez předplatného a bez reklam.",
+  "ui": {
+    "lab": "Vzorová laboratoř",
+    "person": "Marie Vzorová",
+    "collected": "Odběr",
+    "test": "Vyšetření",
+    "result": "Výsledek",
+    "unit": "Jednotka",
+    "range": "Rozmezí",
+    "section": "Biochemie",
+    "we_read": "Přečteno",
+    "too_high": "Příliš vysoká na to, aby byla věrohodná. Možná chybí desetinná čárka.",
+    "looks_right": "Je to správně",
+    "fix": "Opravit",
+    "card": "Výsledky",
+    "count": "Výsledky: {n}"
+  },
+  "guide_slug": "jak-pridat-vysledky-krevnich-testu-do-zdravi-iphone",
+  "guide": {
+    "title": "Jak přidat výsledky krevních testů do Zdraví na iPhonu",
+    "description": "Tři způsoby, jak dostat výsledky krevních testů do Zdraví na iPhonu: propojit zařízení, importovat PDF zprávy nebo zapsat hodnotu ručně.",
+    "intro": "Způsoby jsou tři a ten pravý závisí na tom, co z laboratoře dostanete: propojený účet, PDF, nebo pár čísel.",
+    "sections": [
+      {
+        "h": "Když se vaše nemocnice nebo laboratoř propojuje se Zdravím",
+        "p": [
+          "To je nejpohodlnější, protože nové výsledky přicházejí samy. Není to dostupné ve všech zemích a v seznamu jsou jen zařízení, která se účastní."
+        ],
+        "steps": [
+          "Otevřete Zdraví a klepněte na svou fotku nebo iniciály.",
+          "Přejděte na zdravotní záznamy a přidejte účet.",
+          "Najděte svou nemocnici nebo laboratoř a přihlaste se účtem, který používáte na jejím webu."
+        ]
+      },
+      {
+        "h": "Když máte zprávu v PDF",
+        "p": [
+          "Lab Import udělá z PDF kartu, kterou Zdraví přijme, s každým výsledkem na svém místě."
+        ],
+        "steps": [
+          "Stáhněte PDF z webu nebo e-mailu laboratoře a uložte ho do Souborů.",
+          "Otevřete Lab Import a vyberte PDF.",
+          "Zkontrolujte hodnoty, kterými si aplikace nebyla jistá.",
+          "Potvrďte své jméno a datum narození, které budou na kartě.",
+          "Přidejte kartu do Zdraví."
+        ]
+      },
+      {
+        "h": "Když jde jen o jednu nebo dvě hodnoty",
+        "p": [
+          "Zdraví umožňuje některé údaje zapsat ručně: otevřete kategorii, klepněte na tlačítko pro přidání a zadejte datum a hodnotu. Na jedno číslo to stačí, na celou zprávu je to zdlouhavé a ne každé vyšetření má svou kategorii."
+        ]
+      },
+      {
+        "h": "Kde je potom najdete",
+        "p": [
+          "Ve Zdraví vyhledejte laboratorní výsledky. Každé vyšetření má vlastní stránku s výsledky, které jste postupně přidali."
+        ]
+      },
+      {
+        "h": "Co výsledky znamenají",
+        "p": [
+          "Lab Import opisuje, co je ve zprávě. Nevykládá ji a nedává lékařské rady. Pokud vás některý výsledek znepokojuje, promluvte si s lékařem."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Podpora",
+    "description": "Pomoc s Lab Import: jaké zprávy čte, co dělat s chybným výsledkem, jak obnovit nákup a jak nás kontaktovat.",
+    "intro": "Pokud tu vaše otázka není, napište nám na {mail}.",
+    "sections": [
+      {
+        "h": "Jaké zprávy umí přečíst?",
+        "p": [
+          "PDF z laboratoře, nemocnice nebo kliniky v kterémkoli z 27 jazyků tohoto webu. Mohou být digitální i naskenované. Máte-li zprávu jen na papíře, nejdřív ji naskenujte do PDF v aplikaci Soubory."
+        ]
+      },
+      {
+        "h": "Výsledek je špatně nebo chybí",
+        "p": [
+          "Opravte ho v aplikaci, než kartu přidáte do Zdraví. Výsledky bez standardního kódu na kartu nemohou a aplikace je vypíše.",
+          "Pokud se to u stejné laboratoře opakuje, napište nám název laboratoře a vyšetření. Zprávu nám prosím neposílejte: nepotřebujeme ji a je soukromá."
+        ]
+      },
+      {
+        "h": "Jak obnovím nákup?",
+        "p": [
+          "Na novém zařízení otevřete obrazovku nákupu a klepněte na Obnovit nákup. Použijte účet Apple, kterým jste platili."
+        ]
+      },
+      {
+        "h": "Vysvětlí mi výsledky?",
+        "p": [
+          "Ne. Lab Import přenese výsledky z PDF do Zdraví. Na jejich význam se zeptejte lékaře."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Aktualizováno 22. prosince 2026",
+  "privacy_summary": [
+    "Bez účtu. Nechceme váš e-mail ani heslo.",
+    "Bez našeho serveru. Vaše zprávy se čtou ve vašem zařízení a nikdy se k nám nedostanou.",
+    "Dvě externí služby dostávají údaje o nákupech a o používání aplikace. Vaše zprávy ani výsledky nikdy nedostanou.",
+    "Bez reklam a bez sledování."
+  ],
+  "privacy": {
+    "title": "Soukromí",
+    "description": "Zásady ochrany soukromí Lab Import: bez účtu a bez našeho serveru. Vaše zprávy se čtou na iPhonu nebo iPadu a nikdy se k nám nedostanou.",
+    "intro": "Lab Import čte laboratorní zprávy, které patří k vašim nejsoukromějším dokumentům. Proto se čtou ve vašem zařízení a nikdy se k nám nedostanou.",
+    "sections": [
+      {
+        "h": "Vaše zprávy",
+        "p": [
+          "Aplikace čte PDF na vašem iPhonu nebo iPadu. Výsledky, vaše jméno a datum narození zůstávají v aplikaci, dokud je nesmažete. My je nevidíme."
+        ]
+      },
+      {
+        "h": "Apple Zdraví",
+        "p": [
+          "Výsledky se do Zdraví dostanou, až když přidáte kartu. Od té chvíle je uchovává Zdraví podle zásad ochrany soukromí společnosti Apple: {apple}. Lab Import nečte, co už ve Zdraví máte."
+        ]
+      },
+      {
+        "h": "Klíč, který kartu podepisuje",
+        "p": [
+          "Zdraví přijímá jen podepsané karty. Aplikace vytvoří klíč ve vašem zařízení, uchovává ho v klíčence a nikdy ho nikam neposílá."
+        ]
+      },
+      {
+        "h": "Nákupy",
+        "p": [
+          "Platbu zajišťuje Apple. Vaši platební kartu ani platební údaje nikdy nevidíme.",
+          "Aby aplikace věděla, co jste koupili, používá RevenueCat. Tato služba dostává potvrzení o nákupu od Applu, typ zařízení a jeho systém, čas posledního použití aplikace a náhodný identifikátor. Z připojení může odvodit vaši zemi. Tyto údaje uchovává ve Spojených státech: {revenuecat}. Nikdy jí neposíláme vaše jméno, zprávy ani výsledky."
+        ]
+      },
+      {
+        "h": "Jak se aplikace používá",
+        "p": [
+          "Ke zlepšování aplikace používáme TelemetryDeck. Tato služba nám říká, co se v aplikaci děje, například zda se import dokončil, spolu s časem, modelem zařízení, systémem, verzí aplikace a nastaveními, jako jsou jazyk, oblast a velikost textu. Vaše zařízení svůj identifikátor před odesláním nevratně zašifruje, takže ani my, ani TelemetryDeck nevíme, kdo jste. TelemetryDeck neukládá vaši IP adresu a údaje uchovává v Evropské unii: {telemetrydeck}. Nikdy jí neposíláme vaše zprávy, výsledky, jméno ani datum narození."
+        ]
+      },
+      {
+        "h": "Když sdílíte",
+        "p": [
+          "Pokud sdílíte kartu nebo zprávu, dostane ji aplikace nebo osoba, kterou vyberete."
+        ]
+      },
+      {
+        "h": "Hlášení o pádech",
+        "p": [
+          "Pokud jste v nastavení zařízení souhlasili se sdílením analytických dat s vývojáři, může nám Apple posílat anonymní hlášení o pádech. Vaše výsledky v nich nejsou."
+        ]
+      },
+      {
+        "h": "Tento web",
+        "p": [
+          "labimport.app běží na GitHub Pages, které kvůli bezpečnosti zaznamenávají návštěvy podle svého prohlášení o soukromí: {github}. Web nepoužívá cookies ani analytiku. Když si vyberete jazyk, prohlížeč si ho zapamatuje."
+        ]
+      },
+      {
+        "h": "Změny a kontakt",
+        "p": [
+          "Pokud se něco z toho změní, upravíme tuto stránku i její datum. Lab Import vytváří Chubby Studio. S dotazy k soukromí pište na {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Zobrazit tuto stránku v češtině",
+  "notice_close": "Zavřít"
+}

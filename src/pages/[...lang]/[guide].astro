@@ -1,0 +1,11 @@
+---
+import Document from "../../components/Document.astro";
+import { LANGUAGES, codeFromParam, routeParam, texts } from "../../lib/i18n";
+
+export function getStaticPaths() {
+  return LANGUAGES.map((l) => ({ params: { lang: routeParam(l.code), guide: texts(l.code).guide_slug } }));
+}
+
+const code = codeFromParam(Astro.params.lang);
+---
+<Document code={code} page="guide" />

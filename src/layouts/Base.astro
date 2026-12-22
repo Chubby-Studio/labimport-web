@@ -1,0 +1,71 @@
+---
+// The document shell of every page: SEO head, footer with the language menu.
+import { LANGUAGES, SITE, language, texts, pagePath, type PageName } from "../lib/i18n";
+import { APP_STORE_ID } from "../lib/store";
+
+interface Props {
+  code: string;
+  title: string;
+  description: string;
+  path: string;
+  alternates: { code: string; path: string }[];
+  page: PageName | "404";
+  jsonLd?: object;
+}
+
+const { code, title, description, path, alternates, page, jsonLd } = Astro.props;
+const lang = language(code);
+const t = texts(code);
+const url = SITE + path;
+const image = `${SITE}/assets/og/${code}.jpg`;
+const xDefault = alternates.find((a) => a.code === "en");
+const links = [
+  { page: "home", label: t.home_link },
+  { page: "guide", label: t.guide.title },
+  { page: "support", label: t.support.title },
+  { page: "privacy", label: t.privacy.title },
+] as const;
+---
+<!doctype html>
+<html lang={lang.hreflang} data-code={code} data-page={page}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <meta name="robots" content={page === "404" ? "noindex" : "max-image-preview:large, max-snippet:-1"}>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lab Import">
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={url}>
+  <meta property="og:locale" content={lang.hreflang.replace("-", "_")}>
+  <meta property="og:image" content={image}>
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content={t.home_h1}>
+  <meta name="twitter:card" content="summary_large_image">
+  {APP_STORE_ID && <meta name="apple-itunes-app" content={`app-id=${APP_STORE_ID}`}>}
+  {page !== "404" && <link rel="canonical" href={url}>}
+  {alternates.map((a) => <link rel="alternate" hreflang={language(a.code).hreflang} href={SITE + a.path}>)}
+  {xDefault && <link rel="alternate" hreflang="x-default" href={SITE + xDefault.path}>}
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  <script is:inline src="/assets/site.js" defer></script>
+</head>
+<body>
+  <slot />
+
+  <footer class="sheet">
+    <nav>
+      {links.filter((l) => l.page !== page).map((l) => <a href={pagePath(code, l.page)}>{l.label}</a>)}
+    </nav>
+    <span>© 2026 Chubby Studio</span>
+    <select class="lang" aria-label={t.language_label} onchange="labImportPick(this.value)">
+      {LANGUAGES.map((l) => <option value={l.code} lang={l.hreflang} selected={l.code === code}>{l.name}</option>)}
+    </select>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,191 @@
+{
+  "language_label": "Idioma",
+  "home_link": "Inici",
+  "home_title": "Lab Import: anàlisi de sang en PDF a Salut",
+  "home_description": "Lab Import llegeix el PDF de la teva anàlisi a l’iPhone o l’iPad i afegeix els resultats a Apple Salut. Sense compte i sense pujar el PDF enlloc.",
+  "home_h1": "La teva anàlisi en PDF, a Apple Salut",
+  "home_lede": "Tria el PDF que t’ha donat el laboratori. Lab Import llegeix tots els resultats a l’iPhone o l’iPad i tu els afegeixes a Salut.",
+  "home_soon": "Ben aviat a l’iPhone i l’iPad",
+  "home_store": "Baixa-la a l’App Store",
+  "read_h": "Llegeix l’informe tal com està imprès",
+  "read_p": "Una pàgina o vint, digital o escanejat. Cada resultat conserva el valor, la unitat i el rang, i rep el codi estàndard amb què Salut reconeix la prova.",
+  "check_h": "Pregunta quan alguna cosa no quadra",
+  "check_p": "Una coma perduda o una data que podria ser de març o d’abril no s’endevinen. Veus el valor al costat d’aquella línia de l’informe i decideixes tu.",
+  "card_h": "I d’aquí, a Salut",
+  "card_p": "Els resultats es converteixen en una targeta que afegeixes a Salut. Si algun n’ha de quedar fora, l’app et diu quin i per què.",
+  "private_h": "El PDF no surt del teu dispositiu",
+  "private_p": "No hi ha compte i l’informe no s’envia a cap servidor. L’iPhone o l’iPad llegeix l’informe, el comprova i crea la targeta.",
+  "languages_h": "Informes en 27 idiomes",
+  "languages_p": "T’has fet una anàlisi en un altre país? L’informe no ha d’estar en l’idioma del teu iPhone.",
+  "price_h": "El primer informe és gratuït",
+  "price_p": "Després pagues una sola vegada i n’importes tants com vulguis. Sense subscripció i sense anuncis.",
+  "ui": {
+    "lab": "Laboratori Exemple",
+    "person": "Maria Exemple",
+    "collected": "Extracció",
+    "test": "Prova",
+    "result": "Resultat",
+    "unit": "Unitat",
+    "range": "Rang",
+    "section": "Bioquímica",
+    "we_read": "Hem llegit",
+    "too_high": "Massa alt per ser creïble. Potser hi falta una coma.",
+    "looks_right": "És correcte",
+    "fix": "Corregeix",
+    "card": "Anàlisi",
+    "count": "{n} resultats"
+  },
+  "guide_slug": "afegir-analisi-de-sang-a-salut-iphone",
+  "guide": {
+    "title": "Com afegir una anàlisi de sang a Salut a l’iPhone",
+    "description": "Tres maneres de portar els resultats de la teva anàlisi a Apple Salut a l’iPhone: connectar el teu centre, importar el PDF de l’informe o escriure un valor a mà.",
+    "intro": "Hi ha tres maneres, i la millor depèn del que et doni el laboratori: un compte connectat, un PDF o un parell de números.",
+    "sections": [
+      {
+        "h": "Si el teu hospital o laboratori es connecta amb Salut",
+        "p": [
+          "És la manera més còmoda, perquè els resultats nous arriben sols. No està disponible a tots els països, i a la llista només hi surten els centres que hi participen."
+        ],
+        "steps": [
+          "Obre Salut i toca la teva foto o les teves inicials.",
+          "Entra als historials mèdics i afegeix un compte.",
+          "Busca el teu hospital o laboratori i inicia la sessió amb el compte que fas servir al seu web."
+        ]
+      },
+      {
+        "h": "Si tens l’informe en PDF",
+        "p": [
+          "Lab Import converteix el PDF en una targeta que Salut accepta, amb cada resultat al seu lloc."
+        ],
+        "steps": [
+          "Baixa el PDF del web o del correu del laboratori i desa’l a Fitxers.",
+          "Obre Lab Import i tria el PDF.",
+          "Revisa els valors que l’app no ha llegit amb seguretat.",
+          "Confirma el teu nom i la data de naixement, que van a la targeta.",
+          "Afegeix la targeta a Salut."
+        ]
+      },
+      {
+        "h": "Si només són un o dos valors",
+        "p": [
+          "Salut et deixa escriure algunes dades a mà: obre la categoria, toca el botó d’afegir i introdueix la data i el valor. Va bé per a un sol número, però és lent per a un informe sencer, i no totes les proves tenen categoria."
+        ]
+      },
+      {
+        "h": "On trobar-los després",
+        "p": [
+          "A Salut, busca els resultats de laboratori. Cada prova té la seva pàgina, amb els resultats que hi has anat afegint."
+        ]
+      },
+      {
+        "h": "Què volen dir els resultats",
+        "p": [
+          "Lab Import copia el que diu l’informe. No l’interpreta ni dona consells mèdics. Si un resultat et preocupa, parla amb el teu metge."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Suport",
+    "description": "Ajuda amb Lab Import: quins informes llegeix, què fer si un resultat està malament, com restaurar la compra i com escriure’ns.",
+    "intro": "Si la teva pregunta no és aquí, escriu-nos a {mail}.",
+    "sections": [
+      {
+        "h": "Quins informes pot llegir?",
+        "p": [
+          "Els PDF d’un laboratori, un hospital o una clínica, en qualsevol dels 27 idiomes d’aquest web. Poden ser digitals o escanejats. Si només tens l’informe en paper, escaneja’l abans a PDF amb l’app Fitxers."
+        ]
+      },
+      {
+        "h": "Un resultat està malament o hi falta",
+        "p": [
+          "Corregeix-lo a l’app abans d’afegir la targeta a Salut. Els resultats sense codi estàndard no poden anar a la targeta, i l’app te’ls enumera.",
+          "Si torna a passar amb el mateix laboratori, digue’ns el nom del laboratori i el de la prova. No ens enviïs l’informe, si us plau: no el necessitem i és privat."
+        ]
+      },
+      {
+        "h": "Com restauro la compra?",
+        "p": [
+          "Obre la pantalla de compra al dispositiu nou i toca Restaura la compra. Fes servir el compte d’Apple amb què vas pagar."
+        ]
+      },
+      {
+        "h": "Explica els meus resultats?",
+        "p": [
+          "No. Lab Import passa els resultats del PDF a Salut. Per saber què volen dir, pregunta-ho al teu metge."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Actualitzat el 22 de desembre de 2026",
+  "privacy_summary": [
+    "Sense compte. No et demanem el correu ni cap contrasenya.",
+    "Sense servidor propi. Els teus informes es llegeixen al teu dispositiu i no ens arriben mai.",
+    "Dos serveis externs reben dades de les compres i de l’ús de l’app. No reben mai els teus informes ni els teus resultats.",
+    "Sense anuncis i sense seguiment."
+  ],
+  "privacy": {
+    "title": "Privacitat",
+    "description": "Política de privacitat de Lab Import: sense compte i sense servidor propi. Les teves anàlisis es llegeixen a l’iPhone o l’iPad i no ens arriben mai.",
+    "intro": "Lab Import llegeix anàlisis, que són dels documents més privats que tens. Per això es llegeixen al teu dispositiu i no ens arriben mai.",
+    "sections": [
+      {
+        "h": "Els teus informes",
+        "p": [
+          "L’app llegeix el PDF a l’iPhone o l’iPad. Els resultats, el teu nom i la data de naixement es desen a l’app fins que els esborres. Nosaltres no els podem veure."
+        ]
+      },
+      {
+        "h": "Apple Salut",
+        "p": [
+          "Els resultats entren a Salut només quan afegeixes la targeta. A partir d’aquí els desa Salut, segons la política de privacitat d’Apple: {apple}. Lab Import no llegeix el que ja tens a Salut."
+        ]
+      },
+      {
+        "h": "La clau que signa la targeta",
+        "p": [
+          "Salut només accepta targetes signades. L’app crea la clau al teu dispositiu, la desa al clauer i no l’envia mai enlloc."
+        ]
+      },
+      {
+        "h": "Compres",
+        "p": [
+          "Apple gestiona el pagament. No veiem mai la teva targeta ni les dades de pagament.",
+          "Per saber què has comprat, l’app fa servir RevenueCat. Rep el rebut de compra d’Apple, el tipus de dispositiu i el seu sistema, quan vas fer servir l’app per última vegada i un identificador aleatori. Pot deduir el teu país per la connexió. Desa aquestes dades als Estats Units: {revenuecat}. No li enviem mai el teu nom, els teus informes ni els teus resultats."
+        ]
+      },
+      {
+        "h": "Com es fa servir l’app",
+        "p": [
+          "Per millorar l’app fem servir TelemetryDeck. Ens diu què s’hi fa, per exemple si una importació ha acabat, juntament amb l’hora, el model de dispositiu, el sistema, la versió de l’app i ajustos com l’idioma, la regió i la mida del text. El teu dispositiu xifra el seu identificador de manera irreversible abans d’enviar-lo, de manera que ni nosaltres ni TelemetryDeck sabem qui ets. TelemetryDeck no desa la teva adreça IP i conserva les dades a la Unió Europea: {telemetrydeck}. No li enviem mai els teus informes, els teus resultats, el teu nom ni la teva data de naixement."
+        ]
+      },
+      {
+        "h": "Quan comparteixes",
+        "p": [
+          "Si comparteixes una targeta o un informe, va a l’app o a la persona que triïs."
+        ]
+      },
+      {
+        "h": "Informes d’errors",
+        "p": [
+          "Si has acceptat a la configuració del dispositiu compartir anàlisis amb els desenvolupadors, Apple ens pot enviar informes d’errors anònims. No contenen els teus resultats."
+        ]
+      },
+      {
+        "h": "Aquest web",
+        "p": [
+          "labimport.app se serveix des de GitHub Pages, que registra les visites per seguretat segons la seva declaració de privacitat: {github}. El web no fa servir galetes ni analítica. Si tries un idioma, el navegador el recorda."
+        ]
+      },
+      {
+        "h": "Canvis i contacte",
+        "p": [
+          "Si res d’això canvia, actualitzarem aquesta pàgina i la data. Lab Import és de Chubby Studio. Per a qualsevol dubte sobre privacitat, escriu a {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Mostra aquesta pàgina en català",
+  "notice_close": "Tanca"
+}

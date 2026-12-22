@@ -1,0 +1,282 @@
+{
+  "ca": {
+    "calcium": "Calci",
+    "creatinine": "Creatinina",
+    "ferritin": "Ferritina",
+    "glucose": "Glucosa",
+    "potassium": "Potassi",
+    "sodium": "Sodi",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamina D"
+  },
+  "cs": {
+    "calcium": "Vápník",
+    "creatinine": "Kreatinin",
+    "ferritin": "Feritin",
+    "glucose": "Glukóza",
+    "potassium": "Draslík",
+    "sodium": "Sodík",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamin D"
+  },
+  "da": {
+    "calcium": "Calcium",
+    "creatinine": "Kreatinin",
+    "ferritin": "Ferritin",
+    "glucose": "Glukose",
+    "potassium": "Kalium",
+    "sodium": "Natrium",
+    "tsh": "TSH",
+    "vitamin_d": "D-vitamin"
+  },
+  "de": {
+    "calcium": "Kalzium",
+    "creatinine": "Kreatinin",
+    "ferritin": "Ferritin",
+    "glucose": "Glukose",
+    "potassium": "Kalium",
+    "sodium": "Natrium",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamin D"
+  },
+  "el": {
+    "calcium": "Ασβέστιο",
+    "creatinine": "Κρεατινίνη",
+    "ferritin": "Φερριτίνη",
+    "glucose": "Γλυκόζη",
+    "potassium": "Κάλιο",
+    "sodium": "Νάτριο",
+    "tsh": "TSH",
+    "vitamin_d": "Βιταμίνη D"
+  },
+  "en": {
+    "calcium": "Calcium",
+    "creatinine": "Creatinine",
+    "ferritin": "Ferritin",
+    "glucose": "Glucose",
+    "potassium": "Potassium",
+    "sodium": "Sodium",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamin D"
+  },
+  "es": {
+    "calcium": "Calcio",
+    "creatinine": "Creatinina",
+    "ferritin": "Ferritina",
+    "glucose": "Glucosa",
+    "potassium": "Potasio",
+    "sodium": "Sodio",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamina D"
+  },
+  "eu": {
+    "calcium": "Kaltzioa",
+    "creatinine": "Kreatinina",
+    "ferritin": "Ferritina",
+    "glucose": "Glukosa",
+    "potassium": "Potasioa",
+    "sodium": "Sodioa",
+    "tsh": "TSH",
+    "vitamin_d": "D bitamina"
+  },
+  "fi": {
+    "calcium": "Kalsium",
+    "creatinine": "Kreatiniini",
+    "ferritin": "Ferritiini",
+    "glucose": "Glukoosi",
+    "potassium": "Kalium",
+    "sodium": "Natrium",
+    "tsh": "TSH",
+    "vitamin_d": "D-vitamiini"
+  },
+  "fr": {
+    "calcium": "Calcium",
+    "creatinine": "Créatinine",
+    "ferritin": "Ferritine",
+    "glucose": "Glucose",
+    "potassium": "Potassium",
+    "sodium": "Sodium",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamine D"
+  },
+  "gl": {
+    "calcium": "Calcio",
+    "creatinine": "Creatinina",
+    "ferritin": "Ferritina",
+    "glucose": "Glicosa",
+    "potassium": "Potasio",
+    "sodium": "Sodio",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamina D"
+  },
+  "hr": {
+    "calcium": "Kalcij",
+    "creatinine": "Kreatinin",
+    "ferritin": "Feritin",
+    "glucose": "Glukoza",
+    "potassium": "Kalij",
+    "sodium": "Natrij",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamin D"
+  },
+  "hu": {
+    "calcium": "Kalcium",
+    "creatinine": "Kreatinin",
+    "ferritin": "Ferritin",
+    "glucose": "Glükóz",
+    "potassium": "Kálium",
+    "sodium": "Nátrium",
+    "tsh": "TSH",
+    "vitamin_d": "D-vitamin"
+  },
+  "it": {
+    "calcium": "Calcio",
+    "creatinine": "Creatinina",
+    "ferritin": "Ferritina",
+    "glucose": "Glucosio",
+    "potassium": "Potassio",
+    "sodium": "Sodio",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamina D"
+  },
+  "ja": {
+    "calcium": "カルシウム",
+    "creatinine": "クレアチニン",
+    "ferritin": "フェリチン",
+    "glucose": "グルコース",
+    "potassium": "カリウム",
+    "sodium": "ナトリウム",
+    "tsh": "TSH",
+    "vitamin_d": "ビタミンD"
+  },
+  "ko": {
+    "calcium": "칼슘",
+    "creatinine": "크레아티닌",
+    "ferritin": "페리틴",
+    "glucose": "포도당",
+    "potassium": "칼륨",
+    "sodium": "나트륨",
+    "tsh": "TSH",
+    "vitamin_d": "비타민 D"
+  },
+  "nl": {
+    "calcium": "Calcium",
+    "creatinine": "Creatinine",
+    "ferritin": "Ferritine",
+    "glucose": "Glucose",
+    "potassium": "Kalium",
+    "sodium": "Natrium",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamine D"
+  },
+  "no": {
+    "calcium": "Kalsium",
+    "creatinine": "Kreatinin",
+    "ferritin": "Ferritin",
+    "glucose": "Glukose",
+    "potassium": "Kalium",
+    "sodium": "Natrium",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamin D"
+  },
+  "pl": {
+    "calcium": "Wapń",
+    "creatinine": "Kreatynina",
+    "ferritin": "Ferrytyna",
+    "glucose": "Glukoza",
+    "potassium": "Potas",
+    "sodium": "Sód",
+    "tsh": "TSH",
+    "vitamin_d": "Witamina D"
+  },
+  "pt": {
+    "calcium": "Cálcio",
+    "creatinine": "Creatinina",
+    "ferritin": "Ferritina",
+    "glucose": "Glicose",
+    "potassium": "Potássio",
+    "sodium": "Sódio",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamina D"
+  },
+  "ro": {
+    "calcium": "Calciu",
+    "creatinine": "Creatinină",
+    "ferritin": "Feritină",
+    "glucose": "Glucoză",
+    "potassium": "Potasiu",
+    "sodium": "Sodiu",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamina D"
+  },
+  "ru": {
+    "calcium": "Кальций",
+    "creatinine": "Креатинин",
+    "ferritin": "Ферритин",
+    "glucose": "Глюкоза",
+    "potassium": "Калий",
+    "sodium": "Натрий",
+    "tsh": "ТТГ",
+    "vitamin_d": "Витамин D"
+  },
+  "sk": {
+    "calcium": "Vápnik",
+    "creatinine": "Kreatinín",
+    "ferritin": "Feritín",
+    "glucose": "Glukóza",
+    "potassium": "Draslík",
+    "sodium": "Sodík",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamín D"
+  },
+  "sv": {
+    "calcium": "Kalcium",
+    "creatinine": "Kreatinin",
+    "ferritin": "Ferritin",
+    "glucose": "Glukos",
+    "potassium": "Kalium",
+    "sodium": "Natrium",
+    "tsh": "TSH",
+    "vitamin_d": "Vitamin D"
+  },
+  "tr": {
+    "calcium": "Kalsiyum",
+    "creatinine": "Kreatinin",
+    "ferritin": "Ferritin",
+    "glucose": "Glukoz",
+    "potassium": "Potasyum",
+    "sodium": "Sodyum",
+    "tsh": "TSH",
+    "vitamin_d": "D vitamini"
+  },
+  "uk": {
+    "calcium": "Кальцій",
+    "creatinine": "Креатинін",
+    "ferritin": "Феритин",
+    "glucose": "Глюкоза",
+    "potassium": "Калій",
+    "sodium": "Натрій",
+    "tsh": "ТТГ",
+    "vitamin_d": "Вітамін D"
+  },
+  "zh-hans": {
+    "calcium": "钙",
+    "creatinine": "肌酐",
+    "ferritin": "铁蛋白",
+    "glucose": "葡萄糖",
+    "potassium": "钾",
+    "sodium": "钠",
+    "tsh": "TSH",
+    "vitamin_d": "维生素D"
+  },
+  "zh-hant": {
+    "calcium": "鈣",
+    "creatinine": "肌酸酐",
+    "ferritin": "鐵蛋白",
+    "glucose": "葡萄糖",
+    "potassium": "鉀",
+    "sodium": "鈉",
+    "tsh": "TSH",
+    "vitamin_d": "維生素D"
+  }
+}

@@ -1,3 +1,59 @@
 # labimport.app
 
-Website of Lab Import, the iOS app that imports lab report PDFs into Apple Health.
+Website of Lab Import, the iOS app that imports lab report PDFs into Apple Health. It is a static
+Astro site with the structure of Libretta's: one JSON per language and no server.
+
+```bash
+npm install
+npm run dev
+npm run build
+```
+
+It needs Node 22.23.4 or later.
+
+## Pages
+
+Each language has a home page, a guide (how to add blood tests to Health on iPhone), support and
+privacy. English lives at `/` and the others at `/<code>/`. Nobody is redirected: when the browser
+prefers another language, a notice offers it.
+
+## Where things are
+
+- `src/i18n/<code>.json`: every text. English is the reference, and the build fails if another
+  language is missing a text or has one too many. `{n}` and the names of links such as
+  `{mail}` are filled in by the site.
+- `src/lib/i18n.ts`: the list of languages, the domain and the contact address.
+- `src/lib/sample.ts`: the invented report of the pictures. Never use a real one.
+- `src/lib/analytes.json`: names of the tests in each language, taken from LabReportKit. Traditional
+  Chinese is written by hand, because the package only has Simplified.
+- `src/lib/store.ts`: the App Store identifier. While it is empty the site says "Coming soon"; once
+  filled in, it shows the download button.
+- `public/assets/`: styles, icon, fonts and social previews. Apple devices use SF Pro from the system
+  and the rest Roboto Flex, whose license is in the same folder.
+- `tools/og.mjs`: renders the social previews. Run it again after changing a `home_h1`.
+
+## Translations
+
+The 27 languages are those of LabReportKit, with Chinese in both scripts. The texts other than
+English are AI translations that no native speaker has reviewed yet.
+
+## Publishing
+
+The site is not published. When it is time:
+
+1. Make the repository public, as Libretta's is, or pay for a GitHub plan with Pages for private ones.
+2. In Settings, Pages, choose GitHub Actions as the source and set `labimport.app` as the domain.
+3. Run the Deploy workflow by hand, or add the push to `main` to its triggers.
+
+### Pending before launch: confirm the privacy page
+
+The page already describes TelemetryDeck and RevenueCat, which the app does not have yet. The text
+comes from their documentation, read on 22 December 2026. Once both are in the app, check that:
+
+- RevenueCat runs with its anonymous identifiers, without a user identifier of ours or attribution.
+- No TelemetryDeck event carries report contents, results, test names, a name or a date of birth.
+- Nothing else leaves the device, and the app does not read Health.
+- The App Store privacy labels say the same as the page.
+
+RevenueCat's documentation does not say whether it stores IP addresses, so the page only says that it
+may work out the country.

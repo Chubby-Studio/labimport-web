@@ -1,0 +1,191 @@
+{
+  "language_label": "Språk",
+  "home_link": "Hem",
+  "home_title": "Lab Import: blodprov från PDF till Hälsa",
+  "home_description": "Lab Import läser PDF:en med dina provsvar på din iPhone eller iPad och lägger till resultaten i Apple Hälsa. Inget konto, och PDF:en laddas aldrig upp.",
+  "home_h1": "Provsvar från PDF till Apple Hälsa",
+  "home_lede": "Välj PDF:en du fick från labbet. Lab Import läser varje resultat på din iPhone eller iPad och du lägger till dem i Hälsa.",
+  "home_soon": "Kommer snart till iPhone och iPad",
+  "home_store": "Hämta i App Store",
+  "read_h": "Läser provsvaret som det är tryckt",
+  "read_p": "En sida eller tjugo, digitalt eller skannat. Varje resultat behåller värde, enhet och referensintervall och får den standardkod som Hälsa känner igen provet på.",
+  "check_h": "Frågar när något inte stämmer",
+  "check_p": "Ett borttappat decimalkomma eller ett datum som kan vara i mars eller april gissas aldrig. Du ser värdet bredvid raden i provsvaret, och du bestämmer.",
+  "card_h": "Sedan in i Hälsa",
+  "card_p": "Resultaten blir ett kort som du lägger till i Hälsa. Om något måste utelämnas säger appen vilket och varför.",
+  "private_h": "PDF:en stannar på din enhet",
+  "private_p": "Det finns inget konto, och provsvaret skickas inte till någon server. Din iPhone eller iPad läser, kontrollerar och skapar kortet.",
+  "languages_h": "Provsvar på 27 språk",
+  "languages_p": "Tagit blodprov i ett annat land? Provsvaret behöver inte vara på samma språk som din iPhone.",
+  "price_h": "Det första provsvaret är gratis",
+  "price_p": "Sedan betalar du en gång och importerar så många du vill. Ingen prenumeration och ingen reklam.",
+  "ui": {
+    "lab": "Exempellabbet",
+    "person": "Maria Exempel",
+    "collected": "Provtagning",
+    "test": "Analys",
+    "result": "Resultat",
+    "unit": "Enhet",
+    "range": "Referens",
+    "section": "Klinisk kemi",
+    "we_read": "Vi läste",
+    "too_high": "För högt för att vara troligt. Ett decimalkomma kan saknas.",
+    "looks_right": "Det stämmer",
+    "fix": "Rätta",
+    "card": "Provsvar",
+    "count": "{n} resultat"
+  },
+  "guide_slug": "lagg-till-provsvar-i-halsa-iphone",
+  "guide": {
+    "title": "Så lägger du till provsvar i Hälsa på iPhone",
+    "description": "Tre sätt att få in blodprovssvar i Apple Hälsa på iPhone: anslut din vårdgivare, importera provsvarets PDF eller skriv in ett värde för hand.",
+    "intro": "Det finns tre sätt, och vilket som passar beror på vad du får från labbet: ett anslutet konto, en PDF eller ett par siffror.",
+    "sections": [
+      {
+        "h": "Om ditt sjukhus eller labb ansluter till Hälsa",
+        "p": [
+          "Det är enklast, eftersom nya resultat kommer av sig själva. Det finns inte i alla länder, och bara de vårdgivare som är med syns i listan."
+        ],
+        "steps": [
+          "Öppna Hälsa och tryck på din bild eller dina initialer.",
+          "Gå till hälsojournalerna och lägg till ett konto.",
+          "Sök efter ditt sjukhus eller labb och logga in med kontot du använder på deras webbplats."
+        ]
+      },
+      {
+        "h": "Om du har provsvaret som PDF",
+        "p": [
+          "Lab Import gör om PDF:en till ett kort som Hälsa tar emot, med varje resultat på sin plats."
+        ],
+        "steps": [
+          "Hämta PDF:en från labbets webbplats eller mejl och spara den i Filer.",
+          "Öppna Lab Import och välj PDF:en.",
+          "Kontrollera de värden som appen var osäker på.",
+          "Bekräfta ditt namn och födelsedatum, som står på kortet.",
+          "Lägg till kortet i Hälsa."
+        ]
+      },
+      {
+        "h": "Om det bara är ett eller två värden",
+        "p": [
+          "I Hälsa kan du skriva in vissa uppgifter för hand: öppna kategorin, tryck på knappen för att lägga till och ange datum och värde. Det fungerar för en enstaka siffra, men tar tid för ett helt provsvar, och alla analyser har inte en kategori."
+        ]
+      },
+      {
+        "h": "Var du hittar dem sedan",
+        "p": [
+          "Leta efter labbresultaten i Hälsa. Varje analys har en egen sida med resultaten du har lagt till med tiden."
+        ]
+      },
+      {
+        "h": "Vad resultaten betyder",
+        "p": [
+          "Lab Import kopierar det som står i provsvaret. Appen tolkar det inte och ger inga medicinska råd. Prata med din läkare om ett resultat oroar dig."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Support",
+    "description": "Hjälp med Lab Import: vilka provsvar appen läser, vad du gör om ett resultat är fel, hur du återställer köpet och hur du når oss.",
+    "intro": "Om din fråga inte finns här, skriv till oss på {mail}.",
+    "sections": [
+      {
+        "h": "Vilka provsvar kan den läsa?",
+        "p": [
+          "PDF:er från ett labb, ett sjukhus eller en klinik, på något av webbplatsens 27 språk. De kan vara digitala eller skannade. Har du bara provsvaret på papper, skanna det först till PDF med appen Filer."
+        ]
+      },
+      {
+        "h": "Ett resultat är fel eller saknas",
+        "p": [
+          "Rätta det i appen innan du lägger till kortet i Hälsa. Resultat utan standardkod kan inte vara med på kortet, och appen listar dem.",
+          "Om det händer igen med samma labb, berätta vad labbet och analysen heter. Skicka inte provsvaret till oss: vi behöver det inte, och det är privat."
+        ]
+      },
+      {
+        "h": "Hur återställer jag mitt köp?",
+        "p": [
+          "Öppna köpskärmen på den nya enheten och tryck på Återställ köp. Använd det Apple-konto du betalade med."
+        ]
+      },
+      {
+        "h": "Förklarar den mina resultat?",
+        "p": [
+          "Nej. Lab Import flyttar resultaten från PDF:en till Hälsa. Fråga din läkare vad de betyder."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Uppdaterad 22 december 2026",
+  "privacy_summary": [
+    "Inget konto. Vi ber inte om din e-post eller något lösenord.",
+    "Ingen egen server. Dina provsvar läses på din enhet och når aldrig oss.",
+    "Två externa tjänster får uppgifter om köp och om hur appen används. De får aldrig dina provsvar eller resultat.",
+    "Ingen reklam och ingen spårning."
+  ],
+  "privacy": {
+    "title": "Integritet",
+    "description": "Integritetspolicy för Lab Import: inget konto och ingen egen server. Dina provsvar läses på din iPhone eller iPad och når aldrig oss.",
+    "intro": "Lab Import läser provsvar, som hör till dina mest privata dokument. Därför läses de på din enhet och når aldrig oss.",
+    "sections": [
+      {
+        "h": "Dina provsvar",
+        "p": [
+          "Appen läser PDF:en på din iPhone eller iPad. Resultaten, ditt namn och ditt födelsedatum finns kvar i appen tills du raderar dem. Vi kan inte se dem."
+        ]
+      },
+      {
+        "h": "Apple Hälsa",
+        "p": [
+          "Resultaten hamnar i Hälsa först när du lägger till kortet. Därefter lagras de av Hälsa enligt Apples integritetspolicy: {apple}. Lab Import läser inte det du redan har i Hälsa."
+        ]
+      },
+      {
+        "h": "Nyckeln som signerar kortet",
+        "p": [
+          "Hälsa tar bara emot signerade kort. Appen skapar nyckeln på din enhet, sparar den i nyckelringen och skickar den aldrig någonstans."
+        ]
+      },
+      {
+        "h": "Köp",
+        "p": [
+          "Apple sköter betalningen. Vi ser aldrig ditt betalkort eller dina betalningsuppgifter.",
+          "För att veta vad du har köpt använder appen RevenueCat. Tjänsten får Apples köpkvitto, typen av enhet och dess system, när du senast använde appen och en slumpmässig identifierare. Den kan härleda ditt land från anslutningen. Uppgifterna lagras i USA: {revenuecat}. Vi skickar aldrig ditt namn, dina provsvar eller dina resultat dit."
+        ]
+      },
+      {
+        "h": "Hur appen används",
+        "p": [
+          "För att förbättra appen använder vi TelemetryDeck. Tjänsten berättar vad som görs i appen, till exempel om en import blev klar, tillsammans med tidpunkt, enhetsmodell, system, appversion och inställningar som språk, region och textstorlek. Din enhet krypterar sin identifierare oåterkalleligt innan den skickas, så varken vi eller TelemetryDeck vet vem du är. TelemetryDeck sparar inte din IP-adress och lagrar uppgifterna i Europeiska unionen: {telemetrydeck}. Vi skickar aldrig dina provsvar, dina resultat, ditt namn eller ditt födelsedatum dit."
+        ]
+      },
+      {
+        "h": "När du delar",
+        "p": [
+          "Om du delar ett kort eller ett provsvar går det till den app eller person du väljer."
+        ]
+      },
+      {
+        "h": "Kraschrapporter",
+        "p": [
+          "Om du i enhetens inställningar har godkänt att dela analysdata med utvecklare kan Apple skicka anonyma kraschrapporter till oss. De innehåller inte dina resultat."
+        ]
+      },
+      {
+        "h": "Den här webbplatsen",
+        "p": [
+          "labimport.app ligger på GitHub Pages, som loggar besök av säkerhetsskäl enligt sitt integritetsmeddelande: {github}. Webbplatsen använder inga kakor och ingen besöksanalys. Om du väljer ett språk kommer webbläsaren ihåg det."
+        ]
+      },
+      {
+        "h": "Ändringar och kontakt",
+        "p": [
+          "Om något av detta ändras uppdaterar vi sidan och datumet. Lab Import görs av Chubby Studio. Skriv till {mail} om du har frågor om integritet."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Visa sidan på svenska",
+  "notice_close": "Stäng"
+}

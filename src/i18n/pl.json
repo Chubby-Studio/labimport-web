@@ -1,0 +1,191 @@
+{
+  "language_label": "Język",
+  "home_link": "Strona główna",
+  "home_title": "Lab Import: badania krwi z PDF do aplikacji Zdrowie",
+  "home_description": "Lab Import odczytuje PDF z wynikami badań na iPhonie lub iPadzie i dodaje wyniki do aplikacji Zdrowie firmy Apple. Bez konta, a PDF nigdy nie jest wysyłany do sieci.",
+  "home_h1": "Wyniki badań z PDF w aplikacji Zdrowie",
+  "home_lede": "Wybierz PDF z laboratorium. Lab Import odczyta każdy wynik na Twoim iPhonie lub iPadzie, a Ty dodasz je do aplikacji Zdrowie.",
+  "home_soon": "Wkrótce na iPhone’a i iPada",
+  "home_store": "Pobierz w App Store",
+  "read_h": "Czyta wyniki tak, jak je wydrukowano",
+  "read_p": "Jedna strona albo dwadzieścia, plik cyfrowy albo skan. Każdy wynik zachowuje wartość, jednostkę i zakres oraz dostaje standardowy kod, po którym Zdrowie rozpoznaje badanie.",
+  "check_h": "Pyta, gdy coś się nie zgadza",
+  "check_p": "Zgubiony przecinek albo data, która może oznaczać marzec lub kwiecień, nie są zgadywane. Widzisz wartość obok tego wiersza w dokumencie i decydujesz.",
+  "card_h": "A potem do aplikacji Zdrowie",
+  "card_p": "Wyniki stają się kartą, którą dodajesz do aplikacji Zdrowie. Jeśli któryś trzeba pominąć, aplikacja powie, który i dlaczego.",
+  "private_h": "PDF zostaje na Twoim urządzeniu",
+  "private_p": "Nie ma konta, a wyniki nie są wysyłane na żaden serwer. To Twój iPhone lub iPad odczytuje, sprawdza i tworzy kartę.",
+  "languages_h": "Wyniki w 27 językach",
+  "languages_p": "Badanie krwi w innym kraju? Dokument nie musi być w języku Twojego iPhone’a.",
+  "price_h": "Pierwszy dokument jest za darmo",
+  "price_p": "Potem płacisz raz i importujesz, ile chcesz. Bez subskrypcji i bez reklam.",
+  "ui": {
+    "lab": "Laboratorium Przykład",
+    "person": "Maria Przykładowa",
+    "collected": "Pobrano",
+    "test": "Badanie",
+    "result": "Wynik",
+    "unit": "Jednostka",
+    "range": "Zakres",
+    "section": "Biochemia",
+    "we_read": "Odczytano",
+    "too_high": "Zbyt wysoka, by była wiarygodna. Może brakować przecinka.",
+    "looks_right": "Zgadza się",
+    "fix": "Popraw",
+    "card": "Wyniki badań",
+    "count": "Wyniki: {n}"
+  },
+  "guide_slug": "jak-dodac-wyniki-badan-krwi-do-aplikacji-zdrowie",
+  "guide": {
+    "title": "Jak dodać wyniki badań krwi do aplikacji Zdrowie",
+    "description": "Trzy sposoby na wyniki badań krwi w aplikacji Zdrowie na iPhonie: połączenie z placówką, import pliku PDF albo ręczne wpisanie wartości.",
+    "intro": "Są trzy sposoby, a wybór zależy od tego, co dostajesz z laboratorium: połączone konto, PDF albo kilka liczb.",
+    "sections": [
+      {
+        "h": "Jeśli Twój szpital lub laboratorium łączy się z aplikacją Zdrowie",
+        "p": [
+          "To najwygodniejszy sposób, bo nowe wyniki pojawiają się same. Nie działa we wszystkich krajach, a na liście są tylko placówki, które biorą w tym udział."
+        ],
+        "steps": [
+          "Otwórz Zdrowie i stuknij w swoje zdjęcie lub inicjały.",
+          "Przejdź do dokumentacji medycznej i dodaj konto.",
+          "Znajdź swój szpital lub laboratorium i zaloguj się na konto, którego używasz na ich stronie."
+        ]
+      },
+      {
+        "h": "Jeśli masz wyniki w pliku PDF",
+        "p": [
+          "Lab Import zamienia PDF w kartę, którą przyjmuje Zdrowie, z każdym wynikiem na swoim miejscu."
+        ],
+        "steps": [
+          "Pobierz PDF ze strony lub z e-maila laboratorium i zapisz go w aplikacji Pliki.",
+          "Otwórz Lab Import i wybierz PDF.",
+          "Sprawdź wartości, których aplikacja nie była pewna.",
+          "Potwierdź imię, nazwisko i datę urodzenia, które znajdą się na karcie.",
+          "Dodaj kartę do aplikacji Zdrowie."
+        ]
+      },
+      {
+        "h": "Jeśli to tylko jedna lub dwie wartości",
+        "p": [
+          "W aplikacji Zdrowie niektóre dane można wpisać ręcznie: otwórz kategorię, stuknij w przycisk dodawania i podaj datę oraz wartość. Przy jednej liczbie to wystarczy, ale przy całym dokumencie trwa długo, a nie każde badanie ma swoją kategorię."
+        ]
+      },
+      {
+        "h": "Gdzie je potem znaleźć",
+        "p": [
+          "W aplikacji Zdrowie poszukaj wyników laboratoryjnych. Każde badanie ma własną stronę z wynikami dodanymi z czasem."
+        ]
+      },
+      {
+        "h": "Co oznaczają wyniki",
+        "p": [
+          "Lab Import przepisuje to, co jest w dokumencie. Nie interpretuje wyników i nie udziela porad medycznych. Jeśli któryś wynik Cię niepokoi, porozmawiaj z lekarzem."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Pomoc",
+    "description": "Pomoc do Lab Import: jakie dokumenty odczytuje, co zrobić z błędnym wynikiem, jak odtworzyć zakup i jak się z nami skontaktować.",
+    "intro": "Jeśli nie ma tu Twojego pytania, napisz do nas: {mail}.",
+    "sections": [
+      {
+        "h": "Jakie dokumenty odczytuje?",
+        "p": [
+          "Pliki PDF z laboratorium, szpitala lub przychodni, w dowolnym z 27 języków tej strony. Mogą być cyfrowe lub zeskanowane. Jeśli masz wyniki tylko na papierze, najpierw zeskanuj je do PDF w aplikacji Pliki."
+        ]
+      },
+      {
+        "h": "Wynik jest błędny albo go brakuje",
+        "p": [
+          "Popraw go w aplikacji, zanim dodasz kartę do aplikacji Zdrowie. Wyniki bez standardowego kodu nie mogą trafić na kartę, a aplikacja je wymienia.",
+          "Jeśli to się powtarza z tym samym laboratorium, podaj nam nazwę laboratorium i badania. Prosimy, nie przysyłaj nam swoich wyników: nie są nam potrzebne i są prywatne."
+        ]
+      },
+      {
+        "h": "Jak odtworzyć zakup?",
+        "p": [
+          "Otwórz ekran zakupu na nowym urządzeniu i stuknij w Odtwórz zakup. Użyj konta Apple, którym zapłacono."
+        ]
+      },
+      {
+        "h": "Czy wyjaśnia moje wyniki?",
+        "p": [
+          "Nie. Lab Import przenosi wyniki z PDF do aplikacji Zdrowie. O ich znaczenie zapytaj lekarza."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Zaktualizowano 22 grudnia 2026",
+  "privacy_summary": [
+    "Bez konta. Nie prosimy o e-mail ani hasło.",
+    "Bez naszego serwera. Twoje wyniki są odczytywane na Twoim urządzeniu i nigdy do nas nie trafiają.",
+    "Dwie zewnętrzne usługi otrzymują dane o zakupach i korzystaniu z aplikacji. Nigdy nie otrzymują Twoich wyników badań.",
+    "Bez reklam i bez śledzenia."
+  ],
+  "privacy": {
+    "title": "Prywatność",
+    "description": "Polityka prywatności Lab Import: bez konta i bez naszego serwera. Twoje wyniki są odczytywane na iPhonie lub iPadzie i nigdy do nas nie trafiają.",
+    "intro": "Lab Import odczytuje wyniki badań, które należą do Twoich najbardziej prywatnych dokumentów. Dlatego są odczytywane na Twoim urządzeniu i nigdy do nas nie trafiają.",
+    "sections": [
+      {
+        "h": "Twoje wyniki",
+        "p": [
+          "Aplikacja odczytuje PDF na Twoim iPhonie lub iPadzie. Wyniki, imię i nazwisko oraz data urodzenia pozostają w aplikacji, dopóki ich nie usuniesz. My nie możemy ich zobaczyć."
+        ]
+      },
+      {
+        "h": "Zdrowie firmy Apple",
+        "p": [
+          "Wyniki trafiają do aplikacji Zdrowie dopiero wtedy, gdy dodasz kartę. Od tej chwili przechowuje je Zdrowie, zgodnie z polityką prywatności Apple: {apple}. Lab Import nie odczytuje tego, co już masz w aplikacji Zdrowie."
+        ]
+      },
+      {
+        "h": "Klucz, który podpisuje kartę",
+        "p": [
+          "Zdrowie przyjmuje tylko podpisane karty. Aplikacja tworzy klucz na Twoim urządzeniu, trzyma go w pęku kluczy i nigdy nigdzie go nie wysyła."
+        ]
+      },
+      {
+        "h": "Zakupy",
+        "p": [
+          "Płatność obsługuje Apple. Nigdy nie widzimy Twojej karty płatniczej ani danych płatności.",
+          "Aby wiedzieć, co zostało kupione, aplikacja korzysta z RevenueCat. Usługa otrzymuje potwierdzenie zakupu od Apple, typ urządzenia i jego system, datę ostatniego użycia aplikacji oraz losowy identyfikator. Na podstawie połączenia może ustalić Twój kraj. Przechowuje te dane w Stanach Zjednoczonych: {revenuecat}. Nigdy nie wysyłamy jej Twojego imienia i nazwiska ani wyników badań."
+        ]
+      },
+      {
+        "h": "Jak używana jest aplikacja",
+        "p": [
+          "Aby ulepszać aplikację, korzystamy z TelemetryDeck. Usługa informuje nas, co dzieje się w aplikacji, na przykład czy import się zakończył, a także podaje godzinę, model urządzenia, system, wersję aplikacji oraz ustawienia takie jak język, region i rozmiar tekstu. Urządzenie nieodwracalnie szyfruje swój identyfikator przed wysłaniem, więc ani my, ani TelemetryDeck nie wiemy, kim jesteś. TelemetryDeck nie zapisuje Twojego adresu IP i przechowuje dane w Unii Europejskiej: {telemetrydeck}. Nigdy nie wysyłamy tam Twoich wyników badań, imienia i nazwiska ani daty urodzenia."
+        ]
+      },
+      {
+        "h": "Gdy coś udostępniasz",
+        "p": [
+          "Jeśli udostępnisz kartę lub wyniki, trafią do wybranej przez Ciebie aplikacji lub osoby."
+        ]
+      },
+      {
+        "h": "Raporty o awariach",
+        "p": [
+          "Jeśli w ustawieniach urządzenia wyrażono zgodę na udostępnianie danych analitycznych deweloperom, Apple może przesyłać nam anonimowe raporty o awariach. Nie zawierają Twoich wyników."
+        ]
+      },
+      {
+        "h": "Ta strona",
+        "p": [
+          "Stronę labimport.app udostępnia GitHub Pages, które ze względów bezpieczeństwa rejestruje odwiedziny zgodnie ze swoim oświadczeniem o prywatności: {github}. Strona nie używa plików cookie ani narzędzi analitycznych. Jeśli wybierzesz język, przeglądarka go zapamięta."
+        ]
+      },
+      {
+        "h": "Zmiany i kontakt",
+        "p": [
+          "Jeśli coś się zmieni, zaktualizujemy tę stronę i jej datę. Lab Import tworzy Chubby Studio. W sprawach prywatności pisz na adres {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Zobacz tę stronę po polsku",
+  "notice_close": "Zamknij"
+}

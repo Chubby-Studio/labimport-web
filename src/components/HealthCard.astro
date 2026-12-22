@@ -1,0 +1,17 @@
+---
+// The black card the results become.
+import { texts } from "../lib/i18n";
+import { row, sampleDate, type TestID } from "../lib/sample";
+
+const { code } = Astro.props as { code: string };
+const { ui } = texts(code);
+const ids: TestID[] = ["glucose", "potassium", "tsh"];
+---
+<div class="health-card">
+  <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 15.600 2 12 2 8.300A5.300 5.300 0 0 1 12 5.700 5.300 5.300 0 0 1 22 8.300C22 12 19 15.600 12 21Z" /></svg>
+  <span><span class="wide card-title">{ui.card}</span><span>{ui.lab}, {sampleDate(code)}</span></span>
+  <span class="card-values">
+    {ids.map((id) => row(code, id)).map((r) => <span><small>{r.name}</small><span class="wide">{r.value}</span></span>)}
+  </span>
+  <span class="card-foot"><span>{ui.person}</span><span>{ui.count.replace("{n}", "37")}</span></span>
+</div>

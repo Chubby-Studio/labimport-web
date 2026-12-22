@@ -1,0 +1,191 @@
+{
+  "language_label": "Jezik",
+  "home_link": "Početna",
+  "home_title": "Lab Import: krvni nalazi iz PDF-a u Zdravlje",
+  "home_description": "Lab Import čita PDF vašeg nalaza na iPhoneu ili iPadu i dodaje rezultate u Appleovu aplikaciju Zdravlje. Bez računa, a PDF se nikad ne šalje na internet.",
+  "home_h1": "Laboratorijski nalaz iz PDF-a u Apple Zdravlje",
+  "home_lede": "Odaberite PDF koji ste dobili iz laboratorija. Lab Import čita svaki rezultat na vašem iPhoneu ili iPadu, a vi ih dodajete u Zdravlje.",
+  "home_soon": "Uskoro za iPhone i iPad",
+  "home_store": "Preuzmite u trgovini App Store",
+  "read_h": "Čita nalaz onako kako je ispisan",
+  "read_p": "Jedna stranica ili dvadeset, digitalno ili skenirano. Svaki rezultat zadržava vrijednost, jedinicu i raspon te dobiva standardni kod po kojem Zdravlje prepoznaje pretragu.",
+  "check_h": "Pita kad nešto ne izgleda dobro",
+  "check_p": "Izgubljeni zarez ili datum koji može biti u ožujku ili travnju ne pogađaju se. Vidite vrijednost uz taj redak nalaza i sami odlučujete.",
+  "card_h": "A zatim u Zdravlje",
+  "card_p": "Rezultati postaju kartica koju dodajete u Zdravlje. Ako neki rezultat mora izostati, aplikacija vam kaže koji i zašto.",
+  "private_h": "PDF ostaje na vašem uređaju",
+  "private_p": "Nema računa, a nalaz se ne šalje ni na jedan poslužitelj. Vaš iPhone ili iPad čita, provjerava i izrađuje karticu.",
+  "languages_h": "Nalazi na 27 jezika",
+  "languages_p": "Vadili ste krv u drugoj zemlji? Nalaz ne mora biti na jeziku vašeg iPhonea.",
+  "price_h": "Prvi nalaz je besplatan",
+  "price_p": "Nakon toga platite jednom i uvezite koliko god želite. Bez pretplate i bez oglasa.",
+  "ui": {
+    "lab": "Primjer laboratorij",
+    "person": "Marija Primjer",
+    "collected": "Uzorkovano",
+    "test": "Pretraga",
+    "result": "Rezultat",
+    "unit": "Jedinica",
+    "range": "Raspon",
+    "section": "Biokemija",
+    "we_read": "Pročitano",
+    "too_high": "Previsoko da bi bilo uvjerljivo. Možda nedostaje zarez.",
+    "looks_right": "Točno je",
+    "fix": "Ispravi",
+    "card": "Nalaz",
+    "count": "Rezultata: {n}"
+  },
+  "guide_slug": "kako-dodati-krvne-nalaze-u-zdravlje-iphone",
+  "guide": {
+    "title": "Kako dodati krvne nalaze u Zdravlje na iPhoneu",
+    "description": "Tri načina da krvni nalazi dođu u Apple Zdravlje na iPhoneu: povežite ustanovu, uvezite PDF nalaza ili ručno upišite vrijednost.",
+    "intro": "Postoje tri načina, a pravi ovisi o tome što dobijete iz laboratorija: povezani račun, PDF ili nekoliko brojeva.",
+    "sections": [
+      {
+        "h": "Ako se vaša bolnica ili laboratorij povezuje sa Zdravljem",
+        "p": [
+          "To je najjednostavnije jer novi rezultati stižu sami. Nije dostupno u svim zemljama, a na popisu su samo ustanove koje sudjeluju."
+        ],
+        "steps": [
+          "Otvorite Zdravlje i dodirnite svoju sliku ili inicijale.",
+          "Idite na zdravstvene zapise i dodajte račun.",
+          "Potražite svoju bolnicu ili laboratorij i prijavite se računom koji koristite na njihovoj stranici."
+        ]
+      },
+      {
+        "h": "Ako imate nalaz u PDF-u",
+        "p": [
+          "Lab Import pretvara PDF u karticu koju Zdravlje prihvaća, sa svakim rezultatom na svojem mjestu."
+        ],
+        "steps": [
+          "Preuzmite PDF sa stranice ili iz e-maila laboratorija i spremite ga u Datoteke.",
+          "Otvorite Lab Import i odaberite PDF.",
+          "Provjerite vrijednosti u koje aplikacija nije bila sigurna.",
+          "Potvrdite ime i datum rođenja, koji se nalaze na kartici.",
+          "Dodajte karticu u Zdravlje."
+        ]
+      },
+      {
+        "h": "Ako su samo jedna ili dvije vrijednosti",
+        "p": [
+          "Zdravlje dopušta ručni upis nekih podataka: otvorite kategoriju, dodirnite tipku za dodavanje te upišite datum i vrijednost. Za jedan broj je dovoljno, ali za cijeli nalaz je sporo, a nema svaka pretraga svoju kategoriju."
+        ]
+      },
+      {
+        "h": "Gdje ih poslije pronaći",
+        "p": [
+          "U Zdravlju potražite laboratorijske rezultate. Svaka pretraga ima svoju stranicu s rezultatima koje ste s vremenom dodali."
+        ]
+      },
+      {
+        "h": "Što rezultati znače",
+        "p": [
+          "Lab Import prepisuje ono što piše u nalazu. Ne tumači ga i ne daje medicinske savjete. Ako vas neki rezultat brine, razgovarajte s liječnikom."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Podrška",
+    "description": "Pomoć za Lab Import: koje nalaze čita, što učiniti ako je rezultat pogrešan, kako vratiti kupnju i kako nam se javiti.",
+    "intro": "Ako vašeg pitanja nema ovdje, pišite nam na {mail}.",
+    "sections": [
+      {
+        "h": "Koje nalaze može čitati?",
+        "p": [
+          "PDF-ove iz laboratorija, bolnice ili klinike, na bilo kojem od 27 jezika ove stranice. Mogu biti digitalni ili skenirani. Ako nalaz imate samo na papiru, najprije ga skenirajte u PDF aplikacijom Datoteke."
+        ]
+      },
+      {
+        "h": "Rezultat je pogrešan ili nedostaje",
+        "p": [
+          "Ispravite ga u aplikaciji prije nego što karticu dodate u Zdravlje. Rezultati bez standardnog koda ne mogu na karticu, a aplikacija ih navodi.",
+          "Ako se ponovi s istim laboratorijem, javite nam naziv laboratorija i pretrage. Molimo vas da nam ne šaljete nalaz: ne treba nam i privatan je."
+        ]
+      },
+      {
+        "h": "Kako vratiti kupnju?",
+        "p": [
+          "Otvorite zaslon za kupnju na novom uređaju i dodirnite Vrati kupnju. Koristite Apple račun kojim ste platili."
+        ]
+      },
+      {
+        "h": "Objašnjava li moje rezultate?",
+        "p": [
+          "Ne. Lab Import prenosi rezultate iz PDF-a u Zdravlje. Što znače, pitajte svojeg liječnika."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Ažurirano 22. prosinca 2026.",
+  "privacy_summary": [
+    "Bez računa. Ne tražimo e-mail ni lozinku.",
+    "Bez našeg poslužitelja. Vaši se nalazi čitaju na vašem uređaju i nikad ne dolaze do nas.",
+    "Dvije vanjske usluge primaju podatke o kupnjama i korištenju aplikacije. Nikad ne primaju vaše nalaze ni rezultate.",
+    "Bez oglasa i bez praćenja."
+  ],
+  "privacy": {
+    "title": "Privatnost",
+    "description": "Pravila privatnosti za Lab Import: bez računa i bez našeg poslužitelja. Vaši se nalazi čitaju na iPhoneu ili iPadu i nikad ne dolaze do nas.",
+    "intro": "Lab Import čita laboratorijske nalaze, a oni su među vašim najprivatnijim dokumentima. Zato se čitaju na vašem uređaju i nikad ne dolaze do nas.",
+    "sections": [
+      {
+        "h": "Vaši nalazi",
+        "p": [
+          "Aplikacija čita PDF na vašem iPhoneu ili iPadu. Rezultati, vaše ime i datum rođenja ostaju u aplikaciji dok ih ne izbrišete. Mi ih ne možemo vidjeti."
+        ]
+      },
+      {
+        "h": "Apple Zdravlje",
+        "p": [
+          "Rezultati ulaze u Zdravlje tek kad dodate karticu. Od tada ih čuva Zdravlje, prema Appleovim pravilima privatnosti: {apple}. Lab Import ne čita ono što već imate u Zdravlju."
+        ]
+      },
+      {
+        "h": "Ključ koji potpisuje karticu",
+        "p": [
+          "Zdravlje prihvaća samo potpisane kartice. Aplikacija stvara ključ na vašem uređaju, čuva ga u privjesku ključeva i nikad ga nikamo ne šalje."
+        ]
+      },
+      {
+        "h": "Kupnje",
+        "p": [
+          "Plaćanje obavlja Apple. Nikad ne vidimo vašu bankovnu karticu ni podatke o plaćanju.",
+          "Kako bi znala što ste kupili, aplikacija koristi RevenueCat. Ta usluga prima Appleovu potvrdu o kupnji, vrstu uređaja i njegov sustav, vrijeme kad ste zadnji put koristili aplikaciju i nasumični identifikator. Iz veze može zaključiti u kojoj ste državi. Te podatke čuva u Sjedinjenim Američkim Državama: {revenuecat}. Nikad joj ne šaljemo vaše ime, nalaze ni rezultate."
+        ]
+      },
+      {
+        "h": "Kako se aplikacija koristi",
+        "p": [
+          "Za poboljšanje aplikacije koristimo TelemetryDeck. Ta nam usluga govori što se radi u aplikaciji, primjerice je li uvoz završen, uz vrijeme, model uređaja, sustav, verziju aplikacije i postavke kao što su jezik, regija i veličina teksta. Vaš uređaj nepovratno šifrira svoj identifikator prije slanja, pa ni mi ni TelemetryDeck ne znamo tko ste. TelemetryDeck ne sprema vašu IP adresu i podatke čuva u Europskoj uniji: {telemetrydeck}. Nikad joj ne šaljemo vaše nalaze, rezultate, ime ni datum rođenja."
+        ]
+      },
+      {
+        "h": "Kad dijelite",
+        "p": [
+          "Ako podijelite karticu ili nalaz, odlaze aplikaciji ili osobi koju odaberete."
+        ]
+      },
+      {
+        "h": "Izvješća o rušenju",
+        "p": [
+          "Ako ste u postavkama uređaja pristali dijeliti analitičke podatke s razvojnim programerima, Apple nam može slati anonimna izvješća o rušenju. Ona ne sadrže vaše rezultate."
+        ]
+      },
+      {
+        "h": "Ova stranica",
+        "p": [
+          "labimport.app poslužuje GitHub Pages, koji radi sigurnosti bilježi posjete prema svojoj izjavi o privatnosti: {github}. Stranica ne koristi kolačiće ni analitiku. Ako odaberete jezik, preglednik ga pamti."
+        ]
+      },
+      {
+        "h": "Promjene i kontakt",
+        "p": [
+          "Ako se nešto od ovoga promijeni, ažurirat ćemo ovu stranicu i datum. Lab Import izrađuje Chubby Studio. Za pitanja o privatnosti pišite na {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Pogledajte ovu stranicu na hrvatskom",
+  "notice_close": "Zatvori"
+}

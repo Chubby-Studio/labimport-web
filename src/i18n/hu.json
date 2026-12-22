@@ -1,0 +1,191 @@
+{
+  "language_label": "Nyelv",
+  "home_link": "Kezdőlap",
+  "home_title": "Lab Import: vérkép PDF-ből az Egészségbe",
+  "home_description": "A Lab Import az iPhone-odon vagy iPadeden olvassa be a laborlelet PDF-jét, és az eredményeket az Apple Egészség appba teszi. Fiók nélkül, a PDF feltöltése nélkül.",
+  "home_h1": "Laborlelet PDF‑ből az Apple Egészség appba",
+  "home_lede": "Válaszd ki a labortól kapott PDF-et. A Lab Import minden eredményt az iPhone-odon vagy iPadeden olvas be, te pedig hozzáadod őket az Egészség apphoz.",
+  "home_soon": "Hamarosan iPhone-ra és iPadre",
+  "home_store": "Letöltés az App Store-ból",
+  "read_h": "Úgy olvassa a leletet, ahogy ki van nyomtatva",
+  "read_p": "Egy oldal vagy húsz, digitális vagy szkennelt. Minden eredmény megőrzi az értékét, a mértékegységét és a tartományát, és megkapja azt a szabványos kódot, amelyről az Egészség felismeri a vizsgálatot.",
+  "check_h": "Kérdez, ha valami nem stimmel",
+  "check_p": "Az elveszett tizedesvesszőt vagy a dátumot, amely márciusi és áprilisi is lehet, nem találgatja. Az értéket a lelet adott sora mellett látod, és te döntesz.",
+  "card_h": "Aztán az Egészségbe kerül",
+  "card_p": "Az eredményekből egy kártya lesz, amelyet hozzáadsz az Egészség apphoz. Ha valamelyiknek ki kell maradnia, az app megmondja, melyik az és miért.",
+  "private_h": "A PDF az eszközödön marad",
+  "private_p": "Nincs fiók, és a leletet nem küldjük el semmilyen szerverre. Az iPhone-od vagy iPaded olvas, ellenőriz és készíti el a kártyát.",
+  "languages_h": "Leletek 27 nyelven",
+  "languages_p": "Külföldön vettek tőled vért? A leletnek nem kell az iPhone-od nyelvén lennie.",
+  "price_h": "Az első lelet ingyenes",
+  "price_p": "Utána egyszer fizetsz, és annyit importálsz, amennyit szeretnél. Nincs előfizetés és nincs reklám.",
+  "ui": {
+    "lab": "Minta Labor",
+    "person": "Minta Mária",
+    "collected": "Mintavétel",
+    "test": "Vizsgálat",
+    "result": "Eredmény",
+    "unit": "Egység",
+    "range": "Tartomány",
+    "section": "Klinikai kémia",
+    "we_read": "Ezt olvastuk",
+    "too_high": "Túl magas ahhoz, hogy hihető legyen. Lehet, hogy hiányzik egy tizedesvessző.",
+    "looks_right": "Így jó",
+    "fix": "Javítás",
+    "card": "Laborlelet",
+    "count": "{n} eredmény"
+  },
+  "guide_slug": "laboreredmenyek-hozzaadasa-az-egeszseg-apphoz-iphone",
+  "guide": {
+    "title": "Laboreredmények hozzáadása az Egészség apphoz iPhone-on",
+    "description": "Három mód arra, hogy a vérvétel eredményei az iPhone Egészség appjába kerüljenek: az intézmény összekapcsolása, a lelet PDF-jének importálása vagy kézi bevitel.",
+    "intro": "Három mód van, és az a jó, amelyik illik ahhoz, amit a labortól kapsz: összekapcsolt fiók, PDF vagy néhány szám.",
+    "sections": [
+      {
+        "h": "Ha a kórházad vagy laborod kapcsolódik az Egészség apphoz",
+        "p": [
+          "Ez a legkényelmesebb, mert az új eredmények maguktól megérkeznek. Nem minden országban érhető el, és a listában csak a részt vevő intézmények szerepelnek."
+        ],
+        "steps": [
+          "Nyisd meg az Egészség appot, és koppints a képedre vagy a monogramodra.",
+          "Lépj az egészségügyi adatokhoz, és adj hozzá egy fiókot.",
+          "Keresd meg a kórházadat vagy a laborodat, és jelentkezz be azzal a fiókkal, amelyet a weboldalán használsz."
+        ]
+      },
+      {
+        "h": "Ha a lelet megvan PDF-ben",
+        "p": [
+          "A Lab Import a PDF-ből olyan kártyát készít, amelyet az Egészség elfogad, minden eredménnyel a helyén."
+        ],
+        "steps": [
+          "Töltsd le a PDF-et a labor weboldaláról vagy e-mailjéből, és mentsd a Fájlok appba.",
+          "Nyisd meg a Lab Importot, és válaszd ki a PDF-et.",
+          "Ellenőrizd azokat az értékeket, amelyekben az app nem volt biztos.",
+          "Erősítsd meg a nevedet és a születési dátumodat, mert ezek rákerülnek a kártyára.",
+          "Add hozzá a kártyát az Egészség apphoz."
+        ]
+      },
+      {
+        "h": "Ha csak egy-két értékről van szó",
+        "p": [
+          "Az Egészség appban néhány adatot kézzel is beírhatsz: nyisd meg a kategóriát, koppints a hozzáadás gombra, és add meg a dátumot és az értéket. Egyetlen számhoz megteszi, egy egész lelethez viszont lassú, és nem minden vizsgálatnak van kategóriája."
+        ]
+      },
+      {
+        "h": "Hol találod meg később",
+        "p": [
+          "Az Egészség appban keresd a laboreredményeket. Minden vizsgálatnak saját oldala van az idővel hozzáadott eredményekkel."
+        ]
+      },
+      {
+        "h": "Mit jelentenek az eredmények",
+        "p": [
+          "A Lab Import azt másolja át, ami a leletben áll. Nem értelmezi, és nem ad orvosi tanácsot. Ha egy eredmény aggaszt, beszélj az orvosoddal."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Támogatás",
+    "description": "Segítség a Lab Importhoz: milyen leleteket olvas, mi a teendő hibás eredménynél, hogyan állítható vissza a vásárlás, és hogyan érsz el minket.",
+    "intro": "Ha a kérdésed nincs itt, írj nekünk: {mail}.",
+    "sections": [
+      {
+        "h": "Milyen leleteket tud elolvasni?",
+        "p": [
+          "Labor, kórház vagy rendelő PDF-jeit, a weboldal 27 nyelvének bármelyikén. Lehetnek digitálisak vagy szkenneltek. Ha a lelet csak papíron van meg, előbb szkenneld PDF-be a Fájlok appal."
+        ]
+      },
+      {
+        "h": "Egy eredmény hibás vagy hiányzik",
+        "p": [
+          "Javítsd ki az appban, mielőtt a kártyát hozzáadod az Egészség apphoz. A szabványos kód nélküli eredmények nem kerülhetnek a kártyára, ezeket az app felsorolja.",
+          "Ha ugyanannál a labornál újra előfordul, írd meg nekünk a labor és a vizsgálat nevét. A leletedet kérjük, ne küldd el: nincs rá szükségünk, és magánjellegű."
+        ]
+      },
+      {
+        "h": "Hogyan állítom vissza a vásárlást?",
+        "p": [
+          "Nyisd meg az új eszközön a vásárlási képernyőt, és koppints a Vásárlás visszaállítása gombra. Azt az Apple-fiókot használd, amellyel fizettél."
+        ]
+      },
+      {
+        "h": "Elmagyarázza az eredményeimet?",
+        "p": [
+          "Nem. A Lab Import a PDF-ből az Egészségbe viszi az eredményeket. Hogy mit jelentenek, azt az orvosodtól kérdezd meg."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Frissítve: 2026. december 22.",
+  "privacy_summary": [
+    "Nincs fiók. Nem kérünk e-mail-címet vagy jelszót.",
+    "Nincs saját szerverünk. A leleteidet az eszközöd olvassa be, és soha nem jutnak el hozzánk.",
+    "Két külső szolgáltatás kap adatokat a vásárlásokról és az app használatáról. A leleteidet és az eredményeidet soha nem kapják meg.",
+    "Nincs reklám és nincs követés."
+  ],
+  "privacy": {
+    "title": "Adatvédelem",
+    "description": "A Lab Import adatvédelmi irányelvei: nincs fiók és nincs saját szerver. A leleteidet az iPhone-od vagy iPaded olvassa be, és soha nem jutnak el hozzánk.",
+    "intro": "A Lab Import laborleleteket olvas, amelyek a legszemélyesebb dokumentumaid közé tartoznak. Ezért az eszközöd olvassa be őket, és soha nem jutnak el hozzánk.",
+    "sections": [
+      {
+        "h": "A leleteid",
+        "p": [
+          "Az app az iPhone-odon vagy iPadeden olvassa be a PDF-et. Az eredmények, a neved és a születési dátumod az appban maradnak, amíg nem törlöd őket. Mi nem láthatjuk őket."
+        ]
+      },
+      {
+        "h": "Apple Egészség",
+        "p": [
+          "Az eredmények csak akkor kerülnek az Egészség appba, amikor hozzáadod a kártyát. Onnantól az Egészség tárolja őket az Apple adatvédelmi irányelvei szerint: {apple}. A Lab Import nem olvassa, ami már az Egészség appban van."
+        ]
+      },
+      {
+        "h": "A kártyát aláíró kulcs",
+        "p": [
+          "Az Egészség csak aláírt kártyát fogad el. Az app az eszközödön hozza létre a kulcsot, a kulcskarikán őrzi, és soha sehová nem küldi el."
+        ]
+      },
+      {
+        "h": "Vásárlások",
+        "p": [
+          "A fizetést az Apple intézi. A bankkártyádat és a fizetési adataidat soha nem látjuk.",
+          "Az app a RevenueCat segítségével tudja, mit vásároltál. A szolgáltatás megkapja az Apple vásárlási bizonylatát, az eszköz típusát és rendszerét, az app legutóbbi használatának idejét és egy véletlenszerű azonosítót. A kapcsolatból következtethet az országodra. Ezeket az adatokat az Egyesült Államokban tárolja: {revenuecat}. A nevedet, a leleteidet és az eredményeidet soha nem küldjük el neki."
+        ]
+      },
+      {
+        "h": "Hogyan használják az appot",
+        "p": [
+          "Az app fejlesztéséhez a TelemetryDecket használjuk. Megmutatja, mi történik az appban, például hogy befejeződött-e egy importálás, az időponttal, az eszköz modelljével, a rendszerrel, az app verziójával és olyan beállításokkal együtt, mint a nyelv, a régió és a szövegméret. Az eszközöd küldés előtt visszafordíthatatlanul titkosítja az azonosítóját, így sem mi, sem a TelemetryDeck nem tudjuk, ki vagy. A TelemetryDeck nem tárolja az IP-címedet, és az adatokat az Európai Unióban őrzi: {telemetrydeck}. A leleteidet, az eredményeidet, a nevedet és a születési dátumodat soha nem küldjük el neki."
+        ]
+      },
+      {
+        "h": "Amikor megosztasz",
+        "p": [
+          "Ha megosztasz egy kártyát vagy leletet, az az általad választott apphoz vagy személyhez kerül."
+        ]
+      },
+      {
+        "h": "Összeomlási jelentések",
+        "p": [
+          "Ha az eszközöd beállításaiban engedélyezted az elemzési adatok megosztását a fejlesztőkkel, az Apple névtelen összeomlási jelentéseket küldhet nekünk. Az eredményeid nincsenek bennük."
+        ]
+      },
+      {
+        "h": "Ez a weboldal",
+        "p": [
+          "A labimport.app oldalt a GitHub Pages szolgálja ki, amely biztonsági okból naplózza a látogatásokat az adatvédelmi nyilatkozata szerint: {github}. A weboldal nem használ sütiket és elemzést. Ha nyelvet választasz, a böngésződ megjegyzi."
+        ]
+      },
+      {
+        "h": "Változások és kapcsolat",
+        "p": [
+          "Ha ezekből valami változik, frissítjük ezt az oldalt és a dátumát. A Lab Importot a Chubby Studio készíti. Adatvédelmi kérdéssel írj ide: {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Az oldal megtekintése magyarul",
+  "notice_close": "Bezárás"
+}

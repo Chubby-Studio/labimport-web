@@ -1,0 +1,191 @@
+{
+  "language_label": "Limbă",
+  "home_link": "Acasă",
+  "home_title": "Lab Import: analize de sânge din PDF în Sănătate",
+  "home_description": "Lab Import citește PDF-ul analizelor tale pe iPhone sau iPad și adaugă rezultatele în aplicația Sănătate de la Apple. Fără cont, iar PDF-ul nu este încărcat nicăieri.",
+  "home_h1": "Analizele tale din PDF, în Sănătate de la Apple",
+  "home_lede": "Alege PDF-ul primit de la laborator. Lab Import citește fiecare rezultat pe iPhone sau iPad, iar tu le adaugi în Sănătate.",
+  "home_soon": "În curând pe iPhone și iPad",
+  "home_store": "Descarcă din App Store",
+  "read_h": "Citește buletinul așa cum este tipărit",
+  "read_p": "O pagină sau douăzeci, digital sau scanat. Fiecare rezultat își păstrează valoarea, unitatea și intervalul și primește codul standard după care Sănătate recunoaște analiza.",
+  "check_h": "Întreabă când ceva nu se potrivește",
+  "check_p": "O virgulă pierdută sau o dată care poate fi din martie ori din aprilie nu se ghicesc. Vezi valoarea lângă rândul din buletin și tu decizi.",
+  "card_h": "Apoi ajung în Sănătate",
+  "card_p": "Rezultatele devin un card pe care îl adaugi în Sănătate. Dacă un rezultat trebuie lăsat deoparte, aplicația îți spune care și de ce.",
+  "private_h": "PDF-ul rămâne pe dispozitivul tău",
+  "private_p": "Nu există cont, iar buletinul nu este trimis către niciun server. iPhone-ul sau iPad-ul tău citește, verifică și creează cardul.",
+  "languages_h": "Buletine în 27 de limbi",
+  "languages_p": "Ai făcut analize în altă țară? Buletinul nu trebuie să fie în limba iPhone-ului tău.",
+  "price_h": "Primul buletin este gratuit",
+  "price_p": "După aceea plătești o singură dată și imporți câte vrei. Fără abonament și fără reclame.",
+  "ui": {
+    "lab": "Laborator Exemplu",
+    "person": "Maria Exemplu",
+    "collected": "Recoltat",
+    "test": "Analiză",
+    "result": "Rezultat",
+    "unit": "Unitate",
+    "range": "Interval",
+    "section": "Biochimie",
+    "we_read": "Am citit",
+    "too_high": "Prea mare ca să fie credibil. Poate lipsește o virgulă.",
+    "looks_right": "Este corect",
+    "fix": "Corectează",
+    "card": "Analize",
+    "count": "{n} de rezultate"
+  },
+  "guide_slug": "cum-adaugi-analizele-de-sange-in-sanatate-iphone",
+  "guide": {
+    "title": "Cum adaugi analizele de sânge în Sănătate pe iPhone",
+    "description": "Trei moduri de a aduce rezultatele analizelor în Sănătate pe iPhone: conectezi clinica, imporți PDF-ul buletinului sau scrii o valoare de mână.",
+    "intro": "Există trei moduri, iar cel potrivit depinde de ce primești de la laborator: un cont conectat, un PDF sau câteva cifre.",
+    "sections": [
+      {
+        "h": "Dacă spitalul sau laboratorul tău se conectează la Sănătate",
+        "p": [
+          "Este cel mai comod, pentru că rezultatele noi vin singure. Nu este disponibil în toate țările, iar în listă apar doar instituțiile participante."
+        ],
+        "steps": [
+          "Deschide Sănătate și atinge poza sau inițialele tale.",
+          "Mergi la dosarele medicale și adaugă un cont.",
+          "Caută spitalul sau laboratorul tău și autentifică-te cu contul pe care îl folosești pe site-ul lui."
+        ]
+      },
+      {
+        "h": "Dacă ai buletinul în PDF",
+        "p": [
+          "Lab Import transformă PDF-ul într-un card pe care Sănătate îl acceptă, cu fiecare rezultat la locul lui."
+        ],
+        "steps": [
+          "Descarcă PDF-ul de pe site-ul sau din e-mailul laboratorului și salvează-l în Fișiere.",
+          "Deschide Lab Import și alege PDF-ul.",
+          "Verifică valorile de care aplicația nu a fost sigură.",
+          "Confirmă numele și data nașterii, care apar pe card.",
+          "Adaugă cardul în Sănătate."
+        ]
+      },
+      {
+        "h": "Dacă sunt doar una sau două valori",
+        "p": [
+          "Sănătate îți permite să scrii unele date de mână: deschide categoria, atinge butonul de adăugare și introdu data și valoarea. Merge pentru un singur număr, dar durează mult pentru un buletin întreg și nu orice analiză are o categorie."
+        ]
+      },
+      {
+        "h": "Unde le găsești după aceea",
+        "p": [
+          "În Sănătate, caută rezultatele de laborator. Fiecare analiză are pagina ei, cu rezultatele adăugate în timp."
+        ]
+      },
+      {
+        "h": "Ce înseamnă rezultatele",
+        "p": [
+          "Lab Import copiază ce scrie în buletin. Nu îl interpretează și nu oferă sfaturi medicale. Dacă un rezultat te îngrijorează, vorbește cu medicul tău."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Asistență",
+    "description": "Ajutor pentru Lab Import: ce buletine citește, ce faci dacă un rezultat este greșit, cum restaurezi achiziția și cum ne contactezi.",
+    "intro": "Dacă întrebarea ta nu este aici, scrie-ne la {mail}.",
+    "sections": [
+      {
+        "h": "Ce buletine poate citi?",
+        "p": [
+          "PDF-uri de la un laborator, un spital sau o clinică, în oricare dintre cele 27 de limbi ale acestui site. Pot fi digitale sau scanate. Dacă ai buletinul doar pe hârtie, scanează-l mai întâi în PDF cu aplicația Fișiere."
+        ]
+      },
+      {
+        "h": "Un rezultat este greșit sau lipsește",
+        "p": [
+          "Corectează-l în aplicație înainte să adaugi cardul în Sănătate. Rezultatele fără cod standard nu pot apărea pe card, iar aplicația le enumeră.",
+          "Dacă se repetă cu același laborator, spune-ne numele laboratorului și al analizei. Te rugăm să nu ne trimiți buletinul: nu avem nevoie de el și este privat."
+        ]
+      },
+      {
+        "h": "Cum îmi restaurez achiziția?",
+        "p": [
+          "Deschide ecranul de achiziție pe dispozitivul nou și atinge Restaurează achiziția. Folosește contul Apple cu care ai plătit."
+        ]
+      },
+      {
+        "h": "Îmi explică rezultatele?",
+        "p": [
+          "Nu. Lab Import mută rezultatele din PDF în Sănătate. Pentru ce înseamnă ele, întreabă-ți medicul."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Actualizat la 22 decembrie 2026",
+  "privacy_summary": [
+    "Fără cont. Nu îți cerem e-mailul sau o parolă.",
+    "Fără server al nostru. Buletinele tale sunt citite pe dispozitivul tău și nu ajung niciodată la noi.",
+    "Două servicii externe primesc date despre achiziții și despre folosirea aplicației. Nu primesc niciodată buletinele sau rezultatele tale.",
+    "Fără reclame și fără urmărire."
+  ],
+  "privacy": {
+    "title": "Confidențialitate",
+    "description": "Politica de confidențialitate Lab Import: fără cont și fără server al nostru. Analizele tale sunt citite pe iPhone sau iPad și nu ajung niciodată la noi.",
+    "intro": "Lab Import citește analize medicale, care se numără printre cele mai private documente ale tale. De aceea sunt citite pe dispozitivul tău și nu ajung niciodată la noi.",
+    "sections": [
+      {
+        "h": "Buletinele tale",
+        "p": [
+          "Aplicația citește PDF-ul pe iPhone sau iPad. Rezultatele, numele și data nașterii rămân în aplicație până le ștergi. Noi nu le putem vedea."
+        ]
+      },
+      {
+        "h": "Sănătate de la Apple",
+        "p": [
+          "Rezultatele intră în Sănătate doar când adaugi cardul. De atunci le păstrează Sănătate, conform politicii de confidențialitate Apple: {apple}. Lab Import nu citește ce ai deja în Sănătate."
+        ]
+      },
+      {
+        "h": "Cheia care semnează cardul",
+        "p": [
+          "Sănătate acceptă doar carduri semnate. Aplicația creează cheia pe dispozitivul tău, o păstrează în portchei și nu o trimite niciodată nicăieri."
+        ]
+      },
+      {
+        "h": "Achiziții",
+        "p": [
+          "Apple se ocupă de plată. Nu vedem niciodată cardul tău bancar sau datele de plată.",
+          "Ca să știe ce ai cumpărat, aplicația folosește RevenueCat. Serviciul primește chitanța de achiziție de la Apple, tipul de dispozitiv și sistemul lui, când ai folosit ultima dată aplicația și un identificator aleatoriu. Poate deduce țara ta din conexiune. Păstrează aceste date în Statele Unite: {revenuecat}. Nu îi trimitem niciodată numele, buletinele sau rezultatele tale."
+        ]
+      },
+      {
+        "h": "Cum este folosită aplicația",
+        "p": [
+          "Ca să îmbunătățim aplicația, folosim TelemetryDeck. Serviciul ne spune ce se face în aplicație, de exemplu dacă un import s-a încheiat, împreună cu ora, modelul dispozitivului, sistemul, versiunea aplicației și configurări precum limba, regiunea și dimensiunea textului. Dispozitivul tău își criptează ireversibil identificatorul înainte de a-l trimite, așa că nici noi, nici TelemetryDeck nu știm cine ești. TelemetryDeck nu stochează adresa ta IP și păstrează datele în Uniunea Europeană: {telemetrydeck}. Nu îi trimitem niciodată buletinele, rezultatele, numele sau data ta de naștere."
+        ]
+      },
+      {
+        "h": "Când partajezi",
+        "p": [
+          "Dacă partajezi un card sau un buletin, el ajunge la aplicația sau persoana aleasă de tine."
+        ]
+      },
+      {
+        "h": "Rapoarte de erori",
+        "p": [
+          "Dacă ai acceptat în configurările dispozitivului să partajezi date de analiză cu dezvoltatorii, Apple ne poate trimite rapoarte de erori anonime. Ele nu conțin rezultatele tale."
+        ]
+      },
+      {
+        "h": "Acest site",
+        "p": [
+          "labimport.app este găzduit de GitHub Pages, care înregistrează vizitele din motive de securitate, conform declarației sale de confidențialitate: {github}. Site-ul nu folosește cookie-uri și nici instrumente de analiză. Dacă alegi o limbă, browserul o ține minte."
+        ]
+      },
+      {
+        "h": "Modificări și contact",
+        "p": [
+          "Dacă ceva se schimbă, vom actualiza această pagină și data ei. Lab Import este creat de Chubby Studio. Pentru orice întrebare despre confidențialitate, scrie la {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Vezi această pagină în română",
+  "notice_close": "Închide"
+}

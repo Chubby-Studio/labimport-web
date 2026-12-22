@@ -1,0 +1,191 @@
+{
+  "language_label": "Taal",
+  "home_link": "Home",
+  "home_title": "Lab Import: bloeduitslagen uit pdf in Gezondheid",
+  "home_description": "Lab Import leest de pdf van je labuitslag op je iPhone of iPad en zet de resultaten in Apple Gezondheid. Zonder account, en de pdf wordt nooit geüpload.",
+  "home_h1": "Van labuitslag in pdf naar Apple Gezondheid",
+  "home_lede": "Kies de pdf die je van het lab hebt gekregen. Lab Import leest elk resultaat op je iPhone of iPad en jij voegt ze toe aan Gezondheid.",
+  "home_soon": "Binnenkort voor iPhone en iPad",
+  "home_store": "Download in de App Store",
+  "read_h": "Leest de uitslag zoals die gedrukt is",
+  "read_p": "Eén pagina of twintig, digitaal of gescand. Elk resultaat houdt zijn waarde, eenheid en referentie, en krijgt de standaardcode waaraan Gezondheid de test herkent.",
+  "check_h": "Vraagt het als er iets niet klopt",
+  "check_p": "Een verdwenen komma of een datum die in maart of april kan zijn, wordt nooit gegokt. Je ziet de waarde naast die regel van je uitslag en jij beslist.",
+  "card_h": "En dan naar Gezondheid",
+  "card_p": "De resultaten worden een kaart die je aan Gezondheid toevoegt. Moet er een resultaat afvallen, dan zegt de app welk en waarom.",
+  "private_h": "De pdf blijft op je apparaat",
+  "private_p": "Er is geen account en je uitslag wordt naar geen enkele server gestuurd. Je iPhone of iPad leest, controleert en maakt de kaart.",
+  "languages_h": "Uitslagen in 27 talen",
+  "languages_p": "Bloed laten prikken in een ander land? De uitslag hoeft niet in de taal van je iPhone te zijn.",
+  "price_h": "De eerste uitslag is gratis",
+  "price_p": "Daarna betaal je één keer en importeer je er zoveel als je wilt. Geen abonnement en geen reclame.",
+  "ui": {
+    "lab": "Voorbeeldlab",
+    "person": "Maria Voorbeeld",
+    "collected": "Afname",
+    "test": "Test",
+    "result": "Resultaat",
+    "unit": "Eenheid",
+    "range": "Referentie",
+    "section": "Klinische chemie",
+    "we_read": "Gelezen",
+    "too_high": "Te hoog om geloofwaardig te zijn. Misschien ontbreekt er een komma.",
+    "looks_right": "Klopt",
+    "fix": "Verbeter",
+    "card": "Labuitslag",
+    "count": "{n} resultaten"
+  },
+  "guide_slug": "bloeduitslagen-toevoegen-aan-gezondheid-iphone",
+  "guide": {
+    "title": "Bloeduitslagen toevoegen aan Gezondheid op je iPhone",
+    "description": "Drie manieren om bloeduitslagen in Apple Gezondheid op je iPhone te krijgen: je zorgverlener koppelen, de pdf importeren of een waarde met de hand invoeren.",
+    "intro": "Er zijn drie manieren. Welke past, hangt af van wat je van het lab krijgt: een gekoppeld account, een pdf of een paar getallen.",
+    "sections": [
+      {
+        "h": "Als je ziekenhuis of lab met Gezondheid koppelt",
+        "p": [
+          "Dit is het makkelijkst, want nieuwe uitslagen komen vanzelf binnen. Het is niet in elk land beschikbaar en in de lijst staan alleen instellingen die meedoen."
+        ],
+        "steps": [
+          "Open Gezondheid en tik op je foto of initialen.",
+          "Ga naar de medische dossiers en voeg een account toe.",
+          "Zoek je ziekenhuis of lab en log in met het account dat je op hun website gebruikt."
+        ]
+      },
+      {
+        "h": "Als je de uitslag als pdf hebt",
+        "p": [
+          "Lab Import maakt van de pdf een kaart die Gezondheid accepteert, met elk resultaat op zijn plek."
+        ],
+        "steps": [
+          "Download de pdf van de website of uit de e-mail van je lab en bewaar hem in Bestanden.",
+          "Open Lab Import en kies de pdf.",
+          "Controleer de waarden waar de app niet zeker van was.",
+          "Bevestig je naam en geboortedatum, die op de kaart komen.",
+          "Voeg de kaart toe aan Gezondheid."
+        ]
+      },
+      {
+        "h": "Als het maar een of twee waarden zijn",
+        "p": [
+          "In Gezondheid kun je sommige gegevens met de hand invoeren: open de categorie, tik op de toevoegknop en vul de datum en de waarde in. Voor één getal is dat prima, voor een hele uitslag duurt het lang, en niet elke test heeft een categorie."
+        ]
+      },
+      {
+        "h": "Waar je ze later vindt",
+        "p": [
+          "Zoek in Gezondheid naar de labresultaten. Elke test heeft een eigen pagina met de resultaten die je in de loop van de tijd hebt toegevoegd."
+        ]
+      },
+      {
+        "h": "Wat de uitslagen betekenen",
+        "p": [
+          "Lab Import neemt over wat er in je uitslag staat. Het legt niets uit en geeft geen medisch advies. Maak je je zorgen over een uitslag, praat dan met je arts."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Ondersteuning",
+    "description": "Hulp bij Lab Import: welke uitslagen het leest, wat je doet als een resultaat niet klopt, hoe je je aankoop herstelt en hoe je ons bereikt.",
+    "intro": "Staat je vraag er niet bij, schrijf ons dan op {mail}.",
+    "sections": [
+      {
+        "h": "Welke uitslagen kan het lezen?",
+        "p": [
+          "Pdf’s van een lab, ziekenhuis of kliniek, in elk van de 27 talen van deze website. Ze mogen digitaal of gescand zijn. Heb je de uitslag alleen op papier, scan die dan eerst naar pdf met de app Bestanden."
+        ]
+      },
+      {
+        "h": "Een resultaat klopt niet of ontbreekt",
+        "p": [
+          "Verbeter het in de app voordat je de kaart aan Gezondheid toevoegt. Resultaten zonder standaardcode kunnen niet op de kaart, en de app noemt ze.",
+          "Gebeurt het weer bij hetzelfde lab, laat ons dan de naam van het lab en van de test weten. Stuur ons je uitslag niet: we hebben hem niet nodig en hij is privé."
+        ]
+      },
+      {
+        "h": "Hoe herstel ik mijn aankoop?",
+        "p": [
+          "Open het aankoopscherm op het nieuwe apparaat en tik op Herstel aankoop. Gebruik de Apple Account waarmee je hebt betaald."
+        ]
+      },
+      {
+        "h": "Legt het mijn uitslagen uit?",
+        "p": [
+          "Nee. Lab Import zet de resultaten van de pdf over naar Gezondheid. Vraag je arts wat ze betekenen."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Bijgewerkt op 22 december 2026",
+  "privacy_summary": [
+    "Geen account. We vragen niet om je e-mailadres of een wachtwoord.",
+    "Geen eigen server. Je uitslagen worden op je apparaat gelezen en bereiken ons nooit.",
+    "Twee externe diensten ontvangen gegevens over aankopen en over het gebruik van de app. Je uitslagen en resultaten ontvangen ze nooit.",
+    "Geen reclame en geen tracking."
+  ],
+  "privacy": {
+    "title": "Privacy",
+    "description": "Privacybeleid van Lab Import: geen account en geen eigen server. Je labuitslagen worden op je iPhone of iPad gelezen en bereiken ons nooit.",
+    "intro": "Lab Import leest labuitslagen, en die horen bij je meest persoonlijke documenten. Daarom worden ze op je apparaat gelezen en bereiken ze ons nooit.",
+    "sections": [
+      {
+        "h": "Je uitslagen",
+        "p": [
+          "De app leest de pdf op je iPhone of iPad. De resultaten, je naam en je geboortedatum blijven in de app tot je ze verwijdert. Wij kunnen ze niet zien."
+        ]
+      },
+      {
+        "h": "Apple Gezondheid",
+        "p": [
+          "De resultaten komen pas in Gezondheid als je de kaart toevoegt. Vanaf dan bewaart Gezondheid ze volgens het privacybeleid van Apple: {apple}. Lab Import leest niet wat er al in Gezondheid staat."
+        ]
+      },
+      {
+        "h": "De sleutel die de kaart ondertekent",
+        "p": [
+          "Gezondheid accepteert alleen ondertekende kaarten. De app maakt de sleutel op je apparaat, bewaart hem in de sleutelhanger en stuurt hem nooit ergens heen."
+        ]
+      },
+      {
+        "h": "Aankopen",
+        "p": [
+          "Apple regelt de betaling. Wij zien je kaart en je betaalgegevens nooit.",
+          "Om te weten wat je hebt gekocht, gebruikt de app RevenueCat. Die dienst ontvangt het aankoopbewijs van Apple, het type apparaat en het systeem, wanneer je de app voor het laatst hebt gebruikt en een willekeurige code. Uit de verbinding kan de dienst je land afleiden. De gegevens worden bewaard in de Verenigde Staten: {revenuecat}. We sturen nooit je naam, je uitslagen of je resultaten."
+        ]
+      },
+      {
+        "h": "Hoe de app wordt gebruikt",
+        "p": [
+          "Om de app te verbeteren gebruiken we TelemetryDeck. Die dienst vertelt ons wat er in de app gebeurt, bijvoorbeeld of een import is afgerond, samen met de tijd, het model van het apparaat, het systeem, de appversie en instellingen zoals taal, regio en tekstgrootte. Je apparaat versleutelt zijn identificatiecode onomkeerbaar voordat die wordt verstuurd, dus wij noch TelemetryDeck weten wie je bent. TelemetryDeck slaat je IP-adres niet op en bewaart de gegevens in de Europese Unie: {telemetrydeck}. We sturen nooit je uitslagen, je resultaten, je naam of je geboortedatum."
+        ]
+      },
+      {
+        "h": "Als je deelt",
+        "p": [
+          "Deel je een kaart of een uitslag, dan gaat die naar de app of persoon die je kiest."
+        ]
+      },
+      {
+        "h": "Crashrapporten",
+        "p": [
+          "Heb je in de instellingen van je apparaat goedgevonden dat analysegegevens met ontwikkelaars worden gedeeld, dan kan Apple ons anonieme crashrapporten sturen. Je resultaten staan er niet in."
+        ]
+      },
+      {
+        "h": "Deze website",
+        "p": [
+          "labimport.app draait op GitHub Pages, dat bezoeken voor de veiligheid vastlegt volgens zijn privacyverklaring: {github}. De website gebruikt geen cookies en geen statistieken. Kies je een taal, dan onthoudt je browser die."
+        ]
+      },
+      {
+        "h": "Wijzigingen en contact",
+        "p": [
+          "Verandert hier iets, dan werken we deze pagina en de datum bij. Lab Import is van Chubby Studio. Vragen over privacy kun je sturen naar {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Bekijk deze pagina in het Nederlands",
+  "notice_close": "Sluit"
+}
