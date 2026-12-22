@@ -7,6 +7,10 @@
   "home_lede": "選擇檢驗所給您的 PDF。Lab Import 在您的 iPhone 或 iPad 上讀取每一項結果，由您加入「健康」。",
   "home_soon": "即將在 iPhone 和 iPad 推出",
   "home_store": "從 App Store 下載",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "依照報告上印的內容讀取",
   "read_p": "一頁或二十頁，電子檔或掃描檔都可以。每項結果都保留數值、單位和參考範圍，並配上「健康」用來辨識檢驗項目的標準代碼。",
   "check_h": "發現不對勁，就會問您",
@@ -19,6 +23,9 @@
   "languages_p": "在其他國家抽過血？報告不必和 iPhone 使用同一種語言。",
   "price_h": "第一份報告免費",
   "price_p": "之後只需付費一次，想匯入多少就匯入多少。沒有訂閱，也沒有廣告。",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "範例檢驗所",
     "person": "林範例",
@@ -33,7 +40,10 @@
     "looks_right": "沒問題",
     "fix": "修改",
     "card": "檢驗結果",
-    "count": "{n} 項結果"
+    "count": "{n} 項結果",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "ba-chouxue-baogao-jiaru-iphone-jiankang",
   "guide": {

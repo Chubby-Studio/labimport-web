@@ -7,6 +7,10 @@
   "home_lede": "选择化验机构给您的 PDF。Lab Import 在您的 iPhone 或 iPad 上读取每一项结果，由您添加到“健康”。",
   "home_soon": "即将登陆 iPhone 和 iPad",
   "home_store": "从 App Store 下载",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "按照化验单上印的内容读取",
   "read_p": "一页或二十页，电子版或扫描件都可以。每项结果都保留数值、单位和参考范围，并配上“健康”用来识别检验项目的标准代码。",
   "check_h": "发现不对劲，就会问您",
@@ -19,6 +23,9 @@
   "languages_p": "在别的国家验过血？化验单不必和 iPhone 使用同一种语言。",
   "price_h": "第一份化验单免费",
   "price_p": "之后只需付费一次，想导入多少就导入多少。没有订阅，也没有广告。",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "示例检验所",
     "person": "李示例",
@@ -33,7 +40,10 @@
     "looks_right": "没问题",
     "fix": "修改",
     "card": "化验结果",
-    "count": "{n} 项结果"
+    "count": "{n} 项结果",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "ba-huayandan-tianjia-dao-iphone-jiankang",
   "guide": {

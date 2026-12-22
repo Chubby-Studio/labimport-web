@@ -7,6 +7,10 @@
   "home_lede": "Elige el PDF que te dio el laboratorio. Lab Import lee todos los resultados en tu iPhone o iPad y tú los añades a Salud.",
   "home_soon": "Muy pronto en iPhone y iPad",
   "home_store": "Descargar en el App Store",
+  "nav_how": "Cómo funciona",
+  "nav_price": "Precio",
+  "flow_h": "Del informe a Salud.",
+  "flow_p": "Sin copiar un solo número.",
   "read_h": "Lee el informe tal como está impreso",
   "read_p": "Una página o veinte, digital o escaneado. Cada resultado conserva su valor, su unidad y su rango, y recibe el código estándar con el que Salud reconoce la prueba.",
   "check_h": "Pregunta cuando algo no cuadra",
@@ -19,6 +23,9 @@
   "languages_p": "¿Te hiciste un análisis en otro país? El informe no tiene que estar en el idioma de tu iPhone.",
   "price_h": "El primer informe es gratis",
   "price_p": "Después pagas una sola vez e importas todos los que quieras. Sin suscripción y sin anuncios.",
+  "faq_h": "Preguntas.",
+  "faq_p": "Y si la tuya no está aquí, escríbenos.",
+  "end_h": "Tu próxima analítica, directa a Salud",
   "ui": {
     "lab": "Laboratorio Ejemplo",
     "person": "María Ejemplo",
@@ -33,7 +40,10 @@
     "looks_right": "Es correcto",
     "fix": "Corregir",
     "card": "Analítica",
-    "count": "{n} resultados"
+    "count": "{n} resultados",
+    "reading": "Leyendo tu informe",
+    "is_right": "¿Es correcto este valor?",
+    "ready": "Tu tarjeta está lista"
   },
   "guide_slug": "anadir-analitica-a-salud-iphone",
   "guide": {

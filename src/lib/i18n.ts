@@ -63,6 +63,10 @@ export interface Texts {
   home_lede: string;
   home_soon: string;
   home_store: string;
+  nav_how: string;
+  nav_price: string;
+  flow_h: string;
+  flow_p: string;
   read_h: string;
   read_p: string;
   check_h: string;
@@ -75,6 +79,9 @@ export interface Texts {
   languages_p: string;
   price_h: string;
   price_p: string;
+  faq_h: string;
+  faq_p: string;
+  end_h: string;
   ui: {
     lab: string;
     person: string;
@@ -90,6 +97,9 @@ export interface Texts {
     fix: string;
     card: string;
     count: string;
+    reading: string;
+    is_right: string;
+    ready: string;
   };
   // The guide has its address in each language, so its slug is one more text.
   guide_slug: string;

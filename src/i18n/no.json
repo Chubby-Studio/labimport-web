@@ -7,6 +7,10 @@
   "home_lede": "Velg PDF-en du fikk fra laboratoriet. Lab Import leser hvert resultat på din iPhone eller iPad, og du legger dem til i Helse.",
   "home_soon": "Kommer snart til iPhone og iPad",
   "home_store": "Last ned fra App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Leser prøvesvaret slik det er trykt",
   "read_p": "Én side eller tjue, digitalt eller skannet. Hvert resultat beholder verdi, enhet og referanseområde og får standardkoden som Helse kjenner igjen prøven på.",
   "check_h": "Spør når noe ikke stemmer",
@@ -19,6 +23,9 @@
   "languages_p": "Tatt blodprøve i et annet land? Prøvesvaret trenger ikke å være på samme språk som iPhonen din.",
   "price_h": "Det første prøvesvaret er gratis",
   "price_p": "Etterpå betaler du én gang og importerer så mange du vil. Ikke noe abonnement og ingen reklame.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Eksempellaboratoriet",
     "person": "Maria Eksempel",
@@ -33,7 +40,10 @@
     "looks_right": "Det stemmer",
     "fix": "Rett",
     "card": "Prøvesvar",
-    "count": "{n} resultater"
+    "count": "{n} resultater",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "legg-til-blodprovesvar-i-helse-iphone",
   "guide": {

@@ -7,6 +7,10 @@
   "home_lede": "Scegli il PDF che ti ha dato il laboratorio. Lab Import legge ogni risultato sul tuo iPhone o iPad e tu li aggiungi a Salute.",
   "home_soon": "Presto su iPhone e iPad",
   "home_store": "Scarica su App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Legge il referto così com’è stampato",
   "read_p": "Una pagina o venti, digitale o scansionato. Ogni risultato mantiene valore, unità e intervallo, e riceve il codice standard con cui Salute riconosce l’esame.",
   "check_h": "Chiede quando qualcosa non torna",
@@ -19,6 +23,9 @@
   "languages_p": "Hai fatto gli esami in un altro Paese? Il referto non deve essere nella lingua del tuo iPhone.",
   "price_h": "Il primo referto è gratis",
   "price_p": "Poi paghi una volta sola e ne importi quanti ne vuoi. Niente abbonamento e niente pubblicità.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Laboratorio Esempio",
     "person": "Maria Esempio",
@@ -33,7 +40,10 @@
     "looks_right": "È giusto",
     "fix": "Correggi",
     "card": "Esami",
-    "count": "{n} risultati"
+    "count": "{n} risultati",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "aggiungere-analisi-del-sangue-a-salute-iphone",
   "guide": {

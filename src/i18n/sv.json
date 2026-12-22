@@ -7,6 +7,10 @@
   "home_lede": "Välj PDF:en du fick från labbet. Lab Import läser varje resultat på din iPhone eller iPad och du lägger till dem i Hälsa.",
   "home_soon": "Kommer snart till iPhone och iPad",
   "home_store": "Hämta i App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Läser provsvaret som det är tryckt",
   "read_p": "En sida eller tjugo, digitalt eller skannat. Varje resultat behåller värde, enhet och referensintervall och får den standardkod som Hälsa känner igen provet på.",
   "check_h": "Frågar när något inte stämmer",
@@ -19,6 +23,9 @@
   "languages_p": "Tagit blodprov i ett annat land? Provsvaret behöver inte vara på samma språk som din iPhone.",
   "price_h": "Det första provsvaret är gratis",
   "price_p": "Sedan betalar du en gång och importerar så många du vill. Ingen prenumeration och ingen reklam.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Exempellabbet",
     "person": "Maria Exempel",
@@ -33,7 +40,10 @@
     "looks_right": "Det stämmer",
     "fix": "Rätta",
     "card": "Provsvar",
-    "count": "{n} resultat"
+    "count": "{n} resultat",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "lagg-till-provsvar-i-halsa-iphone",
   "guide": {

@@ -7,6 +7,10 @@
   "home_lede": "Виберіть PDF, який вам дала лабораторія. Lab Import прочитає кожен результат на вашому iPhone або iPad, а ви додасте їх у «Здоровʼя».",
   "home_soon": "Незабаром на iPhone та iPad",
   "home_store": "Завантажити в App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Читає бланк так, як його надруковано",
   "read_p": "Одна сторінка чи двадцять, електронний бланк чи скан. Кожен результат зберігає значення, одиницю та діапазон і отримує стандартний код, за яким «Здоровʼя» впізнає аналіз.",
   "check_h": "Запитує, коли щось не так",
@@ -19,6 +23,9 @@
   "languages_p": "Здавали кров в іншій країні? Бланк не мусить бути мовою вашого iPhone.",
   "price_h": "Перший бланк безкоштовний",
   "price_p": "Потім ви платите один раз та імпортуєте скільки завгодно. Без підписки й без реклами.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Лабораторія «Приклад»",
     "person": "Марія Приклад",
@@ -33,7 +40,10 @@
     "looks_right": "Усе правильно",
     "fix": "Виправити",
     "card": "Аналізи",
-    "count": "Результатів: {n}"
+    "count": "Результатів: {n}",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "yak-dodaty-analizy-krovi-u-zdorovia-iphone",
   "guide": {

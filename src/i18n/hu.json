@@ -7,6 +7,10 @@
   "home_lede": "Válaszd ki a labortól kapott PDF-et. A Lab Import minden eredményt az iPhone-odon vagy iPadeden olvas be, te pedig hozzáadod őket az Egészség apphoz.",
   "home_soon": "Hamarosan iPhone-ra és iPadre",
   "home_store": "Letöltés az App Store-ból",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Úgy olvassa a leletet, ahogy ki van nyomtatva",
   "read_p": "Egy oldal vagy húsz, digitális vagy szkennelt. Minden eredmény megőrzi az értékét, a mértékegységét és a tartományát, és megkapja azt a szabványos kódot, amelyről az Egészség felismeri a vizsgálatot.",
   "check_h": "Kérdez, ha valami nem stimmel",
@@ -19,6 +23,9 @@
   "languages_p": "Külföldön vettek tőled vért? A leletnek nem kell az iPhone-od nyelvén lennie.",
   "price_h": "Az első lelet ingyenes",
   "price_p": "Utána egyszer fizetsz, és annyit importálsz, amennyit szeretnél. Nincs előfizetés és nincs reklám.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Minta Labor",
     "person": "Minta Mária",
@@ -33,7 +40,10 @@
     "looks_right": "Így jó",
     "fix": "Javítás",
     "card": "Laborlelet",
-    "count": "{n} eredmény"
+    "count": "{n} eredmény",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "laboreredmenyek-hozzaadasa-az-egeszseg-apphoz-iphone",
   "guide": {

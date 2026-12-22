@@ -7,6 +7,10 @@
   "home_lede": "Tria el PDF que t’ha donat el laboratori. Lab Import llegeix tots els resultats a l’iPhone o l’iPad i tu els afegeixes a Salut.",
   "home_soon": "Ben aviat a l’iPhone i l’iPad",
   "home_store": "Baixa-la a l’App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Llegeix l’informe tal com està imprès",
   "read_p": "Una pàgina o vint, digital o escanejat. Cada resultat conserva el valor, la unitat i el rang, i rep el codi estàndard amb què Salut reconeix la prova.",
   "check_h": "Pregunta quan alguna cosa no quadra",
@@ -19,6 +23,9 @@
   "languages_p": "T’has fet una anàlisi en un altre país? L’informe no ha d’estar en l’idioma del teu iPhone.",
   "price_h": "El primer informe és gratuït",
   "price_p": "Després pagues una sola vegada i n’importes tants com vulguis. Sense subscripció i sense anuncis.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Laboratori Exemple",
     "person": "Maria Exemple",
@@ -33,7 +40,10 @@
     "looks_right": "És correcte",
     "fix": "Corregeix",
     "card": "Anàlisi",
-    "count": "{n} resultats"
+    "count": "{n} resultats",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "afegir-analisi-de-sang-a-salut-iphone",
   "guide": {

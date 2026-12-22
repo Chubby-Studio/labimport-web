@@ -7,6 +7,10 @@
   "home_lede": "Vyberte PDF, ktoré ste dostali z laboratória. Lab Import prečíta každý výsledok na vašom iPhone alebo iPade a vy ich pridáte do Zdravia.",
   "home_soon": "Už čoskoro pre iPhone a iPad",
   "home_store": "Stiahnuť v App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Číta správu tak, ako je vytlačená",
   "read_p": "Jedna strana alebo dvadsať, digitálna alebo naskenovaná. Každý výsledok si zachová hodnotu, jednotku aj rozmedzie a dostane štandardný kód, podľa ktorého Zdravie vyšetrenie spozná.",
   "check_h": "Opýta sa, keď niečo nesedí",
@@ -19,6 +23,9 @@
   "languages_p": "Boli ste na odbere v inej krajine? Správa nemusí byť v jazyku vášho iPhonu.",
   "price_h": "Prvá správa je zadarmo",
   "price_p": "Potom zaplatíte raz a importujete, koľko chcete. Bez predplatného a bez reklám.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Vzorové laboratórium",
     "person": "Mária Vzorová",
@@ -33,7 +40,10 @@
     "looks_right": "Je to správne",
     "fix": "Opraviť",
     "card": "Výsledky",
-    "count": "Výsledky: {n}"
+    "count": "Výsledky: {n}",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "ako-pridat-vysledky-krvnych-testov-do-zdravia-iphone",
   "guide": {

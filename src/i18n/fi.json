@@ -7,6 +7,10 @@
   "home_lede": "Valitse laboratoriosta saamasi PDF. Lab Import lukee jokaisen tuloksen iPhonessasi tai iPadissasi, ja sinä lisäät ne Terveyteen.",
   "home_soon": "Tulossa pian iPhonelle ja iPadille",
   "home_store": "Lataa App Storesta",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Lukee tulokset niin kuin ne on painettu",
   "read_p": "Yksi sivu tai kaksikymmentä, digitaalinen tai skannattu. Jokainen tulos säilyttää arvonsa, yksikkönsä ja viitevälinsä ja saa vakiokoodin, josta Terveys tunnistaa tutkimuksen.",
   "check_h": "Kysyy, kun jokin ei täsmää",
@@ -19,6 +23,9 @@
   "languages_p": "Kävitkö verikokeessa toisessa maassa? Tulosten ei tarvitse olla iPhonesi kielellä.",
   "price_h": "Ensimmäinen raportti on ilmainen",
   "price_p": "Sen jälkeen maksat kerran ja tuot niin monta kuin haluat. Ei tilausta eikä mainoksia.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Esimerkkilaboratorio",
     "person": "Maria Esimerkki",
@@ -33,7 +40,10 @@
     "looks_right": "Oikein",
     "fix": "Korjaa",
     "card": "Tulokset",
-    "count": "{n} tulosta"
+    "count": "{n} tulosta",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "lisaa-laboratoriotulokset-terveys-appiin-iphone",
   "guide": {

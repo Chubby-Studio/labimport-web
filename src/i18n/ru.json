@@ -7,6 +7,10 @@
   "home_lede": "Выберите PDF, который вам дала лаборатория. Lab Import прочитает каждый результат на вашем iPhone или iPad, а вы добавите их в «Здоровье».",
   "home_soon": "Скоро на iPhone и iPad",
   "home_store": "Загрузить в App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Читает бланк так, как он напечатан",
   "read_p": "Одна страница или двадцать, электронный бланк или скан. Каждый результат сохраняет значение, единицу и диапазон и получает стандартный код, по которому «Здоровье» узнаёт анализ.",
   "check_h": "Спрашивает, если что-то не так",
@@ -19,6 +23,9 @@
   "languages_p": "Сдавали кровь в другой стране? Бланк не обязан быть на языке вашего iPhone.",
   "price_h": "Первый бланк бесплатно",
   "price_p": "Потом вы платите один раз и импортируете сколько угодно. Без подписки и без рекламы.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Лаборатория «Пример»",
     "person": "Мария Примерова",
@@ -33,7 +40,10 @@
     "looks_right": "Всё верно",
     "fix": "Исправить",
     "card": "Анализы",
-    "count": "Результатов: {n}"
+    "count": "Результатов: {n}",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "kak-dobavit-analizy-krovi-v-zdorove-iphone",
   "guide": {

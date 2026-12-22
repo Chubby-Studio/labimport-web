@@ -7,6 +7,10 @@
   "home_lede": "Laboratuvarın verdiği PDF’i seçin. Lab Import her sonucu iPhone’unuzda veya iPad’inizde okur, siz de Sağlık’a eklersiniz.",
   "home_soon": "Yakında iPhone ve iPad’de",
   "home_store": "App Store’dan indirin",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Raporu basıldığı gibi okur",
   "read_p": "Bir sayfa ya da yirmi, dijital ya da taranmış. Her sonuç değerini, birimini ve aralığını korur ve Sağlık’ın testi tanımasını sağlayan standart kodu alır.",
   "check_h": "Bir şey ters görünürse sorar",
@@ -19,6 +23,9 @@
   "languages_p": "Başka bir ülkede kan tahlili mi yaptırdınız? Raporun iPhone’unuzun dilinde olması gerekmez.",
   "price_h": "İlk rapor ücretsiz",
   "price_p": "Sonrasında bir kez ödersiniz ve istediğiniz kadar rapor aktarırsınız. Abonelik yok, reklam yok.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Örnek Laboratuvarı",
     "person": "Meryem Örnek",
@@ -33,7 +40,10 @@
     "looks_right": "Doğru",
     "fix": "Düzelt",
     "card": "Tahlil sonuçları",
-    "count": "{n} sonuç"
+    "count": "{n} sonuç",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "kan-tahlili-sonuclari-iphone-saglik-ekleme",
   "guide": {

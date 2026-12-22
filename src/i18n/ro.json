@@ -7,6 +7,10 @@
   "home_lede": "Alege PDF-ul primit de la laborator. Lab Import citește fiecare rezultat pe iPhone sau iPad, iar tu le adaugi în Sănătate.",
   "home_soon": "În curând pe iPhone și iPad",
   "home_store": "Descarcă din App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Citește buletinul așa cum este tipărit",
   "read_p": "O pagină sau douăzeci, digital sau scanat. Fiecare rezultat își păstrează valoarea, unitatea și intervalul și primește codul standard după care Sănătate recunoaște analiza.",
   "check_h": "Întreabă când ceva nu se potrivește",
@@ -19,6 +23,9 @@
   "languages_p": "Ai făcut analize în altă țară? Buletinul nu trebuie să fie în limba iPhone-ului tău.",
   "price_h": "Primul buletin este gratuit",
   "price_p": "După aceea plătești o singură dată și imporți câte vrei. Fără abonament și fără reclame.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Laborator Exemplu",
     "person": "Maria Exemplu",
@@ -33,7 +40,10 @@
     "looks_right": "Este corect",
     "fix": "Corectează",
     "card": "Analize",
-    "count": "{n} de rezultate"
+    "count": "{n} de rezultate",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "cum-adaugi-analizele-de-sange-in-sanatate-iphone",
   "guide": {

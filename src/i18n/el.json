@@ -7,6 +7,10 @@
   "home_lede": "Επιλέξτε το PDF που σας έδωσε το εργαστήριο. Το Lab Import διαβάζει κάθε αποτέλεσμα στο iPhone ή στο iPad σας και εσείς τα προσθέτετε στην Υγεία.",
   "home_soon": "Σύντομα σε iPhone και iPad",
   "home_store": "Λήψη από το App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Διαβάζει το έντυπο όπως τυπώθηκε",
   "read_p": "Μία σελίδα ή είκοσι, ψηφιακό ή σαρωμένο. Κάθε αποτέλεσμα κρατά την τιμή, τη μονάδα και το εύρος του και παίρνει τον τυπικό κωδικό με τον οποίο η Υγεία αναγνωρίζει την εξέταση.",
   "check_h": "Ρωτά όταν κάτι δεν ταιριάζει",
@@ -19,6 +23,9 @@
   "languages_p": "Κάνατε εξετάσεις σε άλλη χώρα; Το έντυπο δεν χρειάζεται να είναι στη γλώσσα του iPhone σας.",
   "price_h": "Το πρώτο έντυπο είναι δωρεάν",
   "price_p": "Μετά πληρώνετε μία φορά και εισάγετε όσα θέλετε. Χωρίς συνδρομή και χωρίς διαφημίσεις.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Εργαστήριο Παράδειγμα",
     "person": "Μαρία Παράδειγμα",
@@ -33,7 +40,10 @@
     "looks_right": "Είναι σωστό",
     "fix": "Διόρθωση",
     "card": "Εξετάσεις",
-    "count": "{n} αποτελέσματα"
+    "count": "{n} αποτελέσματα",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "prosthiki-exetaseon-aimatos-stin-ygeia-iphone",
   "guide": {

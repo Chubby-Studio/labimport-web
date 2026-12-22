@@ -7,6 +7,10 @@
   "home_lede": "Choisissez le PDF remis par votre laboratoire. Lab Import lit chaque résultat sur votre iPhone ou iPad, et vous les ajoutez à Santé.",
   "home_soon": "Bientôt sur iPhone et iPad",
   "home_store": "Télécharger dans l’App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Il lit le compte rendu tel qu’il est imprimé",
   "read_p": "Une page ou vingt, numérique ou scannée. Chaque résultat garde sa valeur, son unité et son intervalle, et reçoit le code standard qui permet à Santé de reconnaître l’analyse.",
   "check_h": "Il demande quand quelque chose cloche",
@@ -19,6 +23,9 @@
   "languages_p": "Une prise de sang faite à l’étranger ? Le compte rendu n’a pas besoin d’être dans la langue de votre iPhone.",
   "price_h": "Le premier compte rendu est gratuit",
   "price_p": "Ensuite, vous payez une seule fois et vous en importez autant que vous voulez. Sans abonnement et sans publicité.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Laboratoire Exemple",
     "person": "Marie Exemple",
@@ -33,7 +40,10 @@
     "looks_right": "C’est correct",
     "fix": "Corriger",
     "card": "Analyses",
-    "count": "{n} résultats"
+    "count": "{n} résultats",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "ajouter-prise-de-sang-dans-sante-iphone",
   "guide": {

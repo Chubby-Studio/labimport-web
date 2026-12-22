@@ -1,0 +1,26 @@
+---
+// The cover: the report lies on the page and the line the app is reading comes off it.
+import { texts } from "../lib/i18n";
+import { row, sampleDate, type TestID } from "../lib/sample";
+import Scale from "./Scale.astro";
+
+const { code } = Astro.props as { code: string };
+const { ui } = texts(code);
+const ids: TestID[] = ["vitamin_d", "creatinine", "glucose", "sodium", "potassium", "calcium", "ferritin", "tsh"];
+const picked = row(code, "glucose");
+---
+<div class="report" aria-hidden="true">
+  <div class="report-paper">
+    <div class="report-head"><span class="wide">{ui.lab}</span><span>{ui.collected} {sampleDate(code)}</span></div>
+    <div class="report-line report-names"><span>{ui.test}</span><span>{ui.result}</span><span>{ui.unit}</span><span>{ui.range}</span></div>
+    {ids.map((id) => row(code, id)).map((r) => <div class="report-line"><span>{r.name}</span><span>{r.value}</span><span>{r.unit}</span><span>{r.range}</span></div>)}
+  </div>
+  <div class="lift">
+    <span class="wide lift-name">{picked.name}</span>
+    <span class="wide lift-value">{picked.value}</span>
+    <span class="lift-unit">{picked.unit}</span>
+    <Scale position={picked.position} ticks={30} />
+    <span class="corners" />
+    <span class="lift-code">LOINC {picked.loinc}</span>
+  </div>
+</div>

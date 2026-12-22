@@ -7,6 +7,10 @@
   "home_lede": "Kies de pdf die je van het lab hebt gekregen. Lab Import leest elk resultaat op je iPhone of iPad en jij voegt ze toe aan Gezondheid.",
   "home_soon": "Binnenkort voor iPhone en iPad",
   "home_store": "Download in de App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Leest de uitslag zoals die gedrukt is",
   "read_p": "Eén pagina of twintig, digitaal of gescand. Elk resultaat houdt zijn waarde, eenheid en referentie, en krijgt de standaardcode waaraan Gezondheid de test herkent.",
   "check_h": "Vraagt het als er iets niet klopt",
@@ -19,6 +23,9 @@
   "languages_p": "Bloed laten prikken in een ander land? De uitslag hoeft niet in de taal van je iPhone te zijn.",
   "price_h": "De eerste uitslag is gratis",
   "price_p": "Daarna betaal je één keer en importeer je er zoveel als je wilt. Geen abonnement en geen reclame.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Voorbeeldlab",
     "person": "Maria Voorbeeld",
@@ -33,7 +40,10 @@
     "looks_right": "Klopt",
     "fix": "Verbeter",
     "card": "Labuitslag",
-    "count": "{n} resultaten"
+    "count": "{n} resultaten",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "bloeduitslagen-toevoegen-aan-gezondheid-iphone",
   "guide": {

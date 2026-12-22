@@ -7,6 +7,10 @@
   "home_lede": "検査機関から受け取ったPDFを選ぶだけ。Lab Importがすべての結果をiPhoneやiPadで読み取り、あなたがヘルスケアに追加します。",
   "home_soon": "iPhoneとiPadに近日登場",
   "home_store": "App Storeからダウンロード",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "印刷されたとおりに読み取ります",
   "read_p": "1ページでも20ページでも、デジタルでもスキャンでも。どの結果も値、単位、基準範囲をそのまま保ち、ヘルスケアが検査を見分けるための標準コードが付きます。",
   "check_h": "おかしいときは確認します",
@@ -19,6 +23,9 @@
   "languages_p": "海外で血液検査を受けましたか？報告書がiPhoneと同じ言語である必要はありません。",
   "price_h": "最初の1件は無料",
   "price_p": "その後は一度支払うだけで、いくつでも読み込めます。サブスクリプションも広告もありません。",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "サンプル検査所",
     "person": "見本 花子",
@@ -33,7 +40,10 @@
     "looks_right": "正しい",
     "fix": "修正",
     "card": "検査結果",
-    "count": "{n}件の結果"
+    "count": "{n}件の結果",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "iphone-health-ketsueki-kensa-tsuika",
   "guide": {

@@ -3,9 +3,9 @@
 import { texts } from "../lib/i18n";
 import { row, sampleDate, type TestID } from "../lib/sample";
 
-const { code } = Astro.props as { code: string };
+const { code, rows = 8 } = Astro.props as { code: string; rows?: number };
 const { ui } = texts(code);
-const ids: TestID[] = ["glucose", "creatinine", "sodium", "potassium", "calcium", "ferritin", "tsh", "vitamin_d"];
+const ids = ["glucose", "creatinine", "sodium", "potassium", "calcium", "ferritin", "tsh", "vitamin_d"].slice(0, rows) as TestID[];
 ---
 <div class="paper">
   <div class="paper-head"><span class="wide">{ui.lab}</span><span>{ui.collected} {sampleDate(code)}</span></div>

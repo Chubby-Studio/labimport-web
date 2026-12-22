@@ -7,6 +7,10 @@
   "home_lede": "Wybierz PDF z laboratorium. Lab Import odczyta każdy wynik na Twoim iPhonie lub iPadzie, a Ty dodasz je do aplikacji Zdrowie.",
   "home_soon": "Wkrótce na iPhone’a i iPada",
   "home_store": "Pobierz w App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Czyta wyniki tak, jak je wydrukowano",
   "read_p": "Jedna strona albo dwadzieścia, plik cyfrowy albo skan. Każdy wynik zachowuje wartość, jednostkę i zakres oraz dostaje standardowy kod, po którym Zdrowie rozpoznaje badanie.",
   "check_h": "Pyta, gdy coś się nie zgadza",
@@ -19,6 +23,9 @@
   "languages_p": "Badanie krwi w innym kraju? Dokument nie musi być w języku Twojego iPhone’a.",
   "price_h": "Pierwszy dokument jest za darmo",
   "price_p": "Potem płacisz raz i importujesz, ile chcesz. Bez subskrypcji i bez reklam.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Laboratorium Przykład",
     "person": "Maria Przykładowa",
@@ -33,7 +40,10 @@
     "looks_right": "Zgadza się",
     "fix": "Popraw",
     "card": "Wyniki badań",
-    "count": "Wyniki: {n}"
+    "count": "Wyniki: {n}",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "jak-dodac-wyniki-badan-krwi-do-aplikacji-zdrowie",
   "guide": {

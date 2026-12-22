@@ -7,6 +7,10 @@
   "home_lede": "Choose the PDF your lab gave you. Lab Import reads every result on your iPhone or iPad, and you add them to Health.",
   "home_soon": "Coming soon to iPhone and iPad",
   "home_store": "Download on the App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "It reads the report as printed",
   "read_p": "One page or twenty, digital or scanned. Each result keeps its value, unit and range, and gets the standard code that Health uses to recognise the test.",
   "check_h": "It asks when something looks wrong",
@@ -19,6 +23,9 @@
   "languages_p": "Had a blood test in another country? The report does not have to be in the language of your iPhone.",
   "price_h": "Your first report is free",
   "price_p": "After that you pay once and import as many as you want. No subscription and no ads.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Example Lab",
     "person": "Maria Sample",
@@ -33,7 +40,10 @@
     "looks_right": "Looks right",
     "fix": "Fix it",
     "card": "Lab results",
-    "count": "{n} results"
+    "count": "{n} results",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "add-lab-results-to-apple-health",
   "guide": {

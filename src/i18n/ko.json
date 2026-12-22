@@ -7,6 +7,10 @@
   "home_lede": "검사 기관에서 받은 PDF를 선택하세요. Lab Import가 모든 결과를 iPhone이나 iPad에서 읽고, 건강 앱에는 직접 추가합니다.",
   "home_soon": "iPhone과 iPad에 곧 출시",
   "home_store": "App Store에서 다운로드",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "인쇄된 그대로 읽습니다",
   "read_p": "한 페이지든 스무 페이지든, 디지털이든 스캔이든 괜찮습니다. 모든 결과는 값, 단위, 참고치를 그대로 유지하고 건강 앱이 검사를 알아보는 표준 코드를 받습니다.",
   "check_h": "이상해 보이면 물어봅니다",
@@ -19,6 +23,9 @@
   "languages_p": "다른 나라에서 혈액검사를 받으셨나요? 결과지가 iPhone과 같은 언어일 필요는 없습니다.",
   "price_h": "첫 결과지는 무료",
   "price_p": "그다음부터는 한 번만 결제하면 원하는 만큼 가져올 수 있습니다. 구독도 광고도 없습니다.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "예시 검사소",
     "person": "김예시",
@@ -33,7 +40,10 @@
     "looks_right": "맞습니다",
     "fix": "수정",
     "card": "검사 결과",
-    "count": "결과 {n}개"
+    "count": "결과 {n}개",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "iphone-geongang-aep-hyeolaekgeomsa-chuga",
   "guide": {

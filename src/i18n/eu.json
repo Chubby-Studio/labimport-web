@@ -7,6 +7,10 @@
   "home_lede": "Aukeratu laborategiak emandako PDFa. Lab Importek emaitza guztiak iPhonean edo iPadean irakurtzen ditu, eta zuk Salud aplikaziora gehitzen dituzu.",
   "home_soon": "Laster iPhonean eta iPadean",
   "home_store": "Deskargatu App Storen",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Txostena inprimatuta dagoen bezala irakurtzen du",
   "read_p": "Orrialde bat edo hogei, digitala edo eskaneatua. Emaitza bakoitzak bere balioa, unitatea eta tartea gordetzen ditu, eta Salud aplikazioak proba ezagutzeko erabiltzen duen kode estandarra jasotzen du.",
   "check_h": "Zerbait arraroa denean, galdetu egiten du",
@@ -19,6 +23,9 @@
   "languages_p": "Beste herrialde batean egin zenuen analisia? Txostenak ez du zertan iPhonearen hizkuntzan egon.",
   "price_h": "Lehen txostena doakoa da",
   "price_p": "Gero behin bakarrik ordaintzen duzu, eta nahi adina inportatzen dituzu. Harpidetzarik eta iragarkirik gabe.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Adibide Laborategia",
     "person": "Maria Adibide",
@@ -33,7 +40,10 @@
     "looks_right": "Ondo dago",
     "fix": "Zuzendu",
     "card": "Analisia",
-    "count": "{n} emaitza"
+    "count": "{n} emaitza",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "gehitu-odol-analisia-iphoneko-salud-aplikaziora",
   "guide": {

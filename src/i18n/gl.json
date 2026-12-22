@@ -7,6 +7,10 @@
   "home_lede": "Escolle o PDF que che deu o laboratorio. Lab Import le todos os resultados no teu iPhone ou iPad e ti engádelos a Salud.",
   "home_soon": "Moi pronto en iPhone e iPad",
   "home_store": "Descargar na App Store",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Le o informe tal como está impreso",
   "read_p": "Unha páxina ou vinte, dixital ou escaneado. Cada resultado conserva o seu valor, a súa unidade e o seu rango, e recibe o código estándar co que Salud recoñece a proba.",
   "check_h": "Pregunta cando algo non cadra",
@@ -19,6 +23,9 @@
   "languages_p": "Fixeches unha análise noutro país? O informe non ten que estar no idioma do teu iPhone.",
   "price_h": "O primeiro informe é de balde",
   "price_p": "Despois pagas unha soa vez e importas todos os que queiras. Sen subscrición e sen anuncios.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Laboratorio Exemplo",
     "person": "María Exemplo",
@@ -33,7 +40,10 @@
     "looks_right": "É correcto",
     "fix": "Corrixir",
     "card": "Analítica",
-    "count": "{n} resultados"
+    "count": "{n} resultados",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "engadir-analitica-a-salud-iphone",
   "guide": {

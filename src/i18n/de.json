@@ -7,6 +7,10 @@
   "home_lede": "Wähle das PDF, das du vom Labor bekommen hast. Lab Import liest jeden Wert auf deinem iPhone oder iPad, und du fügst sie zu Health hinzu.",
   "home_soon": "Bald für iPhone und iPad",
   "home_store": "Im App Store laden",
+  "nav_how": "How it works",
+  "nav_price": "Price",
+  "flow_h": "From the report to Health.",
+  "flow_p": "Without copying a single number.",
   "read_h": "Liest den Befund, wie er gedruckt ist",
   "read_p": "Eine Seite oder zwanzig, digital oder gescannt. Jedes Ergebnis behält Wert, Einheit und Referenzbereich und bekommt den Standardcode, an dem Health den Test erkennt.",
   "check_h": "Fragt nach, wenn etwas nicht stimmt",
@@ -19,6 +23,9 @@
   "languages_p": "Blut im Ausland abnehmen lassen? Der Befund muss nicht in der Sprache deines iPhone sein.",
   "price_h": "Der erste Befund ist kostenlos",
   "price_p": "Danach zahlst du einmal und importierst so viele, wie du willst. Kein Abo und keine Werbung.",
+  "faq_h": "Questions.",
+  "faq_p": "And if yours is not here, write to us.",
+  "end_h": "Your next lab report, straight into Health",
   "ui": {
     "lab": "Musterlabor",
     "person": "Maria Muster",
@@ -33,7 +40,10 @@
     "looks_right": "Stimmt so",
     "fix": "Korrigieren",
     "card": "Laborwerte",
-    "count": "{n} Ergebnisse"
+    "count": "{n} Ergebnisse",
+    "reading": "Reading your report",
+    "is_right": "Is this value right?",
+    "ready": "Your card is ready"
   },
   "guide_slug": "blutwerte-in-apple-health-eintragen",
   "guide": {
