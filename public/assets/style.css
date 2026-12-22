@@ -61,7 +61,7 @@ a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0
 [id] { scroll-margin-top: 1rem; }
 
 /* Home: the backdrop of the app, with its dots drawn by Horizon.astro. */
-.horizon { --reach: 92%; position: absolute; inset: 0; width: 100%; height: 100%; background: radial-gradient(ellipse var(--reach) 62% at 50% 108%, #ffffff 0 34%, #cfe3fa 46%, #7db4f2 57%, #1f5fdc 71%, #0d2f78 83%, #060709 100%) #060709; }
+.horizon { --reach: 92%; --rise: 62%; --sink: 108%; position: absolute; inset: 0; width: 100%; height: 100%; background: radial-gradient(ellipse var(--reach) var(--rise) at 50% var(--sink), #ffffff 0 34%, #cfe3fa 46%, #7db4f2 57%, #1f5fdc 71%, #0d2f78 83%, #060709 100%) #060709; }
 .hero { position: relative; overflow: hidden; background: #060709; color: #c9d6ee; }
 .hero-text { position: relative; padding-top: clamp(1.75rem, 4vw, 3.25rem); text-align: center; }
 .hero h1 { margin: 0 auto; max-width: 15em; color: #ffffff; font-size: clamp(2.0625rem, 5vw, 4rem); line-height: 1.1; letter-spacing: -0.02em; }
@@ -184,8 +184,8 @@ details[open] summary::after { content: "\2212"; }
 details p { margin: 0 0 1.25rem; max-width: 38rem; }
 
 /* The closing: the horizon again, wide enough to be white from side to side where the footer starts. */
-.closing { position: relative; height: clamp(36rem, 52vw, 44rem); background: #060709; text-align: center; }
-.closing .horizon { --reach: 155%; }
+.closing { position: relative; height: clamp(28rem, 44vw, 35rem); background: #060709; text-align: center; }
+.closing .horizon { --reach: 240%; --rise: 60%; --sink: 117%; }
 .closing .sheet { position: relative; padding-top: clamp(4.5rem, 9vw, 7rem); }
 .closing h2 { margin: 0 auto; max-width: 13em; color: #ffffff; font-size: clamp(2rem, 4.6vw, 3.5rem); line-height: 1.12; letter-spacing: -0.02em; }
 main:has(+ .closing) { padding-bottom: clamp(5rem, 10vw, 8.5rem); }
