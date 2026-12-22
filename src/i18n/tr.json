@@ -1,0 +1,183 @@
+{
+  "language_label": "Dil",
+  "home_link": "Ana sayfa",
+  "home_title": "Lab Import: PDF kan tahlilini Sağlık’a aktarın",
+  "home_description": "Lab Import, tahlil sonuçlarınızın PDF’ini iPhone’unuzda veya iPad’inizde okur ve sonuçları Apple Sağlık’a ekler. Hesap gerekmez, PDF hiçbir yere yüklenmez.",
+  "home_h1": "PDF tahlil sonuçlarınız Apple Sağlık’ta",
+  "home_lede": "Laboratuvarın verdiği PDF’i seçin. Lab Import her sonucu iPhone’unuzda veya iPad’inizde okur, siz de Sağlık’a eklersiniz.",
+  "home_soon": "Yakında iPhone ve iPad’de",
+  "home_store": "App Store’dan indirin",
+  "read_h": "Raporu basıldığı gibi okur",
+  "read_p": "Bir sayfa ya da yirmi, dijital ya da taranmış. Her sonuç değerini, birimini ve aralığını korur ve Sağlık’ın testi tanımasını sağlayan standart kodu alır.",
+  "check_h": "Bir şey ters görünürse sorar",
+  "check_p": "Kaybolmuş bir virgül ya da mart da nisan da olabilecek bir tarih tahmin edilmez. Değeri raporunuzdaki satırın yanında görür, kararı siz verirsiniz.",
+  "card_h": "Sonra Sağlık’a gider",
+  "card_p": "Sonuçlar, Sağlık’a eklediğiniz bir karta dönüşür. Bir sonucun dışarıda kalması gerekirse uygulama hangisi olduğunu ve nedenini söyler.",
+  "private_h": "PDF aygıtınızda kalır",
+  "private_p": "Hesap yok, sunucu yok. Okuyan, denetleyen ve kartı oluşturan iPhone’unuz veya iPad’inizdir.",
+  "languages_h": "27 dilde rapor",
+  "languages_p": "Başka bir ülkede kan tahlili mi yaptırdınız? Raporun iPhone’unuzun dilinde olması gerekmez.",
+  "price_h": "İlk rapor ücretsiz",
+  "price_p": "Sonrasında bir kez ödersiniz ve istediğiniz kadar rapor aktarırsınız. Abonelik yok, reklam yok.",
+  "ui": {
+    "lab": "Örnek Laboratuvarı",
+    "person": "Meryem Örnek",
+    "collected": "Numune alımı",
+    "test": "Test",
+    "result": "Sonuç",
+    "unit": "Birim",
+    "range": "Aralık",
+    "section": "Biyokimya",
+    "we_read": "Okunan",
+    "too_high": "İnandırıcı olamayacak kadar yüksek. Virgül eksik olabilir.",
+    "looks_right": "Doğru",
+    "fix": "Düzelt",
+    "card": "Tahlil sonuçları",
+    "count": "{n} sonuç"
+  },
+  "guide_slug": "kan-tahlili-sonuclari-iphone-saglik-ekleme",
+  "guide": {
+    "title": "Kan tahlili sonuçları iPhone’da Sağlık’a nasıl eklenir?",
+    "description": "Kan tahlili sonuçlarını iPhone’da Apple Sağlık’a eklemenin üç yolu: kurumunuzu bağlamak, raporun PDF’ini aktarmak veya bir değeri elle yazmak.",
+    "intro": "Üç yol var ve doğru olanı laboratuvarınızın size ne verdiğine bağlı: bağlı bir hesap, bir PDF ya da birkaç sayı.",
+    "sections": [
+      {
+        "h": "Hastaneniz veya laboratuvarınız Sağlık’a bağlanıyorsa",
+        "p": [
+          "En kolay yol budur, çünkü yeni sonuçlar kendiliğinden gelir. Her ülkede kullanılamaz ve listede yalnızca katılan kurumlar görünür."
+        ],
+        "steps": [
+          "Sağlık’ı açın ve fotoğrafınıza veya adınızın baş harflerine dokunun.",
+          "Sağlık kayıtlarına gidin ve bir hesap ekleyin.",
+          "Hastanenizi veya laboratuvarınızı arayın ve web sitesinde kullandığınız hesapla giriş yapın."
+        ]
+      },
+      {
+        "h": "Rapor PDF olarak elinizdeyse",
+        "p": [
+          "Lab Import, PDF’i Sağlık’ın kabul ettiği bir karta dönüştürür ve her sonucu yerine koyar."
+        ],
+        "steps": [
+          "PDF’i laboratuvarınızın web sitesinden veya e-postasından indirip Dosyalar’a kaydedin.",
+          "Lab Import’u açın ve PDF’i seçin.",
+          "Uygulamanın emin olamadığı değerleri kontrol edin.",
+          "Kartta yer alacak adınızı ve doğum tarihinizi onaylayın.",
+          "Kartı Sağlık’a ekleyin."
+        ]
+      },
+      {
+        "h": "Yalnızca bir iki değer varsa",
+        "p": [
+          "Sağlık bazı verileri elle yazmanıza izin verir: kategoriyi açın, ekleme düğmesine dokunun, tarihi ve değeri girin. Tek bir sayı için yeterlidir ama bütün bir rapor için yavaştır ve her testin bir kategorisi yoktur."
+        ]
+      },
+      {
+        "h": "Sonradan nerede bulunur",
+        "p": [
+          "Sağlık’ta laboratuvar sonuçlarını arayın. Her testin, zaman içinde eklediğiniz sonuçları gösteren kendi sayfası vardır."
+        ]
+      },
+      {
+        "h": "Sonuçlar ne anlama gelir",
+        "p": [
+          "Lab Import raporunuzda yazanı kopyalar. Yorumlamaz ve tıbbi tavsiye vermez. Bir sonuç sizi endişelendiriyorsa doktorunuzla konuşun."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Destek",
+    "description": "Lab Import yardımı: hangi raporları okur, yanlış bir sonuçta ne yapılır, satın alma nasıl geri yüklenir ve bize nasıl ulaşılır.",
+    "intro": "Sorunuz burada yoksa bize yazın: {mail}.",
+    "sections": [
+      {
+        "h": "Hangi raporları okuyabilir?",
+        "p": [
+          "Bir laboratuvarın, hastanenin veya kliniğin PDF’lerini, bu sitenin 27 dilinden herhangi birinde. Dijital veya taranmış olabilirler. Rapor yalnızca kâğıttaysa önce Dosyalar uygulamasıyla PDF olarak tarayın."
+        ]
+      },
+      {
+        "h": "Bir sonuç yanlış veya eksik",
+        "p": [
+          "Kartı Sağlık’a eklemeden önce uygulamada düzeltin. Standart kodu olmayan sonuçlar karta giremez, uygulama bunları listeler.",
+          "Aynı laboratuvarda yeniden olursa bize laboratuvarın ve testin adını yazın. Lütfen raporunuzu göndermeyin: ona ihtiyacımız yok ve özeldir."
+        ]
+      },
+      {
+        "h": "Satın almamı nasıl geri yüklerim?",
+        "p": [
+          "Yeni aygıtta satın alma ekranını açın ve Satın almayı geri yükle’ye dokunun. Ödeme yaptığınız Apple hesabını kullanın."
+        ]
+      },
+      {
+        "h": "Sonuçlarımı açıklıyor mu?",
+        "p": [
+          "Hayır. Lab Import sonuçları PDF’ten Sağlık’a taşır. Ne anlama geldiklerini doktorunuza sorun."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Güncelleme: 22 Aralık 2026",
+  "privacy_summary": [
+    "Hesap yok. E-postanızı veya bir parola istemiyoruz.",
+    "Bize ait bir sunucu yok. Raporlarınız aygıtınızda okunur ve bize hiç ulaşmaz.",
+    "Reklam yok, izleme yok."
+  ],
+  "privacy": {
+    "title": "Gizlilik",
+    "description": "Lab Import gizlilik politikası: hesap yok, bize ait sunucu yok. Tahlilleriniz iPhone’unuzda veya iPad’inizde okunur ve bize hiç ulaşmaz.",
+    "intro": "Lab Import tahlil raporlarını okur ve bunlar en özel belgeleriniz arasındadır. Bu yüzden her şey aygıtınızda olur.",
+    "sections": [
+      {
+        "h": "Raporlarınız",
+        "p": [
+          "Uygulama PDF’i iPhone’unuzda veya iPad’inizde okur. Sonuçlar, adınız ve doğum tarihiniz siz silene kadar uygulamada kalır. Biz bunları göremeyiz."
+        ]
+      },
+      {
+        "h": "Apple Sağlık",
+        "p": [
+          "Sonuçlar Sağlık’a ancak siz kartı eklediğinizde girer. O andan itibaren Sağlık onları Apple’ın gizlilik politikasına göre saklar: {apple}. Lab Import, Sağlık’ta zaten bulunanları okumaz."
+        ]
+      },
+      {
+        "h": "Kartı imzalayan anahtar",
+        "p": [
+          "Sağlık yalnızca imzalı kartları kabul eder. Uygulama anahtarı aygıtınızda oluşturur, anahtar zincirinde saklar ve hiçbir yere göndermez."
+        ]
+      },
+      {
+        "h": "Satın almalar",
+        "p": [
+          "Ödemeyi Apple yürütür. Banka kartınızı veya ödeme bilgilerinizi hiçbir zaman görmeyiz."
+        ]
+      },
+      {
+        "h": "Paylaştığınızda",
+        "p": [
+          "Bir kartı veya raporu paylaşırsanız seçtiğiniz uygulamaya veya kişiye gider."
+        ]
+      },
+      {
+        "h": "Çökme raporları",
+        "p": [
+          "Aygıtınızın ayarlarında analiz verilerini geliştiricilerle paylaşmayı kabul ettiyseniz Apple bize anonim çökme raporları gönderebilir. Bunlarda sonuçlarınız bulunmaz."
+        ]
+      },
+      {
+        "h": "Bu web sitesi",
+        "p": [
+          "labimport.app, GitHub Pages üzerinden sunulur. GitHub Pages, ziyaretleri güvenlik nedeniyle gizlilik bildirimine göre kaydeder: {github}. Site çerez veya analiz kullanmaz. Bir dil seçerseniz tarayıcınız bunu hatırlar."
+        ]
+      },
+      {
+        "h": "Değişiklikler ve iletişim",
+        "p": [
+          "Bunlardan biri değişirse bu sayfayı ve tarihini güncelleriz. Lab Import, Chubby Studio tarafından yapılmıştır. Gizlilikle ilgili sorularınız için {mail} adresine yazın."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Bu sayfayı Türkçe görüntüleyin",
+  "notice_close": "Kapat"
+}

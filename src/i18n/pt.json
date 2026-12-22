@@ -1,0 +1,183 @@
+{
+  "language_label": "Idioma",
+  "home_link": "Início",
+  "home_title": "Lab Import: análises em PDF para a app Saúde",
+  "home_description": "O Lab Import lê o PDF das suas análises no iPhone ou iPad e adiciona os resultados à app Saúde da Apple. Sem conta, e o PDF nunca é enviado para a internet.",
+  "home_h1": "As suas análises em PDF na app Saúde da Apple",
+  "home_lede": "Escolha o PDF que o laboratório lhe deu. O Lab Import lê todos os resultados no seu iPhone ou iPad e adiciona-os à app Saúde quando quiser.",
+  "home_soon": "Em breve no iPhone e no iPad",
+  "home_store": "Descarregar na App Store",
+  "read_h": "Lê o relatório tal como está impresso",
+  "read_p": "Uma página ou vinte, digital ou digitalizado. Cada resultado mantém o valor, a unidade e o intervalo, e recebe o código padrão com que a app Saúde reconhece a análise.",
+  "check_h": "Pergunta quando algo não bate certo",
+  "check_p": "Uma vírgula perdida ou uma data que tanto pode ser de março como de abril não se adivinham. Vê o valor ao lado dessa linha do relatório e decide.",
+  "card_h": "E daí para a app Saúde",
+  "card_p": "Os resultados tornam-se um cartão que adiciona à app Saúde. Se algum tiver de ficar de fora, a app diz-lhe qual e porquê.",
+  "private_h": "O PDF não sai do seu dispositivo",
+  "private_p": "Não há conta nem servidor. É o seu iPhone ou iPad que lê, verifica e cria o cartão.",
+  "languages_h": "Relatórios em 27 idiomas",
+  "languages_p": "Fez análises noutro país? O relatório não tem de estar no idioma do seu iPhone.",
+  "price_h": "O primeiro relatório é grátis",
+  "price_p": "Depois paga uma só vez e importa todos os que quiser. Sem subscrição e sem anúncios.",
+  "ui": {
+    "lab": "Laboratório Exemplo",
+    "person": "Maria Exemplo",
+    "collected": "Colheita",
+    "test": "Análise",
+    "result": "Resultado",
+    "unit": "Unidade",
+    "range": "Intervalo",
+    "section": "Bioquímica",
+    "we_read": "Lemos",
+    "too_high": "Demasiado alto para ser credível. Pode faltar uma vírgula.",
+    "looks_right": "Está certo",
+    "fix": "Corrigir",
+    "card": "Análises",
+    "count": "{n} resultados"
+  },
+  "guide_slug": "adicionar-analises-a-app-saude-iphone",
+  "guide": {
+    "title": "Como adicionar análises à app Saúde do iPhone",
+    "description": "Três formas de levar os resultados das análises para a app Saúde no iPhone: ligar o seu prestador, importar o PDF do relatório ou escrever um valor à mão.",
+    "intro": "Há três formas, e a melhor depende do que o laboratório lhe dá: uma conta ligada, um PDF ou um par de números.",
+    "sections": [
+      {
+        "h": "Se o seu hospital ou laboratório se liga à app Saúde",
+        "p": [
+          "É a forma mais cómoda, porque os novos resultados chegam sozinhos. Não está disponível em todos os países, e na lista só aparecem as entidades que participam."
+        ],
+        "steps": [
+          "Abra a app Saúde e toque na sua fotografia ou nas suas iniciais.",
+          "Vá aos registos médicos e adicione uma conta.",
+          "Procure o seu hospital ou laboratório e inicie sessão com a conta que usa no site dele."
+        ]
+      },
+      {
+        "h": "Se tem o relatório em PDF",
+        "p": [
+          "O Lab Import transforma o PDF num cartão que a app Saúde aceita, com cada resultado no seu lugar."
+        ],
+        "steps": [
+          "Descarregue o PDF do site ou do e-mail do laboratório e guarde-o em Ficheiros.",
+          "Abra o Lab Import e escolha o PDF.",
+          "Verifique os valores de que a app não teve a certeza.",
+          "Confirme o seu nome e a data de nascimento, que constam do cartão.",
+          "Adicione o cartão à app Saúde."
+        ]
+      },
+      {
+        "h": "Se são só um ou dois valores",
+        "p": [
+          "A app Saúde deixa escrever alguns dados à mão: abra a categoria, toque no botão de adicionar e introduza a data e o valor. Serve para um único número, mas é lento para um relatório inteiro, e nem todas as análises têm categoria."
+        ]
+      },
+      {
+        "h": "Onde os encontrar depois",
+        "p": [
+          "Na app Saúde, procure os resultados laboratoriais. Cada análise tem a sua página, com os resultados que foi adicionando."
+        ]
+      },
+      {
+        "h": "O que significam os resultados",
+        "p": [
+          "O Lab Import copia o que diz o relatório. Não o interpreta nem dá conselhos médicos. Se um resultado o preocupa, fale com o seu médico."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Suporte",
+    "description": "Ajuda com o Lab Import: que relatórios lê, o que fazer se um resultado estiver errado, como restaurar a compra e como nos contactar.",
+    "intro": "Se a sua pergunta não está aqui, escreva-nos para {mail}.",
+    "sections": [
+      {
+        "h": "Que relatórios consegue ler?",
+        "p": [
+          "PDF de um laboratório, hospital ou clínica, em qualquer dos 27 idiomas deste site. Podem ser digitais ou digitalizados. Se só tem o relatório em papel, digitalize-o primeiro para PDF com a app Ficheiros."
+        ]
+      },
+      {
+        "h": "Um resultado está errado ou falta",
+        "p": [
+          "Corrija-o na app antes de adicionar o cartão à app Saúde. Os resultados sem código padrão não podem ir no cartão, e a app mostra-lhe a lista.",
+          "Se voltar a acontecer com o mesmo laboratório, diga-nos o nome do laboratório e o da análise. Por favor, não nos envie o relatório: não precisamos dele e é privado."
+        ]
+      },
+      {
+        "h": "Como restauro a compra?",
+        "p": [
+          "Abra o ecrã de compra no novo dispositivo e toque em Restaurar compra. Use a conta Apple com que pagou."
+        ]
+      },
+      {
+        "h": "Explica os meus resultados?",
+        "p": [
+          "Não. O Lab Import passa os resultados do PDF para a app Saúde. Para saber o que significam, pergunte ao seu médico."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Atualizado a 22 de dezembro de 2026",
+  "privacy_summary": [
+    "Sem conta. Não pedimos e-mail nem palavra-passe.",
+    "Sem servidor nosso. Os seus relatórios são lidos no seu dispositivo e nunca chegam até nós.",
+    "Sem anúncios e sem rastreio."
+  ],
+  "privacy": {
+    "title": "Privacidade",
+    "description": "Política de privacidade do Lab Import: sem conta e sem servidor nosso. As suas análises são lidas no iPhone ou iPad e nunca chegam até nós.",
+    "intro": "O Lab Import lê análises clínicas, que estão entre os seus documentos mais privados. Por isso, tudo acontece no seu dispositivo.",
+    "sections": [
+      {
+        "h": "Os seus relatórios",
+        "p": [
+          "A app lê o PDF no seu iPhone ou iPad. Os resultados, o seu nome e a data de nascimento ficam guardados na app até os apagar. Nós não os podemos ver."
+        ]
+      },
+      {
+        "h": "App Saúde da Apple",
+        "p": [
+          "Os resultados só entram na app Saúde quando adiciona o cartão. A partir daí é a app Saúde que os guarda, segundo a política de privacidade da Apple: {apple}. O Lab Import não lê o que já tem na app Saúde."
+        ]
+      },
+      {
+        "h": "A chave que assina o cartão",
+        "p": [
+          "A app Saúde só aceita cartões assinados. O Lab Import cria a chave no seu dispositivo, guarda-a no porta-chaves e nunca a envia para lado nenhum."
+        ]
+      },
+      {
+        "h": "Compras",
+        "p": [
+          "A Apple trata do pagamento. Nunca vemos o seu cartão nem os seus dados de pagamento."
+        ]
+      },
+      {
+        "h": "Quando partilha",
+        "p": [
+          "Se partilhar um cartão ou um relatório, ele vai para a app ou pessoa que escolher."
+        ]
+      },
+      {
+        "h": "Relatórios de falhas",
+        "p": [
+          "Se aceitou, nas definições do dispositivo, partilhar dados de análise com os programadores, a Apple pode enviar-nos relatórios de falhas anónimos. Não contêm os seus resultados."
+        ]
+      },
+      {
+        "h": "Este site",
+        "p": [
+          "labimport.app é servido pelo GitHub Pages, que regista as visitas por segurança segundo a sua declaração de privacidade: {github}. O site não usa cookies nem ferramentas de análise. Se escolher um idioma, o navegador lembra-se dele."
+        ]
+      },
+      {
+        "h": "Alterações e contacto",
+        "p": [
+          "Se algo disto mudar, atualizaremos esta página e a data. O Lab Import é da Chubby Studio. Para qualquer dúvida sobre privacidade, escreva para {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Ver esta página em português",
+  "notice_close": "Fechar"
+}

@@ -1,0 +1,183 @@
+{
+  "language_label": "Kieli",
+  "home_link": "Etusivu",
+  "home_title": "Lab Import: verikokeet PDF:stä Terveyteen",
+  "home_description": "Lab Import lukee laboratoriotulostesi PDF:n iPhonessa tai iPadissa ja lisää tulokset Applen Terveys-appiin. Ei tiliä, eikä PDF:ää lähetetä minnekään.",
+  "home_h1": "Laboratoriotulokset PDF:stä Applen Terveys-appiin",
+  "home_lede": "Valitse laboratoriosta saamasi PDF. Lab Import lukee jokaisen tuloksen iPhonessasi tai iPadissasi, ja sinä lisäät ne Terveyteen.",
+  "home_soon": "Tulossa pian iPhonelle ja iPadille",
+  "home_store": "Lataa App Storesta",
+  "read_h": "Lukee tulokset niin kuin ne on painettu",
+  "read_p": "Yksi sivu tai kaksikymmentä, digitaalinen tai skannattu. Jokainen tulos säilyttää arvonsa, yksikkönsä ja viitevälinsä ja saa vakiokoodin, josta Terveys tunnistaa tutkimuksen.",
+  "check_h": "Kysyy, kun jokin ei täsmää",
+  "check_p": "Kadonnutta desimaalipilkkua tai päivämäärää, joka voi olla maalis- tai huhtikuussa, ei arvata. Näet arvon raportin rivin vieressä ja päätät itse.",
+  "card_h": "Ja sitten Terveyteen",
+  "card_p": "Tuloksista tulee kortti, jonka lisäät Terveyteen. Jos jokin tulos on jätettävä pois, appi kertoo mikä ja miksi.",
+  "private_h": "PDF pysyy laitteessasi",
+  "private_p": "Tiliä tai palvelinta ei ole. iPhonesi tai iPadisi lukee, tarkistaa ja luo kortin.",
+  "languages_h": "Tulokset 27 kielellä",
+  "languages_p": "Kävitkö verikokeessa toisessa maassa? Tulosten ei tarvitse olla iPhonesi kielellä.",
+  "price_h": "Ensimmäinen raportti on ilmainen",
+  "price_p": "Sen jälkeen maksat kerran ja tuot niin monta kuin haluat. Ei tilausta eikä mainoksia.",
+  "ui": {
+    "lab": "Esimerkkilaboratorio",
+    "person": "Maria Esimerkki",
+    "collected": "Näytteenotto",
+    "test": "Tutkimus",
+    "result": "Tulos",
+    "unit": "Yksikkö",
+    "range": "Viiteväli",
+    "section": "Kliininen kemia",
+    "we_read": "Luettu",
+    "too_high": "Liian suuri ollakseen uskottava. Desimaalipilkku saattaa puuttua.",
+    "looks_right": "Oikein",
+    "fix": "Korjaa",
+    "card": "Tulokset",
+    "count": "{n} tulosta"
+  },
+  "guide_slug": "lisaa-laboratoriotulokset-terveys-appiin-iphone",
+  "guide": {
+    "title": "Näin lisäät laboratoriotulokset iPhonen Terveys-appiin",
+    "description": "Kolme tapaa saada verikokeiden tulokset iPhonen Terveys-appiin: yhdistä hoitopaikka, tuo raportin PDF tai kirjoita arvo käsin.",
+    "intro": "Tapoja on kolme, ja sopiva riippuu siitä, mitä saat laboratoriosta: yhdistetyn tilin, PDF:n vai pari lukua.",
+    "sections": [
+      {
+        "h": "Jos sairaalasi tai laboratoriosi yhdistyy Terveyteen",
+        "p": [
+          "Tämä on helpointa, koska uudet tulokset tulevat itsestään. Se ei ole käytettävissä kaikissa maissa, ja luettelossa näkyvät vain mukana olevat hoitopaikat."
+        ],
+        "steps": [
+          "Avaa Terveys ja napauta kuvaasi tai nimikirjaimiasi.",
+          "Siirry terveystietoihin ja lisää tili.",
+          "Etsi sairaalasi tai laboratoriosi ja kirjaudu tilillä, jota käytät sen verkkosivuilla."
+        ]
+      },
+      {
+        "h": "Jos sinulla on tulokset PDF:nä",
+        "p": [
+          "Lab Import tekee PDF:stä kortin, jonka Terveys hyväksyy, ja jokainen tulos on paikallaan."
+        ],
+        "steps": [
+          "Lataa PDF laboratorion verkkosivuilta tai sähköpostista ja tallenna se Tiedostoihin.",
+          "Avaa Lab Import ja valitse PDF.",
+          "Tarkista arvot, joista appi ei ollut varma.",
+          "Vahvista nimesi ja syntymäaikasi, jotka tulevat korttiin.",
+          "Lisää kortti Terveyteen."
+        ]
+      },
+      {
+        "h": "Jos arvoja on vain yksi tai kaksi",
+        "p": [
+          "Terveyteen voi kirjoittaa joitakin tietoja käsin: avaa luokka, napauta lisäyspainiketta ja anna päivämäärä ja arvo. Yhteen lukuun se riittää, mutta koko raportille se on hidasta, eikä jokaisella tutkimuksella ole luokkaa."
+        ]
+      },
+      {
+        "h": "Mistä ne löytyvät myöhemmin",
+        "p": [
+          "Etsi Terveydestä laboratoriotulokset. Jokaisella tutkimuksella on oma sivunsa, jolla näkyvät ajan mittaan lisäämäsi tulokset."
+        ]
+      },
+      {
+        "h": "Mitä tulokset tarkoittavat",
+        "p": [
+          "Lab Import kopioi sen, mitä raportissa lukee. Se ei tulkitse sitä eikä anna lääketieteellisiä neuvoja. Jos jokin tulos huolestuttaa, puhu lääkärisi kanssa."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Tuki",
+    "description": "Apua Lab Importiin: mitä raportteja se lukee, mitä tehdä väärälle tulokselle, miten osto palautetaan ja miten meihin saa yhteyden.",
+    "intro": "Jos kysymystäsi ei ole täällä, kirjoita meille: {mail}.",
+    "sections": [
+      {
+        "h": "Mitä raportteja se osaa lukea?",
+        "p": [
+          "Laboratorion, sairaalan tai klinikan PDF:iä millä tahansa tämän sivuston 27 kielestä. Ne voivat olla digitaalisia tai skannattuja. Jos raportti on vain paperilla, skannaa se ensin PDF:ksi Tiedostot-apilla."
+        ]
+      },
+      {
+        "h": "Tulos on väärin tai puuttuu",
+        "p": [
+          "Korjaa se apissa ennen kuin lisäät kortin Terveyteen. Tulokset, joilla ei ole vakiokoodia, eivät voi olla kortissa, ja appi luettelee ne.",
+          "Jos sama toistuu saman laboratorion kanssa, kerro meille laboratorion ja tutkimuksen nimi. Älä lähetä meille raporttiasi: emme tarvitse sitä, ja se on yksityinen."
+        ]
+      },
+      {
+        "h": "Miten palautan ostoni?",
+        "p": [
+          "Avaa ostonäkymä uudessa laitteessa ja napauta Palauta osto. Käytä Apple-tiliä, jolla maksoit."
+        ]
+      },
+      {
+        "h": "Selittääkö se tulokseni?",
+        "p": [
+          "Ei. Lab Import siirtää tulokset PDF:stä Terveyteen. Kysy lääkäriltäsi, mitä ne tarkoittavat."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Päivitetty 22. joulukuuta 2026",
+  "privacy_summary": [
+    "Ei tiliä. Emme kysy sähköpostiasi tai salasanaa.",
+    "Ei omaa palvelinta. Raporttisi luetaan laitteessasi, eivätkä ne koskaan päädy meille.",
+    "Ei mainoksia eikä seurantaa."
+  ],
+  "privacy": {
+    "title": "Tietosuoja",
+    "description": "Lab Importin tietosuojakäytäntö: ei tiliä eikä omaa palvelinta. Laboratoriotuloksesi luetaan iPhonessa tai iPadissa, eivätkä ne koskaan päädy meille.",
+    "intro": "Lab Import lukee laboratoriotuloksia, jotka kuuluvat yksityisimpiin asiakirjoihisi. Siksi kaikki tapahtuu laitteessasi.",
+    "sections": [
+      {
+        "h": "Raporttisi",
+        "p": [
+          "Appi lukee PDF:n iPhonessasi tai iPadissasi. Tulokset, nimesi ja syntymäaikasi pysyvät apissa, kunnes poistat ne. Me emme näe niitä."
+        ]
+      },
+      {
+        "h": "Applen Terveys",
+        "p": [
+          "Tulokset siirtyvät Terveyteen vasta, kun lisäät kortin. Siitä lähtien Terveys säilyttää ne Applen tietosuojakäytännön mukaisesti: {apple}. Lab Import ei lue sitä, mitä Terveydessä jo on."
+        ]
+      },
+      {
+        "h": "Avain, joka allekirjoittaa kortin",
+        "p": [
+          "Terveys hyväksyy vain allekirjoitettuja kortteja. Appi luo avaimen laitteessasi, säilyttää sen avainnipussa eikä koskaan lähetä sitä minnekään."
+        ]
+      },
+      {
+        "h": "Ostot",
+        "p": [
+          "Apple hoitaa maksun. Emme koskaan näe maksukorttiasi tai maksutietojasi."
+        ]
+      },
+      {
+        "h": "Kun jaat",
+        "p": [
+          "Jos jaat kortin tai raportin, se menee valitsemallesi apille tai henkilölle."
+        ]
+      },
+      {
+        "h": "Kaatumisraportit",
+        "p": [
+          "Jos olet laitteesi asetuksissa sallinut analytiikkatietojen jakamisen kehittäjille, Apple voi lähettää meille nimettömiä kaatumisraportteja. Niissä ei ole tuloksiasi."
+        ]
+      },
+      {
+        "h": "Tämä sivusto",
+        "p": [
+          "labimport.app toimii GitHub Pagesissa, joka kirjaa käynnit turvallisuussyistä tietosuojalausuntonsa mukaisesti: {github}. Sivusto ei käytä evästeitä eikä analytiikkaa. Jos valitset kielen, selaimesi muistaa sen."
+        ]
+      },
+      {
+        "h": "Muutokset ja yhteystiedot",
+        "p": [
+          "Jos jokin tästä muuttuu, päivitämme tämän sivun ja sen päiväyksen. Lab Importin tekee Chubby Studio. Tietosuojaa koskevissa kysymyksissä kirjoita osoitteeseen {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Näytä tämä sivu suomeksi",
+  "notice_close": "Sulje"
+}

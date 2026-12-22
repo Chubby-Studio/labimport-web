@@ -1,0 +1,90 @@
+---
+import Base from "../../layouts/Base.astro";
+import Bar from "../../components/Bar.astro";
+import HealthCard from "../../components/HealthCard.astro";
+import Paper from "../../components/Paper.astro";
+import Result from "../../components/Result.astro";
+import Scale from "../../components/Scale.astro";
+import { LANGUAGES, alternates, codeFromParam, language, localized, pagePath, routeParam, texts } from "../../lib/i18n";
+import { row, type TestID } from "../../lib/sample";
+import { app, organization, website } from "../../lib/schema";
+import { appStoreURL } from "../../lib/store";
+
+export function getStaticPaths() {
+  return LANGUAGES.map((l) => ({ params: { lang: routeParam(l.code) } }));
+}
+
+const code = codeFromParam(Astro.params.lang);
+const t = texts(code);
+const inLanguage = language(code).hreflang;
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [organization, website(inLanguage), app(t.home_description, inLanguage)],
+};
+const tiles: TestID[] = ["glucose", "creatinine", "sodium", "potassium", "ferritin", "tsh"];
+const potassium = row(code, "potassium");
+---
+<Base code={code} page="home" title={t.home_title} description={t.home_description} path={localized(code)} alternates={alternates("home")} jsonLd={jsonLd}>
+  <div class="hero">
+    <Bar code={code} />
+    <div class="hero-grid sheet">
+      <div class="hero-text">
+        <h1 class="wide">{t.home_h1}</h1>
+        <p class="lede">{t.home_lede}</p>
+        {appStoreURL ? <a class="button" href={appStoreURL}>{t.home_store}</a> : <p class="soon">{t.home_soon}</p>}
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <Paper code={code} />
+        <Result code={code} id="tsh" />
+        <Result code={code} id="glucose" />
+      </div>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <section class="step">
+      <div class="step-text"><h2 class="wide">{t.read_h}</h2><p>{t.read_p}</p></div>
+      <div class="tiles" aria-hidden="true">
+        {tiles.map((id) => row(code, id)).map((r) => <span><small>{r.short}</small><span class="wide">{r.value}</span><small>{r.loinc}</small></span>)}
+      </div>
+    </section>
+
+    <section class="step flip">
+      <div class="step-text"><h2 class="wide">{t.check_h}</h2><p>{t.check_p}</p></div>
+      <div class="doubt-art" aria-hidden="true">
+        <div class="strip"><span>{potassium.name}</span><span>{potassium.value}</span><span>{potassium.unit}</span><span class="corners" /></div>
+        <div class="doubt-box">
+          <div class="doubt-head">
+            <span class="tag">K</span>
+            <span><span class="wide">{potassium.name}</span><small>{t.ui.we_read}</small></span>
+            <span class="read"><span class="wide">41</span> <small>{potassium.unit}</small></span>
+          </div>
+          <Scale position={8} ticks={40} from={0.12} to={0.23} doubt />
+          <small>{t.ui.too_high}</small>
+          <div class="choices"><span>{t.ui.looks_right}</span><span>{t.ui.fix}</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="step">
+      <div class="step-text"><h2 class="wide">{t.card_h}</h2><p>{t.card_p}</p><p><a href={pagePath(code, "guide")}>{t.guide.title}</a></p></div>
+      <div class="card-art" aria-hidden="true"><HealthCard code={code} /></div>
+    </section>
+
+    <section class="plain">
+      <h2 class="wide">{t.private_h}</h2>
+      <p>{t.private_p} <a href={pagePath(code, "privacy")}>{t.privacy.title}</a></p>
+    </section>
+
+    <section class="languages">
+      <h2 class="wide">{t.languages_h}</h2>
+      <p>{t.languages_p}</p>
+      <ul>{LANGUAGES.map((l) => <li><a href={localized(l.code)} hreflang={l.hreflang} lang={l.hreflang} aria-current={l.code === code ? "page" : undefined}>{l.name}</a></li>)}</ul>
+    </section>
+
+    <section class="price">
+      <h2 class="wide">{t.price_h}</h2>
+      <p>{t.price_p}</p>
+    </section>
+  </main>
+</Base>

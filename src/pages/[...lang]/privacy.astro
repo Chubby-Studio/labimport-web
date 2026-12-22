@@ -1,0 +1,15 @@
+---
+import Document from "../../components/Document.astro";
+import { LANGUAGES, codeFromParam, routeParam, texts } from "../../lib/i18n";
+
+export function getStaticPaths() {
+  return LANGUAGES.map((l) => ({ params: { lang: routeParam(l.code) } }));
+}
+
+const code = codeFromParam(Astro.params.lang);
+const t = texts(code);
+---
+<Document code={code} page="privacy">
+  <ul class="summary">{t.privacy_summary.map((item) => <li>{item}</li>)}</ul>
+  <p class="updated">{t.privacy_updated}</p>
+</Document>

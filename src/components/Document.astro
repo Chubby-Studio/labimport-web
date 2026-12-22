@@ -1,0 +1,54 @@
+---
+// A page of text: title, introduction and sections, each with paragraphs, numbered steps or both.
+import Base from "../layouts/Base.astro";
+import Bar from "./Bar.astro";
+import { EMAIL, alternates, pagePath, texts, type PageName } from "../lib/i18n";
+import { breadcrumbs } from "../lib/schema";
+
+interface Props {
+  code: string;
+  page: Exclude<PageName, "home">;
+  title?: string;
+}
+
+const { code, page, title } = Astro.props;
+const t = texts(code);
+const content = t[page];
+const path = pagePath(code, page);
+const jsonLd = {
+  "@context": "https://schema.org",
+  ...breadcrumbs([
+    { name: "Lab Import", path: pagePath(code, "home") },
+    { name: content.title, path },
+  ]),
+};
+// Texts are escaped; only the address and the links named here become HTML.
+const LINKS: Record<string, [string, string]> = {
+  mail: [`mailto:${EMAIL}`, EMAIL],
+  apple: ["https://www.apple.com/legal/privacy/", "apple.com/legal/privacy"],
+  github: ["https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement", "docs.github.com"],
+};
+const escape = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const html = (text: string) =>
+  escape(text).replace(/\{(\w+)\}/g, (_, key: string) => {
+    if (!LINKS[key]) throw new Error(`Unknown link {${key}} in ${code}.json`);
+    return `<a href="${LINKS[key][0]}">${LINKS[key][1]}</a>`;
+  });
+---
+<Base code={code} page={page} title={title ?? `${content.title} · Lab Import`} description={content.description} path={path} alternates={alternates(page)} jsonLd={jsonLd}>
+  <Bar code={code} />
+  <main class="document sheet">
+    <h1 class="wide">{content.title}</h1>
+    <div class="body">
+      <p class="intro" set:html={html(content.intro)} />
+      <slot />
+      {content.sections.map((s) => (
+        <section>
+          <h2>{s.h}</h2>
+          {s.p?.map((p) => <p set:html={html(p)} />)}
+          {s.steps && <ol>{s.steps.map((step) => <li set:html={html(step)} />)}</ol>}
+        </section>
+      ))}
+    </div>
+  </main>
+</Base>

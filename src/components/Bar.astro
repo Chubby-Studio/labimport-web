@@ -1,0 +1,7 @@
+---
+// The header of every page: the icon and the name, back to the home of the language.
+import { localized } from "../lib/i18n";
+
+const { code } = Astro.props as { code: string };
+---
+<header class="bar sheet"><a href={localized(code)}><img src="/assets/icon-512.png" alt="" width="36" height="36">Lab Import</a></header>

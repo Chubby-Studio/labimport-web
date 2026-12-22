@@ -1,0 +1,183 @@
+{
+  "language_label": "Langue",
+  "home_link": "Accueil",
+  "home_title": "Lab Import : analyses de sang en PDF vers Santé",
+  "home_description": "Lab Import lit le PDF de vos analyses sur votre iPhone ou iPad et ajoute les résultats à l’app Santé d’Apple. Sans compte, et le PDF n’est jamais envoyé en ligne.",
+  "home_h1": "Vos analyses en PDF dans l’app Santé d’Apple",
+  "home_lede": "Choisissez le PDF remis par votre laboratoire. Lab Import lit chaque résultat sur votre iPhone ou iPad, et vous les ajoutez à Santé.",
+  "home_soon": "Bientôt sur iPhone et iPad",
+  "home_store": "Télécharger dans l’App Store",
+  "read_h": "Il lit le compte rendu tel qu’il est imprimé",
+  "read_p": "Une page ou vingt, numérique ou scannée. Chaque résultat garde sa valeur, son unité et son intervalle, et reçoit le code standard qui permet à Santé de reconnaître l’analyse.",
+  "check_h": "Il demande quand quelque chose cloche",
+  "check_p": "Une virgule perdue ou une date qui pourrait être en mars ou en avril ne se devine pas. Vous voyez la valeur à côté de la ligne du compte rendu, et vous décidez.",
+  "card_h": "Et ensuite, dans Santé",
+  "card_p": "Les résultats deviennent une carte que vous ajoutez à Santé. Si un résultat doit être laissé de côté, l’app vous dit lequel et pourquoi.",
+  "private_h": "Le PDF reste sur votre appareil",
+  "private_p": "Il n’y a ni compte ni serveur. C’est votre iPhone ou iPad qui lit, vérifie et crée la carte.",
+  "languages_h": "Des comptes rendus en 27 langues",
+  "languages_p": "Une prise de sang faite à l’étranger ? Le compte rendu n’a pas besoin d’être dans la langue de votre iPhone.",
+  "price_h": "Le premier compte rendu est gratuit",
+  "price_p": "Ensuite, vous payez une seule fois et vous en importez autant que vous voulez. Sans abonnement et sans publicité.",
+  "ui": {
+    "lab": "Laboratoire Exemple",
+    "person": "Marie Exemple",
+    "collected": "Prélèvement",
+    "test": "Analyse",
+    "result": "Résultat",
+    "unit": "Unité",
+    "range": "Intervalle",
+    "section": "Biochimie",
+    "we_read": "Nous avons lu",
+    "too_high": "Trop élevé pour être crédible. Il manque peut-être une virgule.",
+    "looks_right": "C’est correct",
+    "fix": "Corriger",
+    "card": "Analyses",
+    "count": "{n} résultats"
+  },
+  "guide_slug": "ajouter-prise-de-sang-dans-sante-iphone",
+  "guide": {
+    "title": "Comment ajouter une prise de sang dans Santé sur iPhone",
+    "description": "Trois façons d’ajouter les résultats d’une prise de sang à l’app Santé sur iPhone : connecter votre établissement, importer le PDF ou saisir une valeur à la main.",
+    "intro": "Il y a trois façons de faire, et la bonne dépend de ce que donne votre laboratoire : un compte connecté, un PDF ou quelques chiffres.",
+    "sections": [
+      {
+        "h": "Si votre hôpital ou laboratoire se connecte à Santé",
+        "p": [
+          "C’est le plus simple, car les nouveaux résultats arrivent tout seuls. Ce n’est pas disponible dans tous les pays, et seuls les établissements participants figurent dans la liste."
+        ],
+        "steps": [
+          "Ouvrez Santé et touchez votre photo ou vos initiales.",
+          "Allez dans les dossiers médicaux et ajoutez un compte.",
+          "Cherchez votre hôpital ou laboratoire et connectez-vous avec le compte que vous utilisez sur son site."
+        ]
+      },
+      {
+        "h": "Si vous avez le compte rendu en PDF",
+        "p": [
+          "Lab Import transforme le PDF en une carte que Santé accepte, avec chaque résultat à sa place."
+        ],
+        "steps": [
+          "Téléchargez le PDF depuis le site ou l’e-mail de votre laboratoire et enregistrez-le dans Fichiers.",
+          "Ouvrez Lab Import et choisissez le PDF.",
+          "Vérifiez les valeurs dont l’app n’était pas sûre.",
+          "Confirmez votre nom et votre date de naissance, qui figurent sur la carte.",
+          "Ajoutez la carte à Santé."
+        ]
+      },
+      {
+        "h": "S’il n’y a qu’une ou deux valeurs",
+        "p": [
+          "Santé permet de saisir certaines données à la main : ouvrez la catégorie, touchez le bouton d’ajout, puis indiquez la date et la valeur. C’est pratique pour un seul chiffre, mais long pour un compte rendu entier, et toutes les analyses n’ont pas de catégorie."
+        ]
+      },
+      {
+        "h": "Où les retrouver ensuite",
+        "p": [
+          "Dans Santé, cherchez les résultats de laboratoire. Chaque analyse a sa page, avec les résultats ajoutés au fil du temps."
+        ]
+      },
+      {
+        "h": "Ce que signifient les résultats",
+        "p": [
+          "Lab Import recopie ce que dit votre compte rendu. Il ne l’interprète pas et ne donne pas de conseil médical. Si un résultat vous inquiète, parlez-en à votre médecin."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Assistance",
+    "description": "Aide pour Lab Import : quels comptes rendus il lit, que faire si un résultat est faux, comment restaurer votre achat et comment nous écrire.",
+    "intro": "Si votre question n’est pas ici, écrivez-nous à {mail}.",
+    "sections": [
+      {
+        "h": "Quels comptes rendus peut-il lire ?",
+        "p": [
+          "Les PDF d’un laboratoire, d’un hôpital ou d’une clinique, dans l’une des 27 langues de ce site. Ils peuvent être numériques ou scannés. Si vous n’avez que le papier, scannez-le d’abord en PDF avec l’app Fichiers."
+        ]
+      },
+      {
+        "h": "Un résultat est faux ou manque",
+        "p": [
+          "Corrigez-le dans l’app avant d’ajouter la carte à Santé. Les résultats sans code standard ne peuvent pas figurer sur la carte, et l’app en donne la liste.",
+          "Si cela se reproduit avec le même laboratoire, indiquez-nous son nom et celui de l’analyse. Merci de ne pas nous envoyer votre compte rendu : nous n’en avons pas besoin et il est privé."
+        ]
+      },
+      {
+        "h": "Comment restaurer mon achat ?",
+        "p": [
+          "Ouvrez l’écran d’achat sur le nouvel appareil et touchez Restaurer l’achat. Utilisez le compte Apple avec lequel vous avez payé."
+        ]
+      },
+      {
+        "h": "Explique-t-il mes résultats ?",
+        "p": [
+          "Non. Lab Import transfère les résultats du PDF vers Santé. Pour savoir ce qu’ils signifient, demandez à votre médecin."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Mis à jour le 22 décembre 2026",
+  "privacy_summary": [
+    "Pas de compte. Nous ne demandons ni e-mail ni mot de passe.",
+    "Pas de serveur à nous. Vos comptes rendus sont lus sur votre appareil et ne nous parviennent jamais.",
+    "Ni publicité ni suivi."
+  ],
+  "privacy": {
+    "title": "Confidentialité",
+    "description": "Politique de confidentialité de Lab Import : ni compte ni serveur à nous. Vos analyses sont lues sur votre iPhone ou iPad et ne nous parviennent jamais.",
+    "intro": "Lab Import lit des analyses médicales, qui comptent parmi vos documents les plus privés. C’est pourquoi tout se passe sur votre appareil.",
+    "sections": [
+      {
+        "h": "Vos comptes rendus",
+        "p": [
+          "L’app lit le PDF sur votre iPhone ou iPad. Les résultats, votre nom et votre date de naissance sont conservés dans l’app jusqu’à ce que vous les supprimiez. Nous ne pouvons pas les voir."
+        ]
+      },
+      {
+        "h": "Santé d’Apple",
+        "p": [
+          "Les résultats n’entrent dans Santé que lorsque vous ajoutez la carte. Santé les conserve ensuite selon la politique de confidentialité d’Apple : {apple}. Lab Import ne lit pas ce que Santé contient déjà."
+        ]
+      },
+      {
+        "h": "La clé qui signe la carte",
+        "p": [
+          "Santé n’accepte que les cartes signées. L’app crée la clé sur votre appareil, la garde dans le trousseau et ne l’envoie jamais nulle part."
+        ]
+      },
+      {
+        "h": "Achats",
+        "p": [
+          "Apple gère le paiement. Nous ne voyons jamais votre carte bancaire ni vos informations de paiement."
+        ]
+      },
+      {
+        "h": "Quand vous partagez",
+        "p": [
+          "Si vous partagez une carte ou un compte rendu, il va à l’app ou à la personne que vous choisissez."
+        ]
+      },
+      {
+        "h": "Rapports de plantage",
+        "p": [
+          "Si vous avez accepté, dans les réglages de votre appareil, de partager des données d’analyse avec les développeurs, Apple peut nous envoyer des rapports de plantage anonymes. Ils ne contiennent pas vos résultats."
+        ]
+      },
+      {
+        "h": "Ce site",
+        "p": [
+          "labimport.app est hébergé par GitHub Pages, qui enregistre les visites pour des raisons de sécurité selon sa déclaration de confidentialité : {github}. Le site n’utilise ni cookies ni outil de mesure d’audience. Si vous choisissez une langue, votre navigateur la retient."
+        ]
+      },
+      {
+        "h": "Modifications et contact",
+        "p": [
+          "Si quelque chose change, nous mettrons à jour cette page et sa date. Lab Import est créé par Chubby Studio. Pour toute question sur la confidentialité, écrivez à {mail}."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Voir cette page en français",
+  "notice_close": "Fermer"
+}

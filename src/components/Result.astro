@@ -1,0 +1,13 @@
+---
+// One result as the app shows it: abbreviation, name, value and ruler.
+import { row, type TestID } from "../lib/sample";
+import Scale from "./Scale.astro";
+
+const { code, id } = Astro.props as { code: string; id: TestID };
+const r = row(code, id);
+---
+<div class="result">
+  <span class="tag">{r.short}</span>
+  <span class="result-text"><span class="result-name">{r.name}</span><span><span class="wide figure">{r.value}</span> <small>{r.unit}</small></span></span>
+  <Scale position={r.position} />
+</div>

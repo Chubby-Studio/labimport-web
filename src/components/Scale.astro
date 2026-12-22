@@ -1,0 +1,19 @@
+---
+// The ruler of a result: ticks, the ones inside the range in blue, and the value as a needle.
+interface Props {
+  // Where the value falls, with 0 and 1 at the ends of the range.
+  position: number;
+  ticks?: number;
+  // The part of the ruler the range takes, from 0 to 1.
+  from?: number;
+  to?: number;
+  doubt?: boolean;
+}
+
+const { position, ticks = 12, from = 0.2, to = 0.8, doubt = false } = Astro.props;
+const needle = Math.min(0.99, from + position * (to - from));
+---
+<span class:list={["scale", { doubt }]} aria-hidden="true">
+  {Array.from({ length: ticks }, (_, i) => i / (ticks - 1)).map((at) => <i class:list={{ in: at >= from && at <= to }} />)}
+  <b style={`left:${(needle * 100).toFixed(1)}%`} />
+</span>

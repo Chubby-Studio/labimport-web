@@ -1,0 +1,183 @@
+{
+  "language_label": "Sprog",
+  "home_link": "Forside",
+  "home_title": "Lab Import: blodprøver fra PDF til Sundhed",
+  "home_description": "Lab Import læser PDF’en med dine prøvesvar på din iPhone eller iPad og føjer resultaterne til Apple Sundhed. Ingen konto, og PDF’en bliver aldrig uploadet.",
+  "home_h1": "Prøvesvar fra PDF til Apple Sundhed",
+  "home_lede": "Vælg den PDF, du fik fra laboratoriet. Lab Import læser hvert resultat på din iPhone eller iPad, og du føjer dem til Sundhed.",
+  "home_soon": "Kommer snart til iPhone og iPad",
+  "home_store": "Hent i App Store",
+  "read_h": "Læser prøvesvaret, som det er trykt",
+  "read_p": "Én side eller tyve, digitalt eller scannet. Hvert resultat beholder sin værdi, enhed og sit referenceinterval og får den standardkode, som Sundhed genkender prøven på.",
+  "check_h": "Spørger, når noget ikke passer",
+  "check_p": "Et forsvundet komma eller en dato, der kan være i marts eller april, bliver aldrig gættet. Du ser værdien ved siden af linjen i prøvesvaret, og du bestemmer.",
+  "card_h": "Og så ind i Sundhed",
+  "card_p": "Resultaterne bliver til et kort, som du føjer til Sundhed. Hvis et resultat må udelades, siger appen hvilket og hvorfor.",
+  "private_h": "PDF’en bliver på din enhed",
+  "private_p": "Der er ingen konto og ingen server. Din iPhone eller iPad læser, kontrollerer og laver kortet.",
+  "languages_h": "Prøvesvar på 27 sprog",
+  "languages_p": "Fået taget blodprøve i et andet land? Prøvesvaret behøver ikke være på samme sprog som din iPhone.",
+  "price_h": "Det første prøvesvar er gratis",
+  "price_p": "Derefter betaler du én gang og importerer så mange, du vil. Intet abonnement og ingen reklamer.",
+  "ui": {
+    "lab": "Eksempellaboratoriet",
+    "person": "Maria Eksempel",
+    "collected": "Prøvetagning",
+    "test": "Analyse",
+    "result": "Resultat",
+    "unit": "Enhed",
+    "range": "Reference",
+    "section": "Klinisk kemi",
+    "we_read": "Vi læste",
+    "too_high": "For højt til at være troværdigt. Der mangler måske et komma.",
+    "looks_right": "Det passer",
+    "fix": "Ret",
+    "card": "Prøvesvar",
+    "count": "{n} resultater"
+  },
+  "guide_slug": "foj-blodprovesvar-til-sundhed-iphone",
+  "guide": {
+    "title": "Sådan føjer du blodprøvesvar til Sundhed på iPhone",
+    "description": "Tre måder at få blodprøvesvar ind i Apple Sundhed på iPhone: tilslut dit behandlingssted, importer prøvesvarets PDF, eller skriv en værdi i hånden.",
+    "intro": "Der er tre måder, og den rigtige afhænger af, hvad du får fra laboratoriet: en tilsluttet konto, en PDF eller et par tal.",
+    "sections": [
+      {
+        "h": "Hvis dit hospital eller laboratorium er tilsluttet Sundhed",
+        "p": [
+          "Det er det nemmeste, fordi nye resultater kommer af sig selv. Det findes ikke i alle lande, og kun de steder, der deltager, står på listen."
+        ],
+        "steps": [
+          "Åbn Sundhed, og tryk på dit billede eller dine initialer.",
+          "Gå til sundhedsjournalerne, og tilføj en konto.",
+          "Find dit hospital eller laboratorium, og log ind med den konto, du bruger på deres websted."
+        ]
+      },
+      {
+        "h": "Hvis du har prøvesvaret som PDF",
+        "p": [
+          "Lab Import laver PDF’en om til et kort, som Sundhed accepterer, med hvert resultat på sin plads."
+        ],
+        "steps": [
+          "Hent PDF’en fra laboratoriets websted eller mail, og gem den i Arkiver.",
+          "Åbn Lab Import, og vælg PDF’en.",
+          "Kontrollér de værdier, appen var i tvivl om.",
+          "Bekræft dit navn og din fødselsdato, som står på kortet.",
+          "Føj kortet til Sundhed."
+        ]
+      },
+      {
+        "h": "Hvis det kun er en eller to værdier",
+        "p": [
+          "I Sundhed kan du skrive nogle data i hånden: åbn kategorien, tryk på knappen til at tilføje, og angiv dato og værdi. Det er fint til et enkelt tal, men langsomt til et helt prøvesvar, og ikke alle analyser har en kategori."
+        ]
+      },
+      {
+        "h": "Hvor du finder dem bagefter",
+        "p": [
+          "Find laboratorieresultaterne i Sundhed. Hver analyse har sin egen side med de resultater, du har tilføjet over tid."
+        ]
+      },
+      {
+        "h": "Hvad resultaterne betyder",
+        "p": [
+          "Lab Import kopierer det, der står i dit prøvesvar. Appen fortolker det ikke og giver ikke lægelige råd. Tal med din læge, hvis et resultat bekymrer dig."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Support",
+    "description": "Hjælp til Lab Import: hvilke prøvesvar appen læser, hvad du gør, hvis et resultat er forkert, hvordan du gendanner dit køb, og hvordan du kontakter os.",
+    "intro": "Hvis dit spørgsmål ikke er her, så skriv til os på {mail}.",
+    "sections": [
+      {
+        "h": "Hvilke prøvesvar kan den læse?",
+        "p": [
+          "PDF’er fra et laboratorium, et hospital eller en klinik på et af webstedets 27 sprog. De kan være digitale eller scannede. Har du kun prøvesvaret på papir, så scan det først til PDF med appen Arkiver."
+        ]
+      },
+      {
+        "h": "Et resultat er forkert eller mangler",
+        "p": [
+          "Ret det i appen, før du føjer kortet til Sundhed. Resultater uden standardkode kan ikke komme på kortet, og appen viser dem på en liste.",
+          "Hvis det sker igen med samme laboratorium, så fortæl os navnet på laboratoriet og analysen. Send os ikke dit prøvesvar: vi har ikke brug for det, og det er privat."
+        ]
+      },
+      {
+        "h": "Hvordan gendanner jeg mit køb?",
+        "p": [
+          "Åbn købsskærmen på den nye enhed, og tryk på Gendan køb. Brug den Apple-konto, du betalte med."
+        ]
+      },
+      {
+        "h": "Forklarer den mine resultater?",
+        "p": [
+          "Nej. Lab Import flytter resultaterne fra PDF’en til Sundhed. Spørg din læge, hvad de betyder."
+        ]
+      }
+    ]
+  },
+  "privacy_updated": "Opdateret 22. december 2026",
+  "privacy_summary": [
+    "Ingen konto. Vi beder ikke om din mail eller en adgangskode.",
+    "Ingen server hos os. Dine prøvesvar læses på din enhed og når aldrig frem til os.",
+    "Ingen reklamer og ingen sporing."
+  ],
+  "privacy": {
+    "title": "Privatliv",
+    "description": "Privatlivspolitik for Lab Import: ingen konto og ingen server hos os. Dine prøvesvar læses på din iPhone eller iPad og når aldrig frem til os.",
+    "intro": "Lab Import læser prøvesvar, som hører til dine mest private dokumenter. Derfor sker alt på din enhed.",
+    "sections": [
+      {
+        "h": "Dine prøvesvar",
+        "p": [
+          "Appen læser PDF’en på din iPhone eller iPad. Resultaterne, dit navn og din fødselsdato bliver i appen, indtil du sletter dem. Vi kan ikke se dem."
+        ]
+      },
+      {
+        "h": "Apple Sundhed",
+        "p": [
+          "Resultaterne kommer først ind i Sundhed, når du tilføjer kortet. Derefter opbevares de af Sundhed efter Apples privatlivspolitik: {apple}. Lab Import læser ikke det, du allerede har i Sundhed."
+        ]
+      },
+      {
+        "h": "Nøglen, der signerer kortet",
+        "p": [
+          "Sundhed accepterer kun signerede kort. Appen opretter nøglen på din enhed, gemmer den i nøgleringen og sender den aldrig nogen steder hen."
+        ]
+      },
+      {
+        "h": "Køb",
+        "p": [
+          "Apple står for betalingen. Vi ser aldrig dit betalingskort eller dine betalingsoplysninger."
+        ]
+      },
+      {
+        "h": "Når du deler",
+        "p": [
+          "Hvis du deler et kort eller et prøvesvar, går det til den app eller person, du vælger."
+        ]
+      },
+      {
+        "h": "Nedbrudsrapporter",
+        "p": [
+          "Hvis du i enhedens indstillinger har accepteret at dele analysedata med udviklere, kan Apple sende os anonyme nedbrudsrapporter. De indeholder ikke dine resultater."
+        ]
+      },
+      {
+        "h": "Dette websted",
+        "p": [
+          "labimport.app ligger på GitHub Pages, som af sikkerhedshensyn logger besøg efter sin privatlivserklæring: {github}. Webstedet bruger ingen cookies og ingen statistik. Hvis du vælger et sprog, husker din browser det."
+        ]
+      },
+      {
+        "h": "Ændringer og kontakt",
+        "p": [
+          "Hvis noget af dette ændrer sig, opdaterer vi siden og dens dato. Lab Import er lavet af Chubby Studio. Skriv til {mail}, hvis du har spørgsmål om privatliv."
+        ]
+      }
+    ]
+  },
+  "notice_link": "Se denne side på dansk",
+  "notice_close": "Luk"
+}
