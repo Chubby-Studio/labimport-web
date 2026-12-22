@@ -16,9 +16,9 @@
   "check_h": "Pregunta cuando algo no cuadra",
   "check_p": "Una coma perdida o una fecha que podría ser de marzo o de abril no se adivinan. Ves el valor junto a esa línea de tu informe y decides tú.",
   "card_h": "Y de ahí, a Salud",
-  "card_p": "Los resultados se convierten en una tarjeta que añades a Salud. Si alguno tiene que quedarse fuera, la app te dice cuál y por qué.",
+  "card_p": "Cuando todo está bien, tocas un botón y se abre Salud con tus resultados listos para guardar. Si alguno tiene que quedarse fuera, la app te dice cuál y por qué.",
   "private_h": "El PDF no sale de tu dispositivo",
-  "private_p": "No hay cuenta y el informe no se envía a ningún servidor. Tu iPhone o tu iPad lee el informe, lo comprueba y crea la tarjeta.",
+  "private_p": "No hay cuenta y el informe no se envía a ningún servidor. Tu iPhone o tu iPad lo lee, lo comprueba y prepara los resultados para Salud.",
   "languages_h": "Informes en 27 idiomas",
   "languages_p": "¿Te hiciste un análisis en otro país? El informe no tiene que estar en el idioma de tu iPhone.",
   "price_h": "El primer informe es gratis",
@@ -43,7 +43,7 @@
     "count": "{n} resultados",
     "reading": "Leyendo tu informe",
     "is_right": "¿Es correcto este valor?",
-    "ready": "Tu tarjeta está lista"
+    "ready": "Todo listo para Salud"
   },
   "guide_slug": "anadir-analitica-a-salud-iphone",
   "guide": {
@@ -65,14 +65,14 @@
       {
         "h": "Si tienes el informe en PDF",
         "p": [
-          "Lab Import convierte el PDF en una tarjeta que Salud acepta, con cada resultado en su sitio."
+          "Lab Import convierte el PDF en resultados que Salud entiende, cada uno en su sitio."
         ],
         "steps": [
           "Descarga el PDF de la web o del correo de tu laboratorio y guárdalo en Archivos.",
           "Abre Lab Import y elige el PDF.",
           "Revisa los valores que la app no ha leído con seguridad.",
-          "Confirma tu nombre y tu fecha de nacimiento, que van en la tarjeta.",
-          "Añade la tarjeta a Salud."
+          "Confirma tu nombre y tu fecha de nacimiento, que Salud guarda con los resultados.",
+          "Añade los resultados a Salud."
         ]
       },
       {
@@ -109,7 +109,7 @@
       {
         "h": "Un resultado está mal o falta",
         "p": [
-          "Corrígelo en la app antes de añadir la tarjeta a Salud. Los resultados sin código estándar no pueden ir en la tarjeta, y la app te los enumera.",
+          "Corrígelo en la app antes de añadir los resultados a Salud. Los que no tienen código estándar no pueden entrar en Salud, y la app te los enumera.",
           "Si vuelve a pasar con el mismo laboratorio, dinos el nombre del laboratorio y el de la prueba. No nos envíes tu informe, por favor: no lo necesitamos y es privado."
         ]
       },
@@ -148,13 +148,13 @@
       {
         "h": "Apple Salud",
         "p": [
-          "Los resultados entran en Salud solo cuando añades la tarjeta. A partir de ahí los guarda Salud, según la política de privacidad de Apple: {apple}. Lab Import no lee lo que ya tienes en Salud."
+          "Los resultados entran en Salud solo cuando tú los añades. A partir de ahí los guarda Salud, según la política de privacidad de Apple: {apple}. Lab Import no lee lo que ya tienes en Salud."
         ]
       },
       {
-        "h": "La clave que firma la tarjeta",
+        "h": "La clave que firma tus resultados",
         "p": [
-          "Salud solo acepta tarjetas firmadas. La app crea la clave en tu dispositivo, la guarda en el llavero y nunca la envía a ningún sitio."
+          "Salud solo acepta resultados con una firma digital, que demuestra que nadie los ha cambiado. La app crea la clave en tu dispositivo, la guarda en el llavero y nunca la envía a ningún sitio."
         ]
       },
       {
@@ -173,7 +173,7 @@
       {
         "h": "Cuando compartes",
         "p": [
-          "Si compartes una tarjeta o un informe, va a la app o a la persona que elijas."
+          "Si compartes tus resultados o un informe, van a la app o a la persona que elijas."
         ]
       },
       {

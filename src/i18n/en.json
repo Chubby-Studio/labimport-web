@@ -16,9 +16,9 @@
   "check_h": "It asks when something looks wrong",
   "check_p": "A lost decimal point or a date that could be March or April is never guessed. You see the value beside that line of your report, and you decide.",
   "card_h": "Then it goes to Health",
-  "card_p": "The results become one card that you add to Health. If a result has to be left out, the app tells you which one and why.",
+  "card_p": "When everything is right, you tap a button and Health opens with your results ready to save. If one has to be left out, the app tells you which one and why.",
   "private_h": "The PDF stays on your device",
-  "private_p": "There is no account, and your report is not sent to any server. Your iPhone or iPad does the reading, the checking and the card.",
+  "private_p": "There is no account, and your report is not sent to any server. Your iPhone or iPad reads it, checks it and gets the results ready for Health.",
   "languages_h": "Reports in 27 languages",
   "languages_p": "Had a blood test in another country? The report does not have to be in the language of your iPhone.",
   "price_h": "Your first report is free",
@@ -43,7 +43,7 @@
     "count": "{n} results",
     "reading": "Reading your report",
     "is_right": "Is this value right?",
-    "ready": "Your card is ready"
+    "ready": "Ready for Health"
   },
   "guide_slug": "add-lab-results-to-apple-health",
   "guide": {
@@ -65,14 +65,14 @@
       {
         "h": "If you have the report as a PDF",
         "p": [
-          "Lab Import turns the PDF into a card that Health accepts, with every result in its place."
+          "Lab Import turns the PDF into results that Health understands, each one in its place."
         ],
         "steps": [
           "Download the PDF from the website or email of your lab and save it in Files.",
           "Open Lab Import and choose the PDF.",
           "Check the values the app was not sure about.",
-          "Confirm your name and date of birth, which go on the card.",
-          "Add the card to Health."
+          "Confirm your name and date of birth, which Health saves with the results.",
+          "Add the results to Health."
         ]
       },
       {
@@ -109,7 +109,7 @@
       {
         "h": "A result is wrong or missing",
         "p": [
-          "Correct it in the app before you add the card to Health. Results without a standard code cannot go on the card, and the app lists them.",
+          "Correct it in the app before you add the results to Health. Results without a standard code cannot go into Health, and the app lists them.",
           "If it happens again with the same lab, tell us the name of the lab and of the test. Please do not send us your report: we do not need it, and it is private."
         ]
       },
@@ -148,13 +148,13 @@
       {
         "h": "Apple Health",
         "p": [
-          "The results go into Health only when you add the card. From then on Health stores them, under Apple's privacy policy: {apple}. Lab Import does not read what you already have in Health."
+          "The results go into Health only when you add them. From then on Health stores them, under Apple's privacy policy: {apple}. Lab Import does not read what you already have in Health."
         ]
       },
       {
-        "h": "The key that signs the card",
+        "h": "The key that signs your results",
         "p": [
-          "Health only accepts signed cards. The app creates the key on your device, keeps it in the keychain and never sends it anywhere."
+          "Health only accepts results with a digital signature, which shows that nobody has changed them. The app creates the key on your device, keeps it in the keychain and never sends it anywhere."
         ]
       },
       {
@@ -173,7 +173,7 @@
       {
         "h": "When you share",
         "p": [
-          "If you share a card or a report, it goes to the app or person you choose."
+          "If you share your results or a report, they go to the app or person you choose."
         ]
       },
       {
