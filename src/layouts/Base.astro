@@ -17,7 +17,7 @@ const { code, title, description, path, alternates, page, jsonLd } = Astro.props
 const lang = language(code);
 const t = texts(code);
 const url = SITE + path;
-const image = `${SITE}/assets/og/${code}.jpg`;
+const image = `${SITE}/assets/og/${code}.jpg?v=2`;
 const xDefault = alternates.find((a) => a.code === "en");
 const links = [
   { page: "guide", label: t.guide.title },

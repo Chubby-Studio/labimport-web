@@ -32,7 +32,8 @@ prefers another language, a notice offers it.
   and the rest Roboto Flex, whose license is in the same folder.
 - `tools/frames.mjs`: puts a capture of the app inside the picture of a real iPhone. The pictures are
   not in the repository; `FRAMES` is the folder that has them.
-- `tools/og.mjs`: renders the social previews. Run it again after changing a `home_h1`.
+- `tools/og.mjs`: renders the social previews from the built home. Run it again after changing a
+  `home_h1` or the header, and raise the version of the image in `Base.astro`, since apps keep the old one.
 
 ## Translations
 
