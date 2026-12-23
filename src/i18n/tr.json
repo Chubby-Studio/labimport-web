@@ -107,7 +107,7 @@
         "h": "Bir sonuç yanlış veya eksik",
         "p": [
           "Sonuçları Sağlık’a eklemeden önce uygulamada düzeltin. Bazı testler Sağlık’a eklenemez, uygulama hangileri olduğunu söyler.",
-          "Aynı laboratuvarda yeniden olursa bize laboratuvarın ve testin adını yazın. Lütfen raporunuzu göndermeyin: ona ihtiyacımız yok ve özeldir."
+          "Aynı laboratuvarda yeniden olursa uygulamada Ayarlar’ı açıp Sorun bildir’e dokunun. Uygulama, sonuç ve ad içermeyen bir tanılama raporuyla bize bir e-posta hazırlar. PDF’i eklemek isteğe bağlıdır: hatayı bulmamıza yardımcı olur ama hassas bilgiler içerir."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Güncelleme: 23 Aralık 2026",
   "privacy_summary": [
     "Hesap yok. E-postanızı veya bir parola istemiyoruz.",
-    "Bize ait bir sunucu yok. Raporlarınız aygıtınızda okunur ve bize hiç ulaşmaz.",
+    "Bize ait bir sunucu yok. Raporlarınız aygıtınızda okunur ve yalnızca siz gönderirseniz bize ulaşır.",
     "İki dış hizmet, satın almalar ve uygulamanın kullanımı hakkında veri alır. Raporlarınızı veya sonuçlarınızı hiçbir zaman almazlar.",
     "Reklam yok, izleme yok."
   ],
   "privacy": {
     "title": "Gizlilik",
-    "description": "Lab Import gizlilik politikası: hesap yok, bize ait sunucu yok. Tahlilleriniz iPhone’unuzda veya iPad’inizde okunur ve bize hiç ulaşmaz.",
-    "intro": "Lab Import tahlil raporlarını okur ve bunlar en özel belgeleriniz arasındadır. Bu yüzden aygıtınızda okunur ve bize hiç ulaşmaz.",
+    "description": "Lab Import gizlilik politikası: hesap yok, bize ait sunucu yok. Tahlilleriniz iPhone’unuzda veya iPad’inizde okunur ve yalnızca siz gönderirseniz bize ulaşır.",
+    "intro": "Lab Import tahlil raporlarını okur ve bunlar en özel belgeleriniz arasındadır. Bu yüzden aygıtınızda okunur ve yalnızca siz gönderirseniz bize ulaşır.",
     "sections": [
       {
         "h": "Raporlarınız",
@@ -171,6 +171,14 @@
         "h": "Paylaştığınızda",
         "p": [
           "Sonuçlarınızı veya bir raporu paylaşırsanız seçtiğiniz uygulamaya veya kişiye gider."
+        ]
+      },
+      {
+        "h": "Bir sorun bildirirseniz",
+        "p": [
+          "Bir şey ters gittiğinde bize uygulamadan yazabilirsiniz. Uygulama, tanılama raporu içeren bir e-posta hazırlar: uygulamanın ne yaptığı, aygıtın modeli, sistemi ve boş alanı, dil ve uygulama sürümü. Sonuç, ad veya raporlarınızdan metin içermez. Siz e-postayı gönderene kadar hiçbir şey gönderilmez; gönderdiğinizde e-posta adresinizi de alırız.",
+          "İsterseniz PDF’i ekleyebilirsiniz. Hassas bilgiler içerir: adınız, doğum tarihiniz ve sağlık sonuçlarınız. Onu yalnızca hatayı düzeltmek için kullanır, ardından sileriz. Daha önce silmemizi isterseniz {mail} adresine yazın.",
+          "E-postamız Google Workspace’tedir, bu yüzden bu iletileri bizim için Google saklar."
         ]
       },
       {

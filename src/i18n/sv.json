@@ -107,7 +107,7 @@
         "h": "Ett resultat är fel eller saknas",
         "p": [
           "Rätta det i appen innan du lägger till resultaten i Hälsa. Vissa prover kan inte läggas till i Hälsa, och appen talar om vilka.",
-          "Om det händer igen med samma labb, berätta vad labbet och analysen heter. Skicka inte provsvaret till oss: vi behöver det inte, och det är privat."
+          "Om det händer igen med samma labb, öppna Inställningar i appen och tryck på Rapportera ett problem. Appen förbereder ett mejl till oss med en diagnosrapport utan resultat och namn. Det är frivilligt att lägga till PDF:en: den hjälper oss att hitta felet, men den innehåller känsliga uppgifter."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Uppdaterad 23 december 2026",
   "privacy_summary": [
     "Inget konto. Vi ber inte om din e-post eller något lösenord.",
-    "Ingen egen server. Dina provsvar läses på din enhet och når aldrig oss.",
+    "Ingen egen server. Dina provsvar läses på din enhet och når oss bara om du skickar dem.",
     "Två externa tjänster får uppgifter om köp och om hur appen används. De får aldrig dina provsvar eller resultat.",
     "Ingen reklam och ingen spårning."
   ],
   "privacy": {
     "title": "Integritet",
-    "description": "Integritetspolicy för Lab Import: inget konto och ingen egen server. Dina provsvar läses på din iPhone eller iPad och når aldrig oss.",
-    "intro": "Lab Import läser provsvar, som hör till dina mest privata dokument. Därför läses de på din enhet och når aldrig oss.",
+    "description": "Integritetspolicy för Lab Import: inget konto och ingen egen server. Dina provsvar läses på din iPhone eller iPad och når oss bara om du skickar dem.",
+    "intro": "Lab Import läser provsvar, som hör till dina mest privata dokument. Därför läses de på din enhet och når oss bara om du skickar dem.",
     "sections": [
       {
         "h": "Dina provsvar",
@@ -171,6 +171,14 @@
         "h": "När du delar",
         "p": [
           "Om du delar dina resultat eller ett provsvar går de till den app eller person du väljer."
+        ]
+      },
+      {
+        "h": "Om du rapporterar ett problem",
+        "p": [
+          "När något går fel kan du skriva till oss från appen. Den förbereder ett mejl med en diagnosrapport: vad appen gjorde, enhetens modell, system och lediga utrymme, språket och appens version. Den innehåller inga resultat, namn eller text från dina provsvar. Inget skickas förrän du skickar mejlet, och med det får vi också din mejladress.",
+          "Du kan lägga till PDF:en om du vill. Den innehåller känsliga uppgifter: ditt namn, ditt födelsedatum och dina hälsoresultat. Vi använder den bara för att rätta felet och raderar den sedan. Om du vill att vi raderar den tidigare, skriv till {mail}.",
+          "Vår mejl finns hos Google Workspace, så Google lagrar de här meddelandena åt oss."
         ]
       },
       {

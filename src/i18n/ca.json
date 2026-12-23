@@ -107,7 +107,7 @@
         "h": "Un resultat està malament o hi falta",
         "p": [
           "Corregeix-lo a l’app abans d’afegir els resultats a Salut. Hi ha proves que no es poden afegir a Salut, i l’app et diu quines són.",
-          "Si torna a passar amb el mateix laboratori, digue’ns el nom del laboratori i el de la prova. No ens enviïs l’informe, si us plau: no el necessitem i és privat."
+          "Si torna a passar amb el mateix laboratori, obre Configuració a l’app i toca Informa d’un problema. Prepara un correu per a nosaltres amb un informe de diagnòstic que no porta resultats ni noms. Afegir-hi el PDF és opcional: ens ajuda a trobar l’error, però és informació sensible."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Actualitzat el 23 de desembre de 2026",
   "privacy_summary": [
     "Sense compte. No et demanem el correu ni cap contrasenya.",
-    "Sense servidor propi. Els teus informes es llegeixen al teu dispositiu i no ens arriben mai.",
+    "Sense servidor propi. Els teus informes es llegeixen al teu dispositiu i només ens arriben si ens els envies.",
     "Dos serveis externs reben dades de les compres i de l’ús de l’app. No reben mai els teus informes ni els teus resultats.",
     "Sense anuncis i sense seguiment."
   ],
   "privacy": {
     "title": "Privacitat",
-    "description": "Política de privacitat de Lab Import: sense compte i sense servidor propi. Les teves anàlisis es llegeixen a l’iPhone o l’iPad i no ens arriben mai.",
-    "intro": "Lab Import llegeix anàlisis, que són dels documents més privats que tens. Per això es llegeixen al teu dispositiu i no ens arriben mai.",
+    "description": "Política de privacitat de Lab Import: sense compte i sense servidor propi. Les teves anàlisis es llegeixen a l’iPhone o l’iPad i només ens arriben si ens les envies.",
+    "intro": "Lab Import llegeix anàlisis, que són dels documents més privats que tens. Per això es llegeixen al teu dispositiu i només ens arriben si ens les envies.",
     "sections": [
       {
         "h": "Els teus informes",
@@ -171,6 +171,14 @@
         "h": "Quan comparteixes",
         "p": [
           "Si comparteixes els teus resultats o un informe, van a l’app o a la persona que triïs."
+        ]
+      },
+      {
+        "h": "Si informes d’un problema",
+        "p": [
+          "Quan alguna cosa falla, ens pots escriure des de l’app. Prepara un correu amb un informe de diagnòstic: què ha fet l’app, el model de dispositiu, el sistema i l’espai lliure, l’idioma i la versió de l’app. No porta resultats, ni noms, ni cap text dels teus informes. No s’envia res fins que tu envies el correu, i amb ell també rebem la teva adreça electrònica.",
+          "Hi pots afegir el PDF si vols. És informació sensible: porta el teu nom, la data de naixement i els teus resultats de salut. El fem servir només per corregir l’error i després l’esborrem. Si vols que l’esborrem abans, escriu a {mail}.",
+          "El nostre correu és a Google Workspace, així que Google desa aquests missatges per nosaltres."
         ]
       },
       {

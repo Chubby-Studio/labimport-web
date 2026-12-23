@@ -107,7 +107,7 @@
         "h": "Um resultado está errado ou falta",
         "p": [
           "Corrija-o no Lab Import antes de adicionar os resultados à app Saúde. Há análises que não podem ser adicionadas à app Saúde, e o Lab Import diz-lhe quais são.",
-          "Se voltar a acontecer com o mesmo laboratório, diga-nos o nome do laboratório e o da análise. Por favor, não nos envie o relatório: não precisamos dele e é privado."
+          "Se voltar a acontecer com o mesmo laboratório, abra Definições na app e toque em Comunicar um problema. A app prepara um e-mail para nós com um relatório de diagnóstico sem resultados nem nomes. Adicionar o PDF é opcional: ajuda-nos a encontrar o erro, mas contém informação sensível."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Atualizado a 23 de dezembro de 2026",
   "privacy_summary": [
     "Sem conta. Não pedimos e-mail nem palavra-passe.",
-    "Sem servidor nosso. Os seus relatórios são lidos no seu dispositivo e nunca chegam até nós.",
+    "Sem servidor nosso. Os seus relatórios são lidos no seu dispositivo e só chegam até nós se no-los enviar.",
     "Dois serviços externos recebem dados sobre as compras e a utilização da app. Nunca recebem os seus relatórios nem os seus resultados.",
     "Sem anúncios e sem rastreio."
   ],
   "privacy": {
     "title": "Privacidade",
-    "description": "Política de privacidade do Lab Import: sem conta e sem servidor nosso. As suas análises são lidas no iPhone ou iPad e nunca chegam até nós.",
-    "intro": "O Lab Import lê análises clínicas, que estão entre os seus documentos mais privados. Por isso, são lidas no seu dispositivo e nunca chegam até nós.",
+    "description": "Política de privacidade do Lab Import: sem conta e sem servidor nosso. As suas análises são lidas no iPhone ou iPad e só chegam até nós se no-las enviar.",
+    "intro": "O Lab Import lê análises clínicas, que estão entre os seus documentos mais privados. Por isso, são lidas no seu dispositivo e só chegam até nós se no-las enviar.",
     "sections": [
       {
         "h": "Os seus relatórios",
@@ -171,6 +171,14 @@
         "h": "Quando partilha",
         "p": [
           "Se partilhar os seus resultados ou um relatório, eles vão para a app ou pessoa que escolher."
+        ]
+      },
+      {
+        "h": "Se comunicar um problema",
+        "p": [
+          "Quando algo falha, pode escrever-nos a partir da app. Ela prepara um e-mail com um relatório de diagnóstico: o que a app fez, o modelo do dispositivo, o seu sistema e espaço livre, o idioma e a versão da app. Não inclui resultados, nomes nem texto dos seus relatórios. Nada é enviado até enviar o e-mail, e com ele recebemos também o seu endereço de e-mail.",
+          "Pode adicionar o PDF, se quiser. Contém informação sensível: o seu nome, a sua data de nascimento e os seus resultados de saúde. Usamo-lo apenas para corrigir o erro e depois apagamo-lo. Se quiser que o apaguemos antes, escreva para {mail}.",
+          "O nosso e-mail está no Google Workspace, por isso a Google guarda estas mensagens por nós."
         ]
       },
       {

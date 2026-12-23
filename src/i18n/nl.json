@@ -107,7 +107,7 @@
         "h": "Een resultaat klopt niet of ontbreekt",
         "p": [
           "Verbeter het in de app voordat je de resultaten aan Gezondheid toevoegt. Sommige tests kunnen niet aan Gezondheid worden toegevoegd, en de app vertelt je welke.",
-          "Gebeurt het weer bij hetzelfde lab, laat ons dan de naam van het lab en van de test weten. Stuur ons je uitslag niet: we hebben hem niet nodig en hij is privé."
+          "Gebeurt het weer bij hetzelfde lab, open dan Instellingen in de app en tik op Meld een probleem. De app maakt een e-mail aan ons klaar met een diagnoserapport zonder resultaten of namen. De pdf toevoegen is niet verplicht: hij helpt ons de fout te vinden, maar bevat gevoelige gegevens."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Bijgewerkt op 23 december 2026",
   "privacy_summary": [
     "Geen account. We vragen niet om je e-mailadres of een wachtwoord.",
-    "Geen eigen server. Je uitslagen worden op je apparaat gelezen en bereiken ons nooit.",
+    "Geen eigen server. Je uitslagen worden op je apparaat gelezen en bereiken ons alleen als je ze zelf stuurt.",
     "Twee externe diensten ontvangen gegevens over aankopen en over het gebruik van de app. Je uitslagen en resultaten ontvangen ze nooit.",
     "Geen reclame en geen tracking."
   ],
   "privacy": {
     "title": "Privacy",
-    "description": "Privacybeleid van Lab Import: geen account en geen eigen server. Je labuitslagen worden op je iPhone of iPad gelezen en bereiken ons nooit.",
-    "intro": "Lab Import leest labuitslagen, en die horen bij je meest persoonlijke documenten. Daarom worden ze op je apparaat gelezen en bereiken ze ons nooit.",
+    "description": "Privacybeleid van Lab Import: geen account en geen eigen server. Je labuitslagen worden op je iPhone of iPad gelezen en bereiken ons alleen als je ze zelf stuurt.",
+    "intro": "Lab Import leest labuitslagen, en die horen bij je meest persoonlijke documenten. Daarom worden ze op je apparaat gelezen en bereiken ze ons alleen als je ze zelf stuurt.",
     "sections": [
       {
         "h": "Je uitslagen",
@@ -171,6 +171,14 @@
         "h": "Als je deelt",
         "p": [
           "Deel je je resultaten of een uitslag, dan gaan die naar de app of persoon die je kiest."
+        ]
+      },
+      {
+        "h": "Als je een probleem meldt",
+        "p": [
+          "Als er iets misgaat, kun je ons vanuit de app schrijven. De app maakt een e-mail klaar met een diagnoserapport: wat de app heeft gedaan, het model van je apparaat, het systeem en de vrije ruimte, de taal en de versie van de app. Er staan geen resultaten, namen of tekst uit je uitslagen in. Er wordt niets verstuurd tot jij de e-mail verstuurt, en dan ontvangen we ook je e-mailadres.",
+          "Je kunt de pdf toevoegen als je dat wilt. Die bevat gevoelige gegevens: je naam, je geboortedatum en je gezondheidsresultaten. We gebruiken hem alleen om de fout op te lossen en verwijderen hem daarna. Wil je dat we hem eerder verwijderen, schrijf dan naar {mail}.",
+          "Onze e-mail loopt via Google Workspace, dus Google bewaart deze berichten voor ons."
         ]
       },
       {

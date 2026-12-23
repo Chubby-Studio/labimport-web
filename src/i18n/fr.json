@@ -107,7 +107,7 @@
         "h": "Un résultat est faux ou manque",
         "p": [
           "Corrigez-le dans l’app avant d’ajouter les résultats à Santé. Certaines analyses ne peuvent pas être ajoutées à Santé, et l’app vous dit lesquelles.",
-          "Si cela se reproduit avec le même laboratoire, indiquez-nous son nom et celui de l’analyse. Merci de ne pas nous envoyer votre compte rendu : nous n’en avons pas besoin et il est privé."
+          "Si cela se reproduit avec le même laboratoire, ouvrez Réglages dans l’app et touchez Signaler un problème. L’app prépare un e-mail pour nous avec un rapport de diagnostic sans résultats ni noms. Ajouter le PDF est facultatif : il nous aide à trouver l’erreur, mais ce sont des données sensibles."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Mis à jour le 23 décembre 2026",
   "privacy_summary": [
     "Pas de compte. Nous ne demandons ni e-mail ni mot de passe.",
-    "Pas de serveur à nous. Vos comptes rendus sont lus sur votre appareil et ne nous parviennent jamais.",
+    "Pas de serveur à nous. Vos comptes rendus sont lus sur votre appareil et ne nous parviennent que si vous nous les envoyez.",
     "Deux services externes reçoivent des données sur les achats et l’utilisation de l’app. Ils ne reçoivent jamais vos comptes rendus ni vos résultats.",
     "Ni publicité ni suivi."
   ],
   "privacy": {
     "title": "Confidentialité",
-    "description": "Politique de confidentialité de Lab Import : ni compte ni serveur à nous. Vos analyses sont lues sur votre iPhone ou iPad et ne nous parviennent jamais.",
-    "intro": "Lab Import lit des analyses médicales, qui comptent parmi vos documents les plus privés. C’est pourquoi elles sont lues sur votre appareil et ne nous parviennent jamais.",
+    "description": "Politique de confidentialité de Lab Import : ni compte ni serveur à nous. Vos analyses sont lues sur votre iPhone ou iPad et ne nous parviennent que si vous nous les envoyez.",
+    "intro": "Lab Import lit des analyses médicales, qui comptent parmi vos documents les plus privés. C’est pourquoi elles sont lues sur votre appareil et ne nous parviennent que si vous nous les envoyez.",
     "sections": [
       {
         "h": "Vos comptes rendus",
@@ -171,6 +171,14 @@
         "h": "Quand vous partagez",
         "p": [
           "Si vous partagez vos résultats ou un compte rendu, ils vont à l’app ou à la personne que vous choisissez."
+        ]
+      },
+      {
+        "h": "Si vous signalez un problème",
+        "p": [
+          "Quand quelque chose échoue, vous pouvez nous écrire depuis l’app. Elle prépare un e-mail avec un rapport de diagnostic : ce que l’app a fait, le modèle d’appareil, son système et son espace libre, la langue et la version de l’app. Il ne contient ni résultats, ni noms, ni texte de vos comptes rendus. Rien n’est envoyé tant que vous n’envoyez pas l’e-mail, et nous recevons alors aussi votre adresse e-mail.",
+          "Vous pouvez ajouter le PDF si vous le souhaitez. Ce sont des données sensibles : il contient votre nom, votre date de naissance et vos résultats de santé. Nous l’utilisons uniquement pour corriger l’erreur, puis nous le supprimons. Si vous voulez que nous le supprimions plus tôt, écrivez à {mail}.",
+          "Notre messagerie est chez Google Workspace : Google conserve donc ces messages pour nous."
         ]
       },
       {

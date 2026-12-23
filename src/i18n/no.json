@@ -107,7 +107,7 @@
         "h": "Et resultat er feil eller mangler",
         "p": [
           "Rett det i appen før du legger til resultatene i Helse. Noen prøver kan ikke legges til i Helse, og appen forteller deg hvilke.",
-          "Hvis det skjer igjen med samme laboratorium, kan du fortelle oss navnet på laboratoriet og analysen. Ikke send oss prøvesvaret: vi trenger det ikke, og det er privat."
+          "Hvis det skjer igjen med samme laboratorium, åpner du Innstillinger i appen og trykker på Rapporter et problem. Appen gjør klar en e-post til oss med en diagnoserapport uten resultater og navn. Det er valgfritt å legge til PDF-en: Den hjelper oss med å finne feilen, men den inneholder sensitive opplysninger."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Oppdatert 23. desember 2026",
   "privacy_summary": [
     "Ingen konto. Vi ber ikke om e-posten din eller et passord.",
-    "Ingen egen server. Prøvesvarene dine leses på enheten din og når aldri oss.",
+    "Ingen egen server. Prøvesvarene dine leses på enheten din og når oss bare hvis du sender dem.",
     "To eksterne tjenester mottar data om kjøp og om bruken av appen. De mottar aldri prøvesvarene eller resultatene dine.",
     "Ingen reklame og ingen sporing."
   ],
   "privacy": {
     "title": "Personvern",
-    "description": "Personvernerklæring for Lab Import: ingen konto og ingen egen server. Prøvesvarene dine leses på iPhone eller iPad og når aldri oss.",
-    "intro": "Lab Import leser prøvesvar, som er blant de mest private dokumentene du har. Derfor leses de på enheten din og når aldri oss.",
+    "description": "Personvernerklæring for Lab Import: ingen konto og ingen egen server. Prøvesvarene dine leses på iPhone eller iPad og når oss bare hvis du sender dem.",
+    "intro": "Lab Import leser prøvesvar, som er blant de mest private dokumentene du har. Derfor leses de på enheten din og når oss bare hvis du sender dem.",
     "sections": [
       {
         "h": "Prøvesvarene dine",
@@ -171,6 +171,14 @@
         "h": "Når du deler",
         "p": [
           "Hvis du deler resultatene dine eller et prøvesvar, går de til appen eller personen du velger."
+        ]
+      },
+      {
+        "h": "Hvis du rapporterer et problem",
+        "p": [
+          "Når noe går galt, kan du skrive til oss fra appen. Den gjør klar en e-post med en diagnoserapport: hva appen gjorde, enhetens modell, system og ledige plass, språket og appens versjon. Den inneholder ingen resultater, navn eller tekst fra prøvesvarene dine. Ingenting sendes før du sender e-posten, og med den får vi også e-postadressen din.",
+          "Du kan legge til PDF-en hvis du vil. Den inneholder sensitive opplysninger: navnet ditt, fødselsdatoen din og helseresultatene dine. Vi bruker den bare til å rette feilen, og deretter sletter vi den. Hvis du vil at vi skal slette den før, kan du skrive til {mail}.",
+          "E-posten vår ligger hos Google Workspace, så Google lagrer disse meldingene for oss."
         ]
       },
       {

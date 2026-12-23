@@ -107,7 +107,7 @@
         "h": "Un resultado está mal ou falta",
         "p": [
           "Corríxeo na app antes de engadir os resultados a Salud. Hai probas que non se poden engadir a Salud, e a app diche cales son.",
-          "Se volve pasar co mesmo laboratorio, dinos o nome do laboratorio e o da proba. Non nos envíes o teu informe, por favor: non o necesitamos e é privado."
+          "Se volve pasar co mesmo laboratorio, abre Axustes na app e toca Informar dun problema. Prepara un correo para nós cun informe de diagnóstico que non leva resultados nin nomes. Engadir o PDF é opcional: axúdanos a atopar o erro, pero é información sensible."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Actualizado o 23 de decembro de 2026",
   "privacy_summary": [
     "Sen conta. Non che pedimos o correo nin un contrasinal.",
-    "Sen servidor propio. Os teus informes lense no teu dispositivo e nunca nos chegan.",
+    "Sen servidor propio. Os teus informes lense no teu dispositivo e só nos chegan se ti nolos envías.",
     "Dous servizos externos reciben datos das compras e do uso da app. Nunca reciben os teus informes nin os teus resultados.",
     "Sen anuncios e sen seguimento."
   ],
   "privacy": {
     "title": "Privacidade",
-    "description": "Política de privacidade de Lab Import: sen conta e sen servidor propio. As túas analíticas lense no teu iPhone ou iPad e nunca nos chegan.",
-    "intro": "Lab Import le analíticas, que están entre os documentos máis privados que tes. Por iso se len no teu dispositivo e nunca nos chegan.",
+    "description": "Política de privacidade de Lab Import: sen conta e sen servidor propio. As túas analíticas lense no teu iPhone ou iPad e só nos chegan se ti nolas envías.",
+    "intro": "Lab Import le analíticas, que están entre os documentos máis privados que tes. Por iso se len no teu dispositivo e só nos chegan se ti nolas envías.",
     "sections": [
       {
         "h": "Os teus informes",
@@ -171,6 +171,14 @@
         "h": "Cando compartes",
         "p": [
           "Se compartes os teus resultados ou un informe, van á app ou á persoa que escollas."
+        ]
+      },
+      {
+        "h": "Se informas dun problema",
+        "p": [
+          "Cando algo falla, podes escribirnos desde a app. Prepara un correo cun informe de diagnóstico: que fixo a app, o modelo do dispositivo, o seu sistema e espazo libre, o idioma e a versión da app. Non leva resultados, nomes nin ningún texto dos teus informes. Non se envía nada ata que ti envías o correo, e con el recibimos tamén o teu enderezo de correo.",
+          "Podes engadir o PDF se queres. É información sensible: leva o teu nome, a túa data de nacemento e os teus resultados de saúde. Usámolo só para arranxar o erro e despois borrámolo. Se queres que o borremos antes, escribe a {mail}.",
+          "O noso correo está en Google Workspace, así que Google garda estas mensaxes por nós."
         ]
       },
       {
