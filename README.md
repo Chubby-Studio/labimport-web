@@ -66,8 +66,15 @@ comes from their documentation, read on 22 December 2026. Once both are in the a
 
 - RevenueCat receives the anonymous identifier that the app makes from the App Store download, and
   nothing else that identifies the person, nor attribution.
+- RevenueCat also receives each view of the purchase screen and where it was opened from.
+- RevenueCat tells TelemetryDeck about purchases and refunds only: product, time, price, currency,
+  country and Apple's transaction number, under the scrambled identifier. When a purchase changes
+  identifier, the event has the original ones too.
 - No TelemetryDeck event carries report contents, results, test names, a name or a date of birth.
-- Nothing else leaves the device, and the app does not read Health.
+- Nothing else leaves the device except the problem reports, and the app does not read Health.
+- A problem report is an email that the person sends to hello@chubby.studio. The diagnostic report
+  has no results, names or text of a report, and the PDF goes only if the person adds it. Deleting
+  it once the error is fixed is done by hand, also from the bin.
 - The App Store privacy labels say the same as the page.
 
 RevenueCat's documentation does not say whether it stores IP addresses, so the page only says that it

@@ -107,7 +107,7 @@
         "h": "Ein Ergebnis ist falsch oder fehlt",
         "p": [
           "Korrigiere es in der App, bevor du die Werte zu Health hinzufügst. Manche Tests lassen sich nicht zu Health hinzufügen, und die App sagt dir, welche.",
-          "Wenn es beim selben Labor wieder passiert, nenne uns das Labor und den Test. Bitte schick uns nicht deinen Befund: Wir brauchen ihn nicht, und er ist privat."
+          "Wenn es beim selben Labor wieder passiert, öffne in der App Einstellungen und tippe auf Problem melden. Die App bereitet eine E-Mail an uns mit einem Diagnosebericht ohne Werte und Namen vor. Das PDF hinzuzufügen ist freiwillig: Es hilft uns, den Fehler zu finden, enthält aber sensible Daten."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Aktualisiert am 23. Dezember 2026",
   "privacy_summary": [
     "Kein Konto. Wir fragen weder nach deiner E-Mail noch nach einem Passwort.",
-    "Kein eigener Server. Deine Befunde werden auf deinem Gerät gelesen und erreichen uns nie.",
+    "Kein eigener Server. Deine Befunde werden auf deinem Gerät gelesen und erreichen uns nur, wenn du sie uns schickst.",
     "Zwei externe Dienste erhalten Daten über Käufe und die Nutzung der App. Deine Befunde und Ergebnisse erhalten sie nie.",
     "Keine Werbung und kein Tracking in der App. Diese Website zählt Besuche nur, wenn du zustimmst."
   ],
   "privacy": {
     "title": "Datenschutz",
-    "description": "Datenschutzerklärung von Lab Import: kein Konto und kein eigener Server. Deine Befunde werden auf deinem iPhone oder iPad gelesen und erreichen uns nie.",
-    "intro": "Lab Import liest Laborbefunde, und die gehören zu deinen privatesten Dokumenten. Deshalb werden sie auf deinem Gerät gelesen und erreichen uns nie.",
+    "description": "Datenschutzerklärung von Lab Import: kein Konto und kein eigener Server. Deine Befunde werden auf deinem iPhone oder iPad gelesen und erreichen uns nur, wenn du sie uns schickst.",
+    "intro": "Lab Import liest Laborbefunde, und die gehören zu deinen privatesten Dokumenten. Deshalb werden sie auf deinem Gerät gelesen und erreichen uns nur, wenn du sie uns schickst.",
     "sections": [
       {
         "h": "Deine Befunde",
@@ -158,19 +158,28 @@
         "h": "Käufe",
         "p": [
           "Apple wickelt die Zahlung ab. Wir sehen weder deine Karte noch deine Zahlungsdaten.",
-          "Um zu wissen, was du gekauft hast, nutzt die App RevenueCat. Der Dienst erhält den Kaufbeleg von Apple, den Gerätetyp und das System, den Zeitpunkt der letzten Nutzung der App und eine anonyme Kennung. Die App erstellt diese Kennung aus deinem Download im App Store, und sie ist auf allen deinen Geräten gleich. Aus der Verbindung kann er dein Land ableiten. Er speichert diese Daten in den USA: {revenuecat}. Deinen Namen, deine Befunde und deine Ergebnisse senden wir ihm nie."
+          "Um zu wissen, was du gekauft hast, nutzt die App RevenueCat. Der Dienst erhält den Kaufbeleg von Apple, den Gerätetyp und das System, den Zeitpunkt der letzten Nutzung der App und eine anonyme Kennung. Die App erstellt diese Kennung aus deinem Download im App Store, und sie ist auf allen deinen Geräten gleich. Er erfährt auch, wann du den Kaufbildschirm siehst und von wo aus du ihn geöffnet hast. Aus der Verbindung kann er dein Land ableiten. Er speichert diese Daten in den USA: {revenuecat}. Deinen Namen, deine Befunde und deine Ergebnisse senden wir ihm nie."
         ]
       },
       {
         "h": "Wie die App genutzt wird",
         "p": [
-          "Um die App zu verbessern, nutzen wir TelemetryDeck. Der Dienst sagt uns, was in der App geschieht, zum Beispiel ob ein Import abgeschlossen wurde, dazu die Uhrzeit, das Gerätemodell, das System, die App-Version und Einstellungen wie Sprache, Region und Textgröße. Dein Gerät verschlüsselt dieselbe Kennung vor dem Senden unumkehrbar, sodass weder wir noch TelemetryDeck wissen, wer du bist. TelemetryDeck speichert deine IP-Adresse nicht und bewahrt die Daten in der Europäischen Union auf: {telemetrydeck}. Deine Befunde, deine Ergebnisse, deinen Namen und dein Geburtsdatum senden wir ihm nie."
+          "Um die App zu verbessern, nutzen wir TelemetryDeck. Der Dienst sagt uns, was in der App geschieht, zum Beispiel ob ein Import abgeschlossen wurde, dazu die Uhrzeit, das Gerätemodell, das System, die App-Version und Einstellungen wie Sprache, Region und Textgröße. Dein Gerät verschlüsselt dieselbe Kennung vor dem Senden unumkehrbar, sodass weder wir noch TelemetryDeck wissen, wer du bist. TelemetryDeck speichert deine IP-Adresse nicht und bewahrt die Daten in der Europäischen Union auf: {telemetrydeck}. Deine Befunde, deine Ergebnisse, deinen Namen und dein Geburtsdatum senden wir ihm nie.",
+          "Wenn du etwas kaufst oder dein Geld zurückbekommst, teilt RevenueCat das auch TelemetryDeck mit: was es war, wann, den Preis, die Währung, das Land und die Transaktionsnummer von Apple. Gesendet wird das mit der verschlüsselten Kennung und manchmal mit der ursprünglichen, die ebenfalls anonym ist."
         ]
       },
       {
         "h": "Wenn du teilst",
         "p": [
           "Wenn du deine Werte oder einen Befund teilst, gehen sie an die App oder Person, die du auswählst."
+        ]
+      },
+      {
+        "h": "Wenn du ein Problem meldest",
+        "p": [
+          "Wenn etwas nicht klappt, kannst du uns aus der App schreiben. Sie bereitet eine E-Mail mit einem Diagnosebericht vor: was die App getan hat, das Gerätemodell, sein System und der freie Speicher, die Sprache und die App-Version. Er enthält keine Werte, keine Namen und keinen Text aus deinen Befunden. Nichts wird gesendet, bis du die E-Mail abschickst, und mit ihr erhalten wir auch deine E-Mail-Adresse.",
+          "Du kannst das PDF hinzufügen, wenn du möchtest. Es enthält sensible Daten: deinen Namen, dein Geburtsdatum und deine Gesundheitswerte. Wir verwenden es nur, um den Fehler zu beheben, und löschen es danach. Wenn wir es früher löschen sollen, schreib an {mail}.",
+          "Unsere E-Mails laufen über Google Workspace, Google speichert diese Nachrichten also für uns."
         ]
       },
       {

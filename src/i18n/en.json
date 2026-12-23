@@ -107,7 +107,7 @@
         "h": "A result is wrong or missing",
         "p": [
           "Correct it in the app before you add the results to Health. Some tests cannot be added to Health, and the app tells you which ones.",
-          "If it happens again with the same lab, tell us the name of the lab and of the test. Please do not send us your report: we do not need it, and it is private."
+          "If it happens again with the same lab, open Settings in the app and tap Report a problem. It prepares an email to us with a diagnostic report that has no results and no names. Adding the PDF is optional: it helps us find the error, but it is sensitive information."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Updated 23 December 2026",
   "privacy_summary": [
     "No account. We do not ask for your email or a password.",
-    "No server of ours. Your reports are read on your device and never reach us.",
+    "No server of ours. Your reports are read on your device and only reach us if you send them.",
     "Two outside services receive data about purchases and about how the app is used. They never receive your reports or results.",
     "No ads and no tracking in the app. This website counts visits only if you accept it."
   ],
   "privacy": {
     "title": "Privacy",
-    "description": "Lab Import privacy policy: no account and no server of ours. Your lab reports are read on your iPhone or iPad and never reach us.",
-    "intro": "Lab Import reads lab reports, which are among the most private documents you have. That is why they are read on your device and never reach us.",
+    "description": "Lab Import privacy policy: no account and no server of ours. Your lab reports are read on your iPhone or iPad and only reach us if you send them.",
+    "intro": "Lab Import reads lab reports, which are among the most private documents you have. That is why they are read on your device and only reach us if you send them.",
     "sections": [
       {
         "h": "Your reports",
@@ -158,19 +158,28 @@
         "h": "Purchases",
         "p": [
           "Apple handles the payment. We never see your card or your payment details.",
-          "To know what you have bought, the app uses RevenueCat. It receives Apple’s purchase receipt, the type of device and its system, when you last used the app and an anonymous identifier. The app makes this identifier from your App Store download, and it is the same on all your devices. It may work out your country from the connection. It keeps this data in the United States: {revenuecat}. We never send it your name, your reports or your results."
+          "To know what you have bought, the app uses RevenueCat. It receives Apple’s purchase receipt, the type of device and its system, when you last used the app and an anonymous identifier. The app makes this identifier from your App Store download, and it is the same on all your devices. It also receives when you see the purchase screen and where you opened it from. It may work out your country from the connection. It keeps this data in the United States: {revenuecat}. We never send it your name, your reports or your results."
         ]
       },
       {
         "h": "How the app is used",
         "p": [
-          "To improve the app we use TelemetryDeck. It tells us what is done in the app, such as whether an import finished, along with the time, the device model, the system, the app version and settings such as language, region and text size. Your device scrambles that same identifier before sending it, so neither we nor TelemetryDeck know who you are. TelemetryDeck does not store your IP address and keeps the data in the European Union: {telemetrydeck}. We never send it your reports, your results, your name or your date of birth."
+          "To improve the app we use TelemetryDeck. It tells us what is done in the app, such as whether an import finished, along with the time, the device model, the system, the app version and settings such as language, region and text size. Your device scrambles that same identifier before sending it, so neither we nor TelemetryDeck know who you are. TelemetryDeck does not store your IP address and keeps the data in the European Union: {telemetrydeck}. We never send it your reports, your results, your name or your date of birth.",
+          "When you buy something or get a refund, RevenueCat also tells TelemetryDeck: what it was, when, the price, the currency, the country and Apple’s transaction number. It sends this with the scrambled identifier and sometimes with the original one, which is anonymous too."
         ]
       },
       {
         "h": "When you share",
         "p": [
           "If you share your results or a report, they go to the app or person you choose."
+        ]
+      },
+      {
+        "h": "If you report a problem",
+        "p": [
+          "When something fails, you can write to us from the app. It prepares an email with a diagnostic report: what the app did, the device model, its system and free space, the language and the app version. It has no results, no names and no text from your reports. Nothing is sent until you send the email, and with it we also receive your email address.",
+          "You can add the PDF if you want to. It is sensitive information: it has your name, your date of birth and your health results. We use it only to fix the error, and then we delete it. If you want us to delete it sooner, write to {mail}.",
+          "Our email is with Google Workspace, so Google stores these messages for us."
         ]
       },
       {

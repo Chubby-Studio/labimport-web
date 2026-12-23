@@ -107,7 +107,7 @@
         "h": "Un risultato è sbagliato o manca",
         "p": [
           "Correggilo nell’app prima di aggiungere i risultati a Salute. Alcuni esami non si possono aggiungere a Salute, e l’app ti dice quali.",
-          "Se succede di nuovo con lo stesso laboratorio, dicci il nome del laboratorio e dell’esame. Non mandarci il referto, per favore: non ci serve ed è privato."
+          "Se succede di nuovo con lo stesso laboratorio, apri Impostazioni nell’app e tocca Segnala un problema. Prepara un’e-mail per noi con un rapporto di diagnosi senza risultati né nomi. Aggiungere il PDF è facoltativo: ci aiuta a trovare l’errore, ma contiene dati sensibili."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Aggiornato il 23 dicembre 2026",
   "privacy_summary": [
     "Nessun account. Non chiediamo e-mail né password.",
-    "Nessun server nostro. I tuoi referti vengono letti sul tuo dispositivo e non ci arrivano mai.",
+    "Nessun server nostro. I tuoi referti vengono letti sul tuo dispositivo e ci arrivano solo se ce li invii tu.",
     "Due servizi esterni ricevono dati sugli acquisti e sull’uso dell’app. Non ricevono mai i tuoi referti né i tuoi risultati.",
     "Niente pubblicità e niente tracciamento nell’app. Questo sito conta le visite solo se accetti."
   ],
   "privacy": {
     "title": "Privacy",
-    "description": "Informativa sulla privacy di Lab Import: nessun account e nessun server nostro. I tuoi referti vengono letti su iPhone o iPad e non ci arrivano mai.",
-    "intro": "Lab Import legge referti di laboratorio, che sono tra i documenti più privati che hai. Per questo vengono letti sul tuo dispositivo e non ci arrivano mai.",
+    "description": "Informativa sulla privacy di Lab Import: nessun account e nessun server nostro. I tuoi referti vengono letti su iPhone o iPad e ci arrivano solo se ce li invii tu.",
+    "intro": "Lab Import legge referti di laboratorio, che sono tra i documenti più privati che hai. Per questo vengono letti sul tuo dispositivo e ci arrivano solo se ce li invii tu.",
     "sections": [
       {
         "h": "I tuoi referti",
@@ -158,19 +158,28 @@
         "h": "Acquisti",
         "p": [
           "Apple gestisce il pagamento. Non vediamo mai la tua carta né i dati di pagamento.",
-          "Per sapere che cosa hai acquistato, l’app usa RevenueCat. Riceve la ricevuta d’acquisto di Apple, il tipo di dispositivo e il suo sistema, quando hai usato l’app l’ultima volta e un identificativo anonimo. L’app crea questo identificativo a partire dal tuo download dall’App Store ed è lo stesso su tutti i tuoi dispositivi. Può dedurre il tuo paese dalla connessione. Conserva questi dati negli Stati Uniti: {revenuecat}. Non gli inviamo mai il tuo nome, i tuoi referti né i tuoi risultati."
+          "Per sapere che cosa hai acquistato, l’app usa RevenueCat. Riceve la ricevuta d’acquisto di Apple, il tipo di dispositivo e il suo sistema, quando hai usato l’app l’ultima volta e un identificativo anonimo. L’app crea questo identificativo a partire dal tuo download dall’App Store ed è lo stesso su tutti i tuoi dispositivi. Riceve anche quando vedi la schermata di acquisto e da dove l’hai aperta. Può dedurre il tuo paese dalla connessione. Conserva questi dati negli Stati Uniti: {revenuecat}. Non gli inviamo mai il tuo nome, i tuoi referti né i tuoi risultati."
         ]
       },
       {
         "h": "Come viene usata l’app",
         "p": [
-          "Per migliorare l’app usiamo TelemetryDeck. Ci dice che cosa si fa nell’app, per esempio se un’importazione è terminata, insieme all’ora, al modello del dispositivo, al sistema, alla versione dell’app e a impostazioni come lingua, regione e dimensione del testo. Il tuo dispositivo cifra quello stesso identificativo in modo irreversibile prima di inviarlo, quindi né noi né TelemetryDeck sappiamo chi sei. TelemetryDeck non salva il tuo indirizzo IP e conserva i dati nell’Unione europea: {telemetrydeck}. Non gli inviamo mai i tuoi referti, i tuoi risultati, il tuo nome né la tua data di nascita."
+          "Per migliorare l’app usiamo TelemetryDeck. Ci dice che cosa si fa nell’app, per esempio se un’importazione è terminata, insieme all’ora, al modello del dispositivo, al sistema, alla versione dell’app e a impostazioni come lingua, regione e dimensione del testo. Il tuo dispositivo cifra quello stesso identificativo in modo irreversibile prima di inviarlo, quindi né noi né TelemetryDeck sappiamo chi sei. TelemetryDeck non salva il tuo indirizzo IP e conserva i dati nell’Unione europea: {telemetrydeck}. Non gli inviamo mai i tuoi referti, i tuoi risultati, il tuo nome né la tua data di nascita.",
+          "Quando compri qualcosa o ricevi un rimborso, RevenueCat lo comunica anche a TelemetryDeck: che cos’era, quando, il prezzo, la valuta, il paese e il numero di transazione di Apple. Lo invia con l’identificativo cifrato e a volte con quello originale, anch’esso anonimo."
         ]
       },
       {
         "h": "Quando condividi",
         "p": [
           "Se condividi i tuoi risultati o un referto, vanno all’app o alla persona che scegli."
+        ]
+      },
+      {
+        "h": "Se segnali un problema",
+        "p": [
+          "Quando qualcosa non funziona, puoi scriverci dall’app. Prepara un’e-mail con un rapporto di diagnosi: cosa ha fatto l’app, il modello del dispositivo, il suo sistema e lo spazio libero, la lingua e la versione dell’app. Non contiene risultati, nomi né testo dei tuoi referti. Non viene inviato nulla finché non invii l’e-mail, e con essa riceviamo anche il tuo indirizzo e-mail.",
+          "Puoi aggiungere il PDF, se vuoi. Contiene dati sensibili: il tuo nome, la tua data di nascita e i tuoi risultati sulla salute. Lo usiamo solo per correggere l’errore e poi lo eliminiamo. Se vuoi che lo eliminiamo prima, scrivi a {mail}.",
+          "La nostra posta è su Google Workspace, quindi Google conserva questi messaggi per noi."
         ]
       },
       {

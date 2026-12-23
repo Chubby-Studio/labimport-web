@@ -107,7 +107,7 @@
         "h": "Výsledok je nesprávny alebo chýba",
         "p": [
           "Opravte ho v aplikácii skôr, než výsledky pridáte do Zdravia. Niektoré vyšetrenia sa do Zdravia pridať nedajú a aplikácia vám povie ktoré.",
-          "Ak sa to pri tom istom laboratóriu opakuje, napíšte nám názov laboratória a vyšetrenia. Správu nám, prosím, neposielajte: nepotrebujeme ju a je súkromná."
+          "Ak sa to pri tom istom laboratóriu opakuje, otvorte v aplikácii Nastavenia a klepnite na Nahlásiť problém. Aplikácia pripraví e-mail pre nás s diagnostickou správou bez výsledkov a mien. Pridanie PDF je nepovinné: pomôže nám nájsť chybu, ale obsahuje citlivé údaje."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Aktualizované 23. decembra 2026",
   "privacy_summary": [
     "Bez účtu. Nepýtame si váš e-mail ani heslo.",
-    "Bez nášho servera. Vaše správy sa čítajú vo vašom zariadení a nikdy sa k nám nedostanú.",
+    "Bez nášho servera. Vaše správy sa čítajú vo vašom zariadení a dostanú sa k nám, len ak nám ich pošlete.",
     "Dve externé služby dostávajú údaje o nákupoch a o používaní aplikácie. Vaše správy ani výsledky nikdy nedostanú.",
     "Bez reklám a bez sledovania v aplikácii. Tento web počíta návštevy, len ak to prijmete."
   ],
   "privacy": {
     "title": "Súkromie",
-    "description": "Zásady ochrany súkromia Lab Import: bez účtu a bez nášho servera. Vaše správy sa čítajú na iPhone alebo iPade a nikdy sa k nám nedostanú.",
-    "intro": "Lab Import číta laboratórne správy, ktoré patria k vašim najsúkromnejším dokumentom. Preto sa čítajú vo vašom zariadení a nikdy sa k nám nedostanú.",
+    "description": "Zásady ochrany súkromia Lab Import: bez účtu a bez nášho servera. Vaše správy sa čítajú na iPhone alebo iPade a dostanú sa k nám, len ak nám ich pošlete.",
+    "intro": "Lab Import číta laboratórne správy, ktoré patria k vašim najsúkromnejším dokumentom. Preto sa čítajú vo vašom zariadení a dostanú sa k nám, len ak nám ich pošlete.",
     "sections": [
       {
         "h": "Vaše správy",
@@ -158,19 +158,28 @@
         "h": "Nákupy",
         "p": [
           "Platbu zabezpečuje Apple. Vašu platobnú kartu ani platobné údaje nikdy nevidíme.",
-          "Aby aplikácia vedela, čo ste kúpili, používa RevenueCat. Táto služba dostáva potvrdenie o nákupe od Applu, typ zariadenia a jeho systém, čas posledného použitia aplikácie a anonymný identifikátor. Aplikácia tento identifikátor vytvára z vášho stiahnutia z App Storu a na všetkých vašich zariadeniach je rovnaký. Z pripojenia môže odvodiť vašu krajinu. Tieto údaje uchováva v Spojených štátoch: {revenuecat}. Nikdy jej neposielame vaše meno, správy ani výsledky."
+          "Aby aplikácia vedela, čo ste kúpili, používa RevenueCat. Táto služba dostáva potvrdenie o nákupe od Applu, typ zariadenia a jeho systém, čas posledného použitia aplikácie a anonymný identifikátor. Aplikácia tento identifikátor vytvára z vášho stiahnutia z App Storu a na všetkých vašich zariadeniach je rovnaký. Dostáva aj informáciu o tom, kedy sa vám zobrazí obrazovka nákupu a odkiaľ ste ju otvorili. Z pripojenia môže odvodiť vašu krajinu. Tieto údaje uchováva v Spojených štátoch: {revenuecat}. Nikdy jej neposielame vaše meno, správy ani výsledky."
         ]
       },
       {
         "h": "Ako sa aplikácia používa",
         "p": [
-          "Na zlepšovanie aplikácie používame TelemetryDeck. Táto služba nám hovorí, čo sa v aplikácii deje, napríklad či sa import dokončil, spolu s časom, modelom zariadenia, systémom, verziou aplikácie a nastaveniami, ako sú jazyk, región a veľkosť textu. Vaše zariadenie ten istý identifikátor pred odoslaním nevratne zašifruje, takže ani my, ani TelemetryDeck nevieme, kto ste. TelemetryDeck neukladá vašu IP adresu a údaje uchováva v Európskej únii: {telemetrydeck}. Nikdy jej neposielame vaše správy, výsledky, meno ani dátum narodenia."
+          "Na zlepšovanie aplikácie používame TelemetryDeck. Táto služba nám hovorí, čo sa v aplikácii deje, napríklad či sa import dokončil, spolu s časom, modelom zariadenia, systémom, verziou aplikácie a nastaveniami, ako sú jazyk, región a veľkosť textu. Vaše zariadenie ten istý identifikátor pred odoslaním nevratne zašifruje, takže ani my, ani TelemetryDeck nevieme, kto ste. TelemetryDeck neukladá vašu IP adresu a údaje uchováva v Európskej únii: {telemetrydeck}. Nikdy jej neposielame vaše správy, výsledky, meno ani dátum narodenia.",
+          "Keď niečo kúpite alebo dostanete peniaze späť, RevenueCat to oznámi aj službe TelemetryDeck: čo to bolo, kedy, cenu, menu, krajinu a číslo transakcie od Applu. Posiela to so zašifrovaným identifikátorom a niekedy aj s pôvodným, ktorý je tiež anonymný."
         ]
       },
       {
         "h": "Keď zdieľate",
         "p": [
           "Ak zdieľate výsledky alebo správu, dostane ich aplikácia alebo osoba, ktorú vyberiete."
+        ]
+      },
+      {
+        "h": "Keď nahlásite problém",
+        "p": [
+          "Keď sa niečo nepodarí, môžete nám napísať z aplikácie. Tá pripraví e-mail s diagnostickou správou: čo aplikácia robila, model zariadenia, jeho systém a voľné miesto, jazyk a verzia aplikácie. Neobsahuje výsledky, mená ani text z vašich správ. Nič sa neodošle, kým e-mail neodošlete sami, a s ním dostaneme aj vašu e-mailovú adresu.",
+          "Ak chcete, môžete pridať PDF. Obsahuje citlivé údaje: vaše meno, dátum narodenia a zdravotné výsledky. Použijeme ho len na opravu chyby a potom ho vymažeme. Ak chcete, aby sme ho vymazali skôr, napíšte na {mail}.",
+          "Náš e-mail beží na Google Workspace, takže tieto správy pre nás uchováva Google."
         ]
       },
       {

@@ -107,7 +107,7 @@
         "h": "Un rezultat este greșit sau lipsește",
         "p": [
           "Corectează-l în aplicație înainte să adaugi rezultatele în Sănătate. Unele analize nu pot fi adăugate în Sănătate, iar aplicația îți spune care.",
-          "Dacă se repetă cu același laborator, spune-ne numele laboratorului și al analizei. Te rugăm să nu ne trimiți buletinul: nu avem nevoie de el și este privat."
+          "Dacă se repetă cu același laborator, deschide Configurări în aplicație și atinge Raportează o problemă. Aplicația pregătește un e-mail către noi cu un raport de diagnosticare fără rezultate și fără nume. Adăugarea PDF-ului este opțională: ne ajută să găsim eroarea, dar conține informații sensibile."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Actualizat la 23 decembrie 2026",
   "privacy_summary": [
     "Fără cont. Nu îți cerem e-mailul sau o parolă.",
-    "Fără server al nostru. Buletinele tale sunt citite pe dispozitivul tău și nu ajung niciodată la noi.",
+    "Fără server al nostru. Buletinele tale sunt citite pe dispozitivul tău și ajung la noi doar dacă ni le trimiți tu.",
     "Două servicii externe primesc date despre achiziții și despre folosirea aplicației. Nu primesc niciodată buletinele sau rezultatele tale.",
     "Fără reclame și fără urmărire în aplicație. Acest site numără vizitele doar dacă accepți."
   ],
   "privacy": {
     "title": "Confidențialitate",
-    "description": "Politica de confidențialitate Lab Import: fără cont și fără server al nostru. Analizele tale sunt citite pe iPhone sau iPad și nu ajung niciodată la noi.",
-    "intro": "Lab Import citește analize medicale, care se numără printre cele mai private documente ale tale. De aceea sunt citite pe dispozitivul tău și nu ajung niciodată la noi.",
+    "description": "Politica de confidențialitate Lab Import: fără cont și fără server al nostru. Analizele tale sunt citite pe iPhone sau iPad și ajung la noi doar dacă ni le trimiți tu.",
+    "intro": "Lab Import citește analize medicale, care se numără printre cele mai private documente ale tale. De aceea sunt citite pe dispozitivul tău și ajung la noi doar dacă ni le trimiți tu.",
     "sections": [
       {
         "h": "Buletinele tale",
@@ -158,19 +158,28 @@
         "h": "Achiziții",
         "p": [
           "Apple se ocupă de plată. Nu vedem niciodată cardul tău bancar sau datele de plată.",
-          "Ca să știe ce ai cumpărat, aplicația folosește RevenueCat. Serviciul primește chitanța de achiziție de la Apple, tipul de dispozitiv și sistemul lui, când ai folosit ultima dată aplicația și un identificator anonim. Aplicația creează acest identificator pornind de la descărcarea ta din App Store și este același pe toate dispozitivele tale. Poate deduce țara ta din conexiune. Păstrează aceste date în Statele Unite: {revenuecat}. Nu îi trimitem niciodată numele, buletinele sau rezultatele tale."
+          "Ca să știe ce ai cumpărat, aplicația folosește RevenueCat. Serviciul primește chitanța de achiziție de la Apple, tipul de dispozitiv și sistemul lui, când ai folosit ultima dată aplicația și un identificator anonim. Aplicația creează acest identificator pornind de la descărcarea ta din App Store și este același pe toate dispozitivele tale. Primește și informația despre când vezi ecranul de cumpărare și de unde l-ai deschis. Poate deduce țara ta din conexiune. Păstrează aceste date în Statele Unite: {revenuecat}. Nu îi trimitem niciodată numele, buletinele sau rezultatele tale."
         ]
       },
       {
         "h": "Cum este folosită aplicația",
         "p": [
-          "Ca să îmbunătățim aplicația, folosim TelemetryDeck. Serviciul ne spune ce se face în aplicație, de exemplu dacă un import s-a încheiat, împreună cu ora, modelul dispozitivului, sistemul, versiunea aplicației și configurări precum limba, regiunea și dimensiunea textului. Dispozitivul tău criptează ireversibil același identificator înainte de a-l trimite, așa că nici noi, nici TelemetryDeck nu știm cine ești. TelemetryDeck nu stochează adresa ta IP și păstrează datele în Uniunea Europeană: {telemetrydeck}. Nu îi trimitem niciodată buletinele, rezultatele, numele sau data ta de naștere."
+          "Ca să îmbunătățim aplicația, folosim TelemetryDeck. Serviciul ne spune ce se face în aplicație, de exemplu dacă un import s-a încheiat, împreună cu ora, modelul dispozitivului, sistemul, versiunea aplicației și configurări precum limba, regiunea și dimensiunea textului. Dispozitivul tău criptează ireversibil același identificator înainte de a-l trimite, așa că nici noi, nici TelemetryDeck nu știm cine ești. TelemetryDeck nu stochează adresa ta IP și păstrează datele în Uniunea Europeană: {telemetrydeck}. Nu îi trimitem niciodată buletinele, rezultatele, numele sau data ta de naștere.",
+          "Când cumperi ceva sau primești banii înapoi, RevenueCat anunță și TelemetryDeck: ce era, când, prețul, moneda, țara și numărul tranzacției de la Apple. Le trimite cu identificatorul criptat și uneori cu cel original, care este tot anonim."
         ]
       },
       {
         "h": "Când partajezi",
         "p": [
           "Dacă partajezi rezultatele sau un buletin, ele ajung la aplicația sau persoana aleasă de tine."
+        ]
+      },
+      {
+        "h": "Dacă raportezi o problemă",
+        "p": [
+          "Când ceva nu merge, ne poți scrie din aplicație. Ea pregătește un e-mail cu un raport de diagnosticare: ce a făcut aplicația, modelul dispozitivului, sistemul și spațiul liber, limba și versiunea aplicației. Nu conține rezultate, nume sau text din buletinele tale. Nu se trimite nimic până când nu trimiți tu e-mailul, iar odată cu el primim și adresa ta de e-mail.",
+          "Poți adăuga PDF-ul, dacă vrei. Conține informații sensibile: numele tău, data nașterii și rezultatele tale medicale. Îl folosim doar pentru a corecta eroarea, apoi îl ștergem. Dacă vrei să îl ștergem mai devreme, scrie la {mail}.",
+          "E-mailul nostru este în Google Workspace, așa că Google păstrează aceste mesaje pentru noi."
         ]
       },
       {

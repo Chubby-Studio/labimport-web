@@ -107,7 +107,7 @@
         "h": "Bir sonuç yanlış veya eksik",
         "p": [
           "Sonuçları Sağlık’a eklemeden önce uygulamada düzeltin. Bazı testler Sağlık’a eklenemez, uygulama hangileri olduğunu söyler.",
-          "Aynı laboratuvarda yeniden olursa bize laboratuvarın ve testin adını yazın. Lütfen raporunuzu göndermeyin: ona ihtiyacımız yok ve özeldir."
+          "Aynı laboratuvarda yeniden olursa uygulamada Ayarlar’ı açıp Sorun bildir’e dokunun. Uygulama, sonuç ve ad içermeyen bir tanılama raporuyla bize bir e-posta hazırlar. PDF’i eklemek isteğe bağlıdır: hatayı bulmamıza yardımcı olur ama hassas bilgiler içerir."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Güncelleme: 23 Aralık 2026",
   "privacy_summary": [
     "Hesap yok. E-postanızı veya bir parola istemiyoruz.",
-    "Bize ait bir sunucu yok. Raporlarınız aygıtınızda okunur ve bize hiç ulaşmaz.",
+    "Bize ait bir sunucu yok. Raporlarınız aygıtınızda okunur ve yalnızca siz gönderirseniz bize ulaşır.",
     "İki dış hizmet, satın almalar ve uygulamanın kullanımı hakkında veri alır. Raporlarınızı veya sonuçlarınızı hiçbir zaman almazlar.",
     "Uygulamada reklam yok, izleme yok. Bu site ziyaretleri yalnızca kabul ederseniz sayar."
   ],
   "privacy": {
     "title": "Gizlilik",
-    "description": "Lab Import gizlilik politikası: hesap yok, bize ait sunucu yok. Tahlilleriniz iPhone’unuzda veya iPad’inizde okunur ve bize hiç ulaşmaz.",
-    "intro": "Lab Import tahlil raporlarını okur ve bunlar en özel belgeleriniz arasındadır. Bu yüzden aygıtınızda okunur ve bize hiç ulaşmaz.",
+    "description": "Lab Import gizlilik politikası: hesap yok, bize ait sunucu yok. Tahlilleriniz iPhone’unuzda veya iPad’inizde okunur ve yalnızca siz gönderirseniz bize ulaşır.",
+    "intro": "Lab Import tahlil raporlarını okur ve bunlar en özel belgeleriniz arasındadır. Bu yüzden aygıtınızda okunur ve yalnızca siz gönderirseniz bize ulaşır.",
     "sections": [
       {
         "h": "Raporlarınız",
@@ -158,19 +158,28 @@
         "h": "Satın almalar",
         "p": [
           "Ödemeyi Apple yürütür. Banka kartınızı veya ödeme bilgilerinizi hiçbir zaman görmeyiz.",
-          "Uygulama, ne satın aldığınızı bilmek için RevenueCat’i kullanır. Bu hizmet Apple’ın satın alma makbuzunu, aygıt türünü ve sistemini, uygulamayı en son ne zaman kullandığınızı ve anonim bir tanımlayıcı alır. Uygulama bu tanımlayıcıyı App Store’daki indirmenizden oluşturur ve tanımlayıcı tüm aygıtlarınızda aynıdır. Ülkenizi bağlantıdan çıkarabilir. Bu verileri Amerika Birleşik Devletleri’nde saklar: {revenuecat}. Ona adınızı, raporlarınızı veya sonuçlarınızı hiçbir zaman göndermeyiz."
+          "Uygulama, ne satın aldığınızı bilmek için RevenueCat’i kullanır. Bu hizmet Apple’ın satın alma makbuzunu, aygıt türünü ve sistemini, uygulamayı en son ne zaman kullandığınızı ve anonim bir tanımlayıcı alır. Uygulama bu tanımlayıcıyı App Store’daki indirmenizden oluşturur ve tanımlayıcı tüm aygıtlarınızda aynıdır. Satın alma ekranını ne zaman gördüğünüzü ve onu nereden açtığınızı da alır. Ülkenizi bağlantıdan çıkarabilir. Bu verileri Amerika Birleşik Devletleri’nde saklar: {revenuecat}. Ona adınızı, raporlarınızı veya sonuçlarınızı hiçbir zaman göndermeyiz."
         ]
       },
       {
         "h": "Uygulama nasıl kullanılıyor",
         "p": [
-          "Uygulamayı geliştirmek için TelemetryDeck’i kullanırız. Bu hizmet bize uygulamada ne yapıldığını, örneğin bir aktarmanın tamamlanıp tamamlanmadığını, saat, aygıt modeli, sistem, uygulama sürümü ve dil, bölge, metin boyutu gibi ayarlarla birlikte bildirir. Aygıtınız aynı tanımlayıcıyı göndermeden önce geri döndürülemez biçimde şifreler, bu yüzden ne biz ne de TelemetryDeck kim olduğunuzu bilir. TelemetryDeck IP adresinizi kaydetmez ve verileri Avrupa Birliği’nde saklar: {telemetrydeck}. Ona raporlarınızı, sonuçlarınızı, adınızı veya doğum tarihinizi hiçbir zaman göndermeyiz."
+          "Uygulamayı geliştirmek için TelemetryDeck’i kullanırız. Bu hizmet bize uygulamada ne yapıldığını, örneğin bir aktarmanın tamamlanıp tamamlanmadığını, saat, aygıt modeli, sistem, uygulama sürümü ve dil, bölge, metin boyutu gibi ayarlarla birlikte bildirir. Aygıtınız aynı tanımlayıcıyı göndermeden önce geri döndürülemez biçimde şifreler, bu yüzden ne biz ne de TelemetryDeck kim olduğunuzu bilir. TelemetryDeck IP adresinizi kaydetmez ve verileri Avrupa Birliği’nde saklar: {telemetrydeck}. Ona raporlarınızı, sonuçlarınızı, adınızı veya doğum tarihinizi hiçbir zaman göndermeyiz.",
+          "Bir şey satın aldığınızda veya para iadesi aldığınızda RevenueCat bunu TelemetryDeck’e de bildirir: ne olduğu, ne zaman olduğu, fiyatı, para birimi, ülke ve Apple’ın işlem numarası. Bunu şifrelenmiş tanımlayıcıyla, bazen de yine anonim olan asıl tanımlayıcıyla gönderir."
         ]
       },
       {
         "h": "Paylaştığınızda",
         "p": [
           "Sonuçlarınızı veya bir raporu paylaşırsanız seçtiğiniz uygulamaya veya kişiye gider."
+        ]
+      },
+      {
+        "h": "Bir sorun bildirirseniz",
+        "p": [
+          "Bir şey ters gittiğinde bize uygulamadan yazabilirsiniz. Uygulama, tanılama raporu içeren bir e-posta hazırlar: uygulamanın ne yaptığı, aygıtın modeli, sistemi ve boş alanı, dil ve uygulama sürümü. Sonuç, ad veya raporlarınızdan metin içermez. Siz e-postayı gönderene kadar hiçbir şey gönderilmez; gönderdiğinizde e-posta adresinizi de alırız.",
+          "İsterseniz PDF’i ekleyebilirsiniz. Hassas bilgiler içerir: adınız, doğum tarihiniz ve sağlık sonuçlarınız. Onu yalnızca hatayı düzeltmek için kullanır, ardından sileriz. Daha önce silmemizi isterseniz {mail} adresine yazın.",
+          "E-postamız Google Workspace’tedir, bu yüzden bu iletileri bizim için Google saklar."
         ]
       },
       {

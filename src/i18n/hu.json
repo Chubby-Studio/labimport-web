@@ -107,7 +107,7 @@
         "h": "Egy eredmény hibás vagy hiányzik",
         "p": [
           "Javítsd ki az appban, mielőtt az eredményeket hozzáadod az Egészség apphoz. Néhány vizsgálat nem adható hozzá az Egészséghez, és az app megmondja, melyek ezek.",
-          "Ha ugyanannál a labornál újra előfordul, írd meg nekünk a labor és a vizsgálat nevét. A leletedet kérjük, ne küldd el: nincs rá szükségünk, és magánjellegű."
+          "Ha ugyanannál a labornál újra előfordul, nyisd meg az appban a Beállítások részt, és koppints a Hiba bejelentése lehetőségre. Az app előkészít nekünk egy e-mailt egy diagnosztikai jelentéssel, amelyben nincsenek eredmények és nevek. A PDF hozzáadása nem kötelező: segít megtalálni a hibát, de érzékeny adatokat tartalmaz."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Frissítve: 2026. december 23.",
   "privacy_summary": [
     "Nincs fiók. Nem kérünk e-mail-címet vagy jelszót.",
-    "Nincs saját szerverünk. A leleteidet az eszközöd olvassa be, és soha nem jutnak el hozzánk.",
+    "Nincs saját szerverünk. A leleteidet az eszközöd olvassa be, és csak akkor jutnak el hozzánk, ha elküldöd őket.",
     "Két külső szolgáltatás kap adatokat a vásárlásokról és az app használatáról. A leleteidet és az eredményeidet soha nem kapják meg.",
     "Az appban nincs reklám és nincs követés. Ez a weboldal csak akkor számolja a látogatásokat, ha elfogadod."
   ],
   "privacy": {
     "title": "Adatvédelem",
-    "description": "A Lab Import adatvédelmi irányelvei: nincs fiók és nincs saját szerver. A leleteidet az iPhone-od vagy iPaded olvassa be, és soha nem jutnak el hozzánk.",
-    "intro": "A Lab Import laborleleteket olvas, amelyek a legszemélyesebb dokumentumaid közé tartoznak. Ezért az eszközöd olvassa be őket, és soha nem jutnak el hozzánk.",
+    "description": "A Lab Import adatvédelmi irányelvei: nincs fiók és nincs saját szerver. A leleteidet az iPhone-od vagy iPaded olvassa be, és csak akkor jutnak el hozzánk, ha elküldöd őket.",
+    "intro": "A Lab Import laborleleteket olvas, amelyek a legszemélyesebb dokumentumaid közé tartoznak. Ezért az eszközöd olvassa be őket, és csak akkor jutnak el hozzánk, ha elküldöd őket.",
     "sections": [
       {
         "h": "A leleteid",
@@ -158,19 +158,28 @@
         "h": "Vásárlások",
         "p": [
           "A fizetést az Apple intézi. A bankkártyádat és a fizetési adataidat soha nem látjuk.",
-          "Az app a RevenueCat segítségével tudja, mit vásároltál. A szolgáltatás megkapja az Apple vásárlási bizonylatát, az eszköz típusát és rendszerét, az app legutóbbi használatának idejét és egy névtelen azonosítót. Az app ezt az azonosítót az App Store-beli letöltésedből hozza létre, és minden eszközödön ugyanaz. A kapcsolatból következtethet az országodra. Ezeket az adatokat az Egyesült Államokban tárolja: {revenuecat}. A nevedet, a leleteidet és az eredményeidet soha nem küldjük el neki."
+          "Az app a RevenueCat segítségével tudja, mit vásároltál. A szolgáltatás megkapja az Apple vásárlási bizonylatát, az eszköz típusát és rendszerét, az app legutóbbi használatának idejét és egy névtelen azonosítót. Az app ezt az azonosítót az App Store-beli letöltésedből hozza létre, és minden eszközödön ugyanaz. Azt is megkapja, mikor látod a vásárlási képernyőt, és honnan nyitottad meg. A kapcsolatból következtethet az országodra. Ezeket az adatokat az Egyesült Államokban tárolja: {revenuecat}. A nevedet, a leleteidet és az eredményeidet soha nem küldjük el neki."
         ]
       },
       {
         "h": "Hogyan használják az appot",
         "p": [
-          "Az app fejlesztéséhez a TelemetryDecket használjuk. Megmutatja, mi történik az appban, például hogy befejeződött-e egy importálás, az időponttal, az eszköz modelljével, a rendszerrel, az app verziójával és olyan beállításokkal együtt, mint a nyelv, a régió és a szövegméret. Az eszközöd küldés előtt visszafordíthatatlanul titkosítja ugyanezt az azonosítót, így sem mi, sem a TelemetryDeck nem tudjuk, ki vagy. A TelemetryDeck nem tárolja az IP-címedet, és az adatokat az Európai Unióban őrzi: {telemetrydeck}. A leleteidet, az eredményeidet, a nevedet és a születési dátumodat soha nem küldjük el neki."
+          "Az app fejlesztéséhez a TelemetryDecket használjuk. Megmutatja, mi történik az appban, például hogy befejeződött-e egy importálás, az időponttal, az eszköz modelljével, a rendszerrel, az app verziójával és olyan beállításokkal együtt, mint a nyelv, a régió és a szövegméret. Az eszközöd küldés előtt visszafordíthatatlanul titkosítja ugyanezt az azonosítót, így sem mi, sem a TelemetryDeck nem tudjuk, ki vagy. A TelemetryDeck nem tárolja az IP-címedet, és az adatokat az Európai Unióban őrzi: {telemetrydeck}. A leleteidet, az eredményeidet, a nevedet és a születési dátumodat soha nem küldjük el neki.",
+          "Ha vásárolsz valamit vagy visszakapod a pénzed, a RevenueCat erről a TelemetryDecket is értesíti: mi volt az, mikor, az ár, a pénznem, az ország és az Apple tranzakciószáma. Ezt a titkosított azonosítóval küldi, néha pedig az eredetivel, amely szintén névtelen."
         ]
       },
       {
         "h": "Amikor megosztasz",
         "p": [
           "Ha megosztod az eredményeidet vagy egy leletet, azok az általad választott apphoz vagy személyhez kerülnek."
+        ]
+      },
+      {
+        "h": "Ha hibát jelentesz be",
+        "p": [
+          "Ha valami nem sikerül, az appból írhatsz nekünk. Az app előkészít egy e-mailt egy diagnosztikai jelentéssel: mit csinált az app, az eszköz típusa, rendszere és szabad tárhelye, a nyelv és az app verziója. Nincsenek benne eredmények, nevek, sem szöveg a leleteidből. Semmi nem megy el, amíg el nem küldöd az e-mailt, és vele az e-mail-címedet is megkapjuk.",
+          "Ha szeretnéd, hozzáadhatod a PDF-et. Érzékeny adatokat tartalmaz: a nevedet, a születési dátumodat és az egészségügyi eredményeidet. Csak a hiba kijavítására használjuk, utána töröljük. Ha azt szeretnéd, hogy hamarabb töröljük, írj ide: {mail}.",
+          "A levelezésünk a Google Workspace szolgáltatásban van, ezért ezeket az üzeneteket a Google tárolja nekünk."
         ]
       },
       {

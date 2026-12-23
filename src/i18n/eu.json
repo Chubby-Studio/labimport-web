@@ -107,7 +107,7 @@
         "h": "Emaitza bat gaizki dago edo falta da",
         "p": [
           "Zuzendu aplikazioan emaitzak Salud aplikaziora gehitu aurretik. Proba batzuk ezin dira Salud aplikaziora gehitu, eta aplikazioak zein diren esaten dizu.",
-          "Laborategi berarekin berriro gertatzen bada, esaguzu laborategiaren eta probaren izena. Ez bidali zure txostena, mesedez: ez dugu behar, eta pribatua da."
+          "Laborategi berarekin berriro gertatzen bada, ireki Ezarpenak aplikazioan eta sakatu Eman arazo baten berri. Guretzako mezu elektroniko bat prestatzen du, emaitzarik eta izenik gabeko diagnostiko-txosten batekin. PDFa gehitzea aukerakoa da: errorea aurkitzen laguntzen digu, baina informazio sentikorra da."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "2026ko abenduaren 23an eguneratua",
   "privacy_summary": [
     "Konturik gabe. Ez dizugu posta elektronikorik ez pasahitzik eskatzen.",
-    "Gure zerbitzaririk gabe. Zure txostenak zure gailuan irakurtzen dira, eta inoiz ez zaizkigu iristen.",
+    "Gure zerbitzaririk gabe. Zure txostenak zure gailuan irakurtzen dira, eta zuk bidaltzen badizkiguzu bakarrik iristen zaizkigu.",
     "Kanpoko bi zerbitzuk erosketen eta aplikazioaren erabileraren datuak jasotzen dituzte. Ez dituzte inoiz zure txostenak edo emaitzak jasotzen.",
     "Iragarkirik eta jarraipenik gabe aplikazioan. Webgune honek bisitak zenbatzen ditu soilik zuk onartzen baduzu."
   ],
   "privacy": {
     "title": "Pribatutasuna",
-    "description": "Lab Importen pribatutasun-politika: konturik gabe eta gure zerbitzaririk gabe. Zure analisiak iPhonean edo iPadean irakurtzen dira, eta inoiz ez zaizkigu iristen.",
-    "intro": "Lab Importek analisiak irakurtzen ditu, eta horiek dira dituzun dokumenturik pribatuenetakoak. Horregatik, zure gailuan irakurtzen dira, eta inoiz ez zaizkigu iristen.",
+    "description": "Lab Importen pribatutasun-politika: konturik gabe eta gure zerbitzaririk gabe. Zure analisiak iPhonean edo iPadean irakurtzen dira, eta zuk bidaltzen badizkiguzu bakarrik iristen zaizkigu.",
+    "intro": "Lab Importek analisiak irakurtzen ditu, eta horiek dira dituzun dokumenturik pribatuenetakoak. Horregatik, zure gailuan irakurtzen dira, eta zuk bidaltzen badizkiguzu bakarrik iristen zaizkigu.",
     "sections": [
       {
         "h": "Zure txostenak",
@@ -158,19 +158,28 @@
         "h": "Erosketak",
         "p": [
           "Applek kudeatzen du ordainketa. Guk ez dugu inoiz zure txartela edo ordainketa-daturik ikusten.",
-          "Zer erosi duzun jakiteko, aplikazioak RevenueCat erabiltzen du. Appleren erosketa-agiria, gailu mota eta haren sistema, aplikazioa azkenekoz noiz erabili zenuen eta identifikatzaile anonimo bat jasotzen ditu. Aplikazioak App Storeko zure deskargatik sortzen du identifikatzaile hori, eta berdina da zure gailu guztietan. Konexioaren arabera zure herrialdea ondoriozta dezake. Datu horiek Estatu Batuetan gordetzen ditu: {revenuecat}. Ez dizkiogu inoiz zure izena, txostenak edo emaitzak bidaltzen."
+          "Zer erosi duzun jakiteko, aplikazioak RevenueCat erabiltzen du. Appleren erosketa-agiria, gailu mota eta haren sistema, aplikazioa azkenekoz noiz erabili zenuen eta identifikatzaile anonimo bat jasotzen ditu. Aplikazioak App Storeko zure deskargatik sortzen du identifikatzaile hori, eta berdina da zure gailu guztietan. Erosketa-pantaila noiz ikusten duzun eta nondik ireki duzun ere jasotzen du. Konexioaren arabera zure herrialdea ondoriozta dezake. Datu horiek Estatu Batuetan gordetzen ditu: {revenuecat}. Ez dizkiogu inoiz zure izena, txostenak edo emaitzak bidaltzen."
         ]
       },
       {
         "h": "Nola erabiltzen den aplikazioa",
         "p": [
-          "Aplikazioa hobetzeko TelemetryDeck erabiltzen dugu. Aplikazioan zer egiten den esaten digu, adibidez inportazio bat amaitu den, orduarekin, gailuaren modeloarekin, sistemarekin, aplikazioaren bertsioarekin eta hizkuntza, eskualdea eta testuaren tamaina bezalako ezarpenekin batera. Zure gailuak modu itzulezinean zifratzen du identifikatzaile hori bera bidali aurretik; beraz, ez guk ez TelemetryDeckek ez dakigu nor zaren. TelemetryDeckek ez du zure IP helbidea gordetzen, eta datuak Europar Batasunean gordetzen ditu: {telemetrydeck}. Ez dizkiogu inoiz zure txostenak, emaitzak, izena edo jaioteguna bidaltzen."
+          "Aplikazioa hobetzeko TelemetryDeck erabiltzen dugu. Aplikazioan zer egiten den esaten digu, adibidez inportazio bat amaitu den, orduarekin, gailuaren modeloarekin, sistemarekin, aplikazioaren bertsioarekin eta hizkuntza, eskualdea eta testuaren tamaina bezalako ezarpenekin batera. Zure gailuak modu itzulezinean zifratzen du identifikatzaile hori bera bidali aurretik; beraz, ez guk ez TelemetryDeckek ez dakigu nor zaren. TelemetryDeckek ez du zure IP helbidea gordetzen, eta datuak Europar Batasunean gordetzen ditu: {telemetrydeck}. Ez dizkiogu inoiz zure txostenak, emaitzak, izena edo jaioteguna bidaltzen.",
+          "Zerbait erosten duzunean edo dirua itzultzen dizutenean, RevenueCatek TelemetryDecki ere jakinarazten dio: zer zen, noiz, prezioa, moneta, herrialdea eta Appleren transakzio-zenbakia. Identifikatzaile zifratuarekin bidaltzen du, eta batzuetan jatorrizkoarekin, hura ere anonimoa baita."
         ]
       },
       {
         "h": "Partekatzen duzunean",
         "p": [
           "Zure emaitzak edo txosten bat partekatzen baduzu, zuk aukeratutako aplikaziora edo pertsonarengana doaz."
+        ]
+      },
+      {
+        "h": "Arazo baten berri ematen baduzu",
+        "p": [
+          "Zerbaitek huts egiten duenean, aplikaziotik idatz diezagukezu. Mezu elektroniko bat prestatzen du diagnostiko-txosten batekin: aplikazioak zer egin duen, gailuaren modeloa, haren sistema eta leku librea, hizkuntza eta aplikazioaren bertsioa. Ez du emaitzarik, izenik eta zure txostenetako testurik. Ez da ezer bidaltzen zuk mezua bidali arte, eta harekin batera zure helbide elektronikoa ere jasotzen dugu.",
+          "PDFa gehi dezakezu, nahi baduzu. Informazio sentikorra da: zure izena, jaioteguna eta osasun-emaitzak ditu. Errorea konpontzeko bakarrik erabiltzen dugu, eta gero ezabatu egiten dugu. Lehenago ezabatzea nahi baduzu, idatzi {mail} helbidera.",
+          "Gure posta Google Workspacen dago; beraz, Googlek gordetzen ditu mezu horiek guretzat."
         ]
       },
       {
