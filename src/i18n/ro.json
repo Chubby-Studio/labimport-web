@@ -164,7 +164,8 @@
       {
         "h": "Cum este folosită aplicația",
         "p": [
-          "Ca să îmbunătățim aplicația, folosim TelemetryDeck. Serviciul ne spune ce se face în aplicație, de exemplu dacă un import s-a încheiat, împreună cu ora, modelul dispozitivului, sistemul, versiunea aplicației și configurări precum limba, regiunea și dimensiunea textului. Dispozitivul tău criptează ireversibil același identificator înainte de a-l trimite, așa că nici noi, nici TelemetryDeck nu știm cine ești. TelemetryDeck nu stochează adresa ta IP și păstrează datele în Uniunea Europeană: {telemetrydeck}. Nu îi trimitem niciodată buletinele, rezultatele, numele sau data ta de naștere."
+          "Ca să îmbunătățim aplicația, folosim TelemetryDeck. Serviciul ne spune ce se face în aplicație, de exemplu dacă un import s-a încheiat, împreună cu ora, modelul dispozitivului, sistemul, versiunea aplicației și configurări precum limba, regiunea și dimensiunea textului. Dispozitivul tău criptează ireversibil același identificator înainte de a-l trimite, așa că nici noi, nici TelemetryDeck nu știm cine ești. TelemetryDeck nu stochează adresa ta IP și păstrează datele în Uniunea Europeană: {telemetrydeck}. Nu îi trimitem niciodată buletinele, rezultatele, numele sau data ta de naștere.",
+          "Când cumperi ceva sau primești banii înapoi, RevenueCat anunță și TelemetryDeck: ce era, când, prețul, moneda, țara și numărul tranzacției de la Apple. Le trimite cu identificatorul criptat și uneori cu cel original, care este tot anonim."
         ]
       },
       {

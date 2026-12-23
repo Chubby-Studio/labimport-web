@@ -164,7 +164,8 @@
       {
         "h": "Hvordan appen brukes",
         "p": [
-          "For å forbedre appen bruker vi TelemetryDeck. Tjenesten forteller oss hva som gjøres i appen, for eksempel om en import ble fullført, sammen med tidspunktet, enhetsmodellen, systemet, appversjonen og innstillinger som språk, område og tekststørrelse. Enheten din krypterer den samme identifikatoren ugjenkallelig før den sendes, så verken vi eller TelemetryDeck vet hvem du er. TelemetryDeck lagrer ikke IP-adressen din og oppbevarer dataene i Den europeiske union: {telemetrydeck}. Vi sender den aldri prøvesvarene, resultatene, navnet eller fødselsdatoen din."
+          "For å forbedre appen bruker vi TelemetryDeck. Tjenesten forteller oss hva som gjøres i appen, for eksempel om en import ble fullført, sammen med tidspunktet, enhetsmodellen, systemet, appversjonen og innstillinger som språk, område og tekststørrelse. Enheten din krypterer den samme identifikatoren ugjenkallelig før den sendes, så verken vi eller TelemetryDeck vet hvem du er. TelemetryDeck lagrer ikke IP-adressen din og oppbevarer dataene i Den europeiske union: {telemetrydeck}. Vi sender den aldri prøvesvarene, resultatene, navnet eller fødselsdatoen din.",
+          "Når du kjøper noe eller får pengene tilbake, forteller RevenueCat det også til TelemetryDeck: hva det var, når, prisen, valutaen, landet og transaksjonsnummeret fra Apple. Det sendes med den krypterte identifikatoren og noen ganger med den opprinnelige, som også er anonym."
         ]
       },
       {

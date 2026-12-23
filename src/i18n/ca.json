@@ -164,7 +164,8 @@
       {
         "h": "Com es fa servir l’app",
         "p": [
-          "Per millorar l’app fem servir TelemetryDeck. Ens diu què s’hi fa, per exemple si una importació ha acabat, juntament amb l’hora, el model de dispositiu, el sistema, la versió de l’app i ajustos com l’idioma, la regió i la mida del text. El teu dispositiu xifra aquest mateix identificador de manera irreversible abans d’enviar-lo, de manera que ni nosaltres ni TelemetryDeck sabem qui ets. TelemetryDeck no desa la teva adreça IP i conserva les dades a la Unió Europea: {telemetrydeck}. No li enviem mai els teus informes, els teus resultats, el teu nom ni la teva data de naixement."
+          "Per millorar l’app fem servir TelemetryDeck. Ens diu què s’hi fa, per exemple si una importació ha acabat, juntament amb l’hora, el model de dispositiu, el sistema, la versió de l’app i ajustos com l’idioma, la regió i la mida del text. El teu dispositiu xifra aquest mateix identificador de manera irreversible abans d’enviar-lo, de manera que ni nosaltres ni TelemetryDeck sabem qui ets. TelemetryDeck no desa la teva adreça IP i conserva les dades a la Unió Europea: {telemetrydeck}. No li enviem mai els teus informes, els teus resultats, el teu nom ni la teva data de naixement.",
+          "Quan compres alguna cosa o et tornen els diners, RevenueCat també ho diu a TelemetryDeck: què era, quan, el preu, la moneda, el país i el número de transacció d’Apple. Ho envia amb l’identificador xifrat i de vegades amb l’original, que també és anònim."
         ]
       },
       {

@@ -164,7 +164,8 @@
       {
         "h": "Miten sovellusta käytetään",
         "p": [
-          "Käytämme TelemetryDeckiä sovelluksen parantamiseen. Se kertoo meille, mitä sovelluksessa tehdään, esimerkiksi valmistuiko tuonti, sekä kellonajan, laitteen mallin, järjestelmän, sovelluksen version ja asetuksia, kuten kielen, alueen ja tekstin koon. Laitteesi salaa saman tunnisteen peruuttamattomasti ennen lähettämistä, joten me tai TelemetryDeck emme tiedä, kuka olet. TelemetryDeck ei tallenna IP-osoitettasi ja säilyttää tiedot Euroopan unionissa: {telemetrydeck}. Emme koskaan lähetä sille raporttejasi, tuloksiasi, nimeäsi tai syntymäaikaasi."
+          "Käytämme TelemetryDeckiä sovelluksen parantamiseen. Se kertoo meille, mitä sovelluksessa tehdään, esimerkiksi valmistuiko tuonti, sekä kellonajan, laitteen mallin, järjestelmän, sovelluksen version ja asetuksia, kuten kielen, alueen ja tekstin koon. Laitteesi salaa saman tunnisteen peruuttamattomasti ennen lähettämistä, joten me tai TelemetryDeck emme tiedä, kuka olet. TelemetryDeck ei tallenna IP-osoitettasi ja säilyttää tiedot Euroopan unionissa: {telemetrydeck}. Emme koskaan lähetä sille raporttejasi, tuloksiasi, nimeäsi tai syntymäaikaasi.",
+          "Kun ostat jotain tai saat rahasi takaisin, RevenueCat kertoo siitä myös TelemetryDeckille: mitä ostit, milloin, hinnan, valuutan, maan ja Applen tapahtumanumeron. Se lähettää tiedot salatun tunnisteen kanssa ja joskus alkuperäisen kanssa, joka on sekin anonyymi."
         ]
       },
       {
