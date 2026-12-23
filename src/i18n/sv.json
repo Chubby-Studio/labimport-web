@@ -129,7 +129,7 @@
     "Inget konto. Vi ber inte om din e-post eller något lösenord.",
     "Ingen egen server. Dina provsvar läses på din enhet och når oss bara om du skickar dem.",
     "Två externa tjänster får uppgifter om köp och om hur appen används. De får aldrig dina provsvar eller resultat.",
-    "Ingen reklam och ingen spårning."
+    "Ingen reklam och ingen spårning i appen. Den här webbplatsen räknar besök bara om du godkänner det."
   ],
   "privacy": {
     "title": "Integritet",
@@ -191,7 +191,8 @@
       {
         "h": "Den här webbplatsen",
         "p": [
-          "labimport.app ligger på GitHub Pages, som loggar besök av säkerhetsskäl enligt sitt integritetsmeddelande: {github}. Webbplatsen använder inga kakor och ingen besöksanalys. Om du väljer ett språk kommer webbläsaren ihåg det."
+          "labimport.app ligger på GitHub Pages, som loggar besök av säkerhetsskäl enligt sitt integritetsmeddelande: {github}. Om du väljer ett språk kommer webbläsaren ihåg det.",
+          "Om du godkänner det i cookiemeddelandet använder webbplatsen också Google Analytics för att räkna besök och se vilka sidor som läses. Google sätter då cookies och tar emot din IP-adress och webbläsaruppgifter enligt sin integritetspolicy: {google}. Om du avböjer laddas ingen analys och ingen cookie sätts. Du kan när som helst ändra ditt val via länken Cookies längst ned på varje sida."
         ]
       },
       {
@@ -203,5 +204,9 @@
     ]
   },
   "notice_link": "Visa sidan på svenska",
-  "notice_close": "Stäng"
+  "notice_close": "Stäng",
+  "cookie_text": "Vi vill gärna använda cookies från Google Analytics för att räkna besök på den här webbplatsen. Inget laddas om du inte godkänner.",
+  "cookie_accept": "Godkänn",
+  "cookie_reject": "Avböj",
+  "cookie_link": "Cookies"
 }

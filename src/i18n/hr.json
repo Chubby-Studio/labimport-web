@@ -129,7 +129,7 @@
     "Bez računa. Ne tražimo e-mail ni lozinku.",
     "Bez našeg poslužitelja. Vaši se nalazi čitaju na vašem uređaju i dolaze do nas samo ako nam ih pošaljete.",
     "Dvije vanjske usluge primaju podatke o kupnjama i korištenju aplikacije. Nikad ne primaju vaše nalaze ni rezultate.",
-    "Bez oglasa i bez praćenja."
+    "Bez oglasa i bez praćenja u aplikaciji. Ova stranica broji posjete samo ako to prihvatite."
   ],
   "privacy": {
     "title": "Privatnost",
@@ -191,7 +191,8 @@
       {
         "h": "Ova stranica",
         "p": [
-          "labimport.app poslužuje GitHub Pages, koji radi sigurnosti bilježi posjete prema svojoj izjavi o privatnosti: {github}. Stranica ne koristi kolačiće ni analitiku. Ako odaberete jezik, preglednik ga pamti."
+          "labimport.app poslužuje GitHub Pages, koji radi sigurnosti bilježi posjete prema svojoj izjavi o privatnosti: {github}. Ako odaberete jezik, preglednik ga pamti.",
+          "Ako to prihvatite u obavijesti o kolačićima, web-mjesto koristi i Google Analytics za brojanje posjeta i praćenje koje se stranice čitaju. Google tada postavlja kolačiće i prima vašu IP adresu i podatke o pregledniku u skladu sa svojim pravilima o privatnosti: {google}. Ako to odbijete, ne učitava se nikakva analitika i ne postavlja se nijedan kolačić. Svoj izbor možete promijeniti u bilo kojem trenutku putem poveznice Kolačići na dnu svake stranice."
         ]
       },
       {
@@ -203,5 +204,9 @@
     ]
   },
   "notice_link": "Pogledajte ovu stranicu na hrvatskom",
-  "notice_close": "Zatvori"
+  "notice_close": "Zatvori",
+  "cookie_text": "Željeli bismo koristiti kolačiće Google Analyticsa za brojanje posjeta ovom web-mjestu. Ništa se ne učitava ako ne prihvatite.",
+  "cookie_accept": "Prihvati",
+  "cookie_reject": "Odbij",
+  "cookie_link": "Kolačići"
 }

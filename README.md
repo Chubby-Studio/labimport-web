@@ -28,12 +28,24 @@ prefers another language, a notice offers it.
   Chinese is written by hand, because the package only has Simplified.
 - `src/lib/store.ts`: the App Store identifier. While it is empty the site says "Coming soon"; once
   filled in, it shows the download button.
+- `src/lib/analytics.ts`: the Google Tag Manager container. See Analytics below.
 - `public/assets/`: styles, icon, fonts and social previews. Apple devices use SF Pro from the system
   and the rest Roboto Flex, whose license is in the same folder.
 - `tools/frames.mjs`: puts a capture of the app inside the picture of a real iPhone. The pictures are
   not in the repository; `FRAMES` is the folder that has them.
 - `tools/og.mjs`: renders the social previews from the built home. Run it again after changing a
   `home_h1` or the header, and raise the version of the image in `Base.astro`, since apps keep the old one.
+
+## Analytics
+
+The site counts visits with Google Analytics (`G-YBHHS1X9RG`), whose tag is inside the Tag Manager
+container `GTM-5BCN36SG`. `site.js` loads the container only after the visitor accepts the cookie
+notice, and with every advertising permission denied. The choice is kept in the browser under
+`consent`, and the Cookies link in the footer opens the notice again. Withdrawing it deletes the
+cookies.
+
+Any tag added to the container reaches the site without a deploy. Before adding one, check that the
+cookie notice and the "This website" section of the privacy page still tell the truth.
 
 ## Translations
 

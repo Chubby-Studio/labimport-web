@@ -129,7 +129,7 @@
     "Konturik gabe. Ez dizugu posta elektronikorik ez pasahitzik eskatzen.",
     "Gure zerbitzaririk gabe. Zure txostenak zure gailuan irakurtzen dira, eta zuk bidaltzen badizkiguzu bakarrik iristen zaizkigu.",
     "Kanpoko bi zerbitzuk erosketen eta aplikazioaren erabileraren datuak jasotzen dituzte. Ez dituzte inoiz zure txostenak edo emaitzak jasotzen.",
-    "Iragarkirik eta jarraipenik gabe."
+    "Iragarkirik eta jarraipenik gabe aplikazioan. Webgune honek bisitak zenbatzen ditu soilik zuk onartzen baduzu."
   ],
   "privacy": {
     "title": "Pribatutasuna",
@@ -191,7 +191,8 @@
       {
         "h": "Webgune hau",
         "p": [
-          "labimport.app GitHub Pages zerbitzuan dago, eta horrek bisitak erregistratzen ditu segurtasunagatik, bere pribatutasun-adierazpenaren arabera: {github}. Webguneak ez du cookierik ez analitikarik erabiltzen. Hizkuntza bat aukeratzen baduzu, nabigatzaileak gogoratzen du."
+          "labimport.app GitHub Pages zerbitzuan dago, eta horrek bisitak erregistratzen ditu segurtasunagatik, bere pribatutasun-adierazpenaren arabera: {github}. Hizkuntza bat aukeratzen baduzu, nabigatzaileak gogoratzen du.",
+          "Cookieen oharrean onartzen baduzu, webguneak Google Analytics ere erabiltzen du bisitak zenbatzeko eta zein orrialde irakurtzen diren ikusteko. Orduan, Googlek cookieak gordetzen ditu eta zure IP helbidea eta nabigatzailearen datuak jasotzen ditu, bere pribatutasun-politikaren arabera: {google}. Baztertzen baduzu, ez da analitikarik kargatzen eta ez da cookierik gordetzen. Aukera edozein unetan alda dezakezu orrialde bakoitzaren oineko Cookieak estekarekin."
         ]
       },
       {
@@ -203,5 +204,9 @@
     ]
   },
   "notice_link": "Ikusi orri hau euskaraz",
-  "notice_close": "Itxi"
+  "notice_close": "Itxi",
+  "cookie_text": "Google Analytics-en cookieak erabili nahi genituzke webgune honen bisitak zenbatzeko. Ez da ezer kargatzen onartzen ez baduzu.",
+  "cookie_accept": "Onartu",
+  "cookie_reject": "Baztertu",
+  "cookie_link": "Cookieak"
 }

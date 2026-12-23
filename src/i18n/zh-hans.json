@@ -129,7 +129,7 @@
     "没有账户。我们不会索要您的邮箱或密码。",
     "没有我们的服务器。化验单在您的设备上读取，只有您主动发送时才会传给我们。",
     "两项外部服务会收到有关购买和 App 使用情况的数据，但绝不会收到您的化验单或结果。",
-    "没有广告，也没有跟踪。"
+    "应用中没有广告，也没有跟踪。只有在您同意后，本网站才会统计访问量。"
   ],
   "privacy": {
     "title": "隐私",
@@ -191,7 +191,8 @@
       {
         "h": "本网站",
         "p": [
-          "labimport.app 由 GitHub Pages 提供。出于安全考虑，GitHub Pages 会根据其隐私声明记录访问：{github}。本网站不使用 Cookie，也不使用分析工具。如果您选择了语言，浏览器会记住它。"
+          "labimport.app 由 GitHub Pages 提供。出于安全考虑，GitHub Pages 会根据其隐私声明记录访问：{github}。如果您选择了语言，浏览器会记住它。",
+          "如果您在 Cookie 提示中同意，本网站还会使用 Google Analytics 统计访问量并了解哪些页面被阅读。届时 Google 会设置 Cookie，并依据其隐私政策接收您的 IP 地址和浏览器信息：{google}。如果您拒绝，不会加载任何分析工具，也不会设置任何 Cookie。您可以随时通过每个页面底部的“Cookie”链接更改选择。"
         ]
       },
       {
@@ -203,5 +204,9 @@
     ]
   },
   "notice_link": "以简体中文查看此页面",
-  "notice_close": "关闭"
+  "notice_close": "关闭",
+  "cookie_text": "我们希望使用 Google Analytics 的 Cookie 统计本网站的访问量。除非您同意，否则不会加载任何内容。",
+  "cookie_accept": "同意",
+  "cookie_reject": "拒绝",
+  "cookie_link": "Cookie"
 }

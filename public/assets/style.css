@@ -213,7 +213,8 @@ main:has(+ .closing) { padding-bottom: clamp(5rem, 10vw, 8.5rem); }
 footer { color: var(--quiet); font-size: 0.9375rem; }
 .foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 2rem; padding-block: 2rem 2.5rem; border-top: 1px solid var(--line); }
 .foot a { color: var(--quiet); text-decoration: none; }
-.foot a:hover, .foot nav a[aria-current] { color: var(--ink); }
+.foot nav button { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: start; cursor: pointer; }
+.foot a:hover, .foot nav button:hover, .foot nav a[aria-current] { color: var(--ink); }
 .foot .foot-name { color: var(--ink); font-size: 1.0625rem; font-weight: 600; }
 .foot nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1.75rem; flex: 1; }
 @media (max-width: 47.99rem) {
@@ -239,3 +240,10 @@ footer { color: var(--quiet); font-size: 0.9375rem; }
 .notice { position: fixed; z-index: 10; inset-inline: 1rem; bottom: 1rem; width: fit-content; max-width: calc(100vw - 2rem); margin-inline: auto; display: flex; align-items: center; gap: 0.25rem; padding: 0.35rem 0.35rem 0.35rem 1.25rem; border-radius: 99px; background: #17181c; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.14), 0 12px 30px rgb(0 12 50 / 0.3); }
 .notice a { color: #ffffff; font-weight: 500; }
 .notice button { width: 2.5rem; height: 2.5rem; border: 0; border-radius: 99px; background: transparent; color: #ffffff; font-size: 1.25rem; cursor: pointer; }
+/* The cookie notice: the same dark box with a sentence and two equal buttons. */
+.notice.consent { display: block; max-width: min(25rem, calc(100vw - 2rem)); padding: 1rem; border-radius: 20px; color: #ffffff; font-size: 0.875rem; line-height: 1.4; }
+.consent p { margin: 0 0.25rem 0.8rem; }
+.consent div { display: flex; gap: 0.5rem; }
+.notice.consent button { flex: 1; width: auto; padding-inline: 1rem; background: rgb(255 255 255 / 0.14); font: inherit; font-weight: 600; }
+.notice.consent button:hover { background: rgb(255 255 255 / 0.24); }
+@media (min-width: 48rem) { .notice.consent { inset-inline: auto 1.5rem; bottom: 1.5rem; } }

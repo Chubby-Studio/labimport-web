@@ -129,7 +129,7 @@
     "Bez konta. Nie prosimy o e-mail ani hasło.",
     "Bez naszego serwera. Twoje wyniki są odczytywane na Twoim urządzeniu i trafiają do nas tylko wtedy, gdy je nam wyślesz.",
     "Dwie zewnętrzne usługi otrzymują dane o zakupach i korzystaniu z aplikacji. Nigdy nie otrzymują Twoich wyników badań.",
-    "Bez reklam i bez śledzenia."
+    "Bez reklam i bez śledzenia w aplikacji. Ta strona liczy odwiedziny tylko za Twoją zgodą."
   ],
   "privacy": {
     "title": "Prywatność",
@@ -191,7 +191,8 @@
       {
         "h": "Ta strona",
         "p": [
-          "Stronę labimport.app udostępnia GitHub Pages, które ze względów bezpieczeństwa rejestruje odwiedziny zgodnie ze swoim oświadczeniem o prywatności: {github}. Strona nie używa plików cookie ani narzędzi analitycznych. Jeśli wybierzesz język, przeglądarka go zapamięta."
+          "Stronę labimport.app udostępnia GitHub Pages, które ze względów bezpieczeństwa rejestruje odwiedziny zgodnie ze swoim oświadczeniem o prywatności: {github}. Jeśli wybierzesz język, przeglądarka go zapamięta.",
+          "Jeśli zaakceptujesz to w komunikacie o plikach cookie, witryna korzysta też z Google Analytics, aby liczyć wizyty i sprawdzać, które strony są czytane. Google zapisuje wtedy pliki cookie i otrzymuje Twój adres IP oraz dane przeglądarki zgodnie ze swoją polityką prywatności: {google}. Jeśli odmówisz, żadna analityka nie zostanie załadowana ani żaden plik cookie zapisany. Swój wybór możesz zmienić w każdej chwili za pomocą linku Cookies na dole każdej strony."
         ]
       },
       {
@@ -203,5 +204,9 @@
     ]
   },
   "notice_link": "Zobacz tę stronę po polsku",
-  "notice_close": "Zamknij"
+  "notice_close": "Zamknij",
+  "cookie_text": "Chcielibyśmy używać plików cookie Google Analytics do liczenia wizyt w tej witrynie. Bez Twojej zgody nic nie zostanie załadowane.",
+  "cookie_accept": "Akceptuję",
+  "cookie_reject": "Odrzucam",
+  "cookie_link": "Cookies"
 }

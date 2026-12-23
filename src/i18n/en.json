@@ -129,7 +129,7 @@
     "No account. We do not ask for your email or a password.",
     "No server of ours. Your reports are read on your device and only reach us if you send them.",
     "Two outside services receive data about purchases and about how the app is used. They never receive your reports or results.",
-    "No ads and no tracking."
+    "No ads and no tracking in the app. This website counts visits only if you accept it."
   ],
   "privacy": {
     "title": "Privacy",
@@ -191,7 +191,8 @@
       {
         "h": "This website",
         "p": [
-          "labimport.app is served by GitHub Pages, which logs visits for security under its privacy statement: {github}. The website uses no cookies and no analytics. If you choose a language, your browser remembers it."
+          "labimport.app is served by GitHub Pages, which logs visits for security under its privacy statement: {github}. If you choose a language, your browser remembers it.",
+          "If you accept it in the cookie notice, the website also uses Google Analytics to count visits and see which pages are read. Google then sets cookies and receives your IP address and browser details under its privacy policy: {google}. If you reject it, no analytics is loaded and no cookie is set. You can change your choice at any time with the Cookies link at the foot of every page."
         ]
       },
       {
@@ -203,5 +204,9 @@
     ]
   },
   "notice_link": "View this page in English",
-  "notice_close": "Close"
+  "notice_close": "Close",
+  "cookie_text": "We would like to use Google Analytics cookies to count visits to this website. Nothing is loaded unless you accept.",
+  "cookie_accept": "Accept",
+  "cookie_reject": "Reject",
+  "cookie_link": "Cookies"
 }

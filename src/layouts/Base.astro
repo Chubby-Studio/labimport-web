@@ -62,6 +62,7 @@ const links = [
       <a class="foot-name" href={localized(code)}>Lab Import</a>
       <nav>
         {links.map((l) => <a href={pagePath(code, l.page)} aria-current={l.page === page ? "page" : undefined}>{l.label}</a>)}
+        <button type="button" data-cookies hidden>{t.cookie_link}</button>
       </nav>
       <span>© 2026 Chubby Studio</span>
       <details class="lang">

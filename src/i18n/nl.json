@@ -129,7 +129,7 @@
     "Geen account. We vragen niet om je e-mailadres of een wachtwoord.",
     "Geen eigen server. Je uitslagen worden op je apparaat gelezen en bereiken ons alleen als je ze zelf stuurt.",
     "Twee externe diensten ontvangen gegevens over aankopen en over het gebruik van de app. Je uitslagen en resultaten ontvangen ze nooit.",
-    "Geen reclame en geen tracking."
+    "Geen reclame en geen tracking in de app. Deze website telt bezoeken alleen als je dat accepteert."
   ],
   "privacy": {
     "title": "Privacy",
@@ -191,7 +191,8 @@
       {
         "h": "Deze website",
         "p": [
-          "labimport.app draait op GitHub Pages, dat bezoeken voor de veiligheid vastlegt volgens zijn privacyverklaring: {github}. De website gebruikt geen cookies en geen statistieken. Kies je een taal, dan onthoudt je browser die."
+          "labimport.app draait op GitHub Pages, dat bezoeken voor de veiligheid vastlegt volgens zijn privacyverklaring: {github}. Kies je een taal, dan onthoudt je browser die.",
+          "Als je het accepteert in de cookiemelding, gebruikt de website ook Google Analytics om bezoeken te tellen en te zien welke pagina’s worden gelezen. Google plaatst dan cookies en ontvangt je IP-adres en browsergegevens volgens zijn privacybeleid: {google}. Als je weigert, wordt er geen analyse geladen en geen cookie geplaatst. Je kunt je keuze altijd wijzigen via de link Cookies onderaan elke pagina."
         ]
       },
       {
@@ -203,5 +204,9 @@
     ]
   },
   "notice_link": "Bekijk deze pagina in het Nederlands",
-  "notice_close": "Sluit"
+  "notice_close": "Sluit",
+  "cookie_text": "We willen graag cookies van Google Analytics gebruiken om bezoeken aan deze website te tellen. Er wordt niets geladen tenzij je akkoord gaat.",
+  "cookie_accept": "Accepteren",
+  "cookie_reject": "Weigeren",
+  "cookie_link": "Cookies"
 }

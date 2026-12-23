@@ -129,7 +129,7 @@
     "Bez účtu. Nechceme váš e-mail ani heslo.",
     "Bez našeho serveru. Vaše zprávy se čtou ve vašem zařízení a dostanou se k nám, jen když nám je pošlete.",
     "Dvě externí služby dostávají údaje o nákupech a o používání aplikace. Vaše zprávy ani výsledky nikdy nedostanou.",
-    "Bez reklam a bez sledování."
+    "Bez reklam a bez sledování v aplikaci. Tento web počítá návštěvy, jen když to přijmete."
   ],
   "privacy": {
     "title": "Soukromí",
@@ -191,7 +191,8 @@
       {
         "h": "Tento web",
         "p": [
-          "labimport.app běží na GitHub Pages, které kvůli bezpečnosti zaznamenávají návštěvy podle svého prohlášení o soukromí: {github}. Web nepoužívá cookies ani analytiku. Když si vyberete jazyk, prohlížeč si ho zapamatuje."
+          "labimport.app běží na GitHub Pages, které kvůli bezpečnosti zaznamenávají návštěvy podle svého prohlášení o soukromí: {github}. Když si vyberete jazyk, prohlížeč si ho zapamatuje.",
+          "Pokud to přijmete v oznámení o cookies, web navíc používá Google Analytics k počítání návštěv a zjištění, které stránky se čtou. Google pak ukládá cookies a dostává vaši IP adresu a údaje o prohlížeči podle svých zásad ochrany osobních údajů: {google}. Pokud to odmítnete, nenačte se žádná analytika ani se neuloží žádný soubor cookie. Svou volbu můžete kdykoli změnit odkazem Cookies v zápatí každé stránky."
         ]
       },
       {
@@ -203,5 +204,9 @@
     ]
   },
   "notice_link": "Zobrazit tuto stránku v češtině",
-  "notice_close": "Zavřít"
+  "notice_close": "Zavřít",
+  "cookie_text": "Rádi bychom používali cookies Google Analytics k počítání návštěv tohoto webu. Bez vašeho souhlasu se nic nenačte.",
+  "cookie_accept": "Přijmout",
+  "cookie_reject": "Odmítnout",
+  "cookie_link": "Cookies"
 }

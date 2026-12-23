@@ -129,7 +129,7 @@
     "Kein Konto. Wir fragen weder nach deiner E-Mail noch nach einem Passwort.",
     "Kein eigener Server. Deine Befunde werden auf deinem Gerät gelesen und erreichen uns nur, wenn du sie uns schickst.",
     "Zwei externe Dienste erhalten Daten über Käufe und die Nutzung der App. Deine Befunde und Ergebnisse erhalten sie nie.",
-    "Keine Werbung und kein Tracking."
+    "Keine Werbung und kein Tracking in der App. Diese Website zählt Besuche nur, wenn du zustimmst."
   ],
   "privacy": {
     "title": "Datenschutz",
@@ -191,7 +191,8 @@
       {
         "h": "Diese Website",
         "p": [
-          "labimport.app wird über GitHub Pages bereitgestellt, das Besuche aus Sicherheitsgründen nach seiner Datenschutzerklärung protokolliert: {github}. Die Website nutzt keine Cookies und keine Analysedienste. Wählst du eine Sprache, merkt sie sich dein Browser."
+          "labimport.app wird über GitHub Pages bereitgestellt, das Besuche aus Sicherheitsgründen nach seiner Datenschutzerklärung protokolliert: {github}. Wählst du eine Sprache, merkt sie sich dein Browser.",
+          "Wenn du es im Cookie-Hinweis akzeptierst, nutzt die Website außerdem Google Analytics, um Besuche zu zählen und zu sehen, welche Seiten gelesen werden. Google setzt dann Cookies und erhält deine IP-Adresse und Browserdaten gemäß seiner Datenschutzerklärung: {google}. Wenn du ablehnst, wird keine Analyse geladen und kein Cookie gesetzt. Du kannst deine Wahl jederzeit über den Link Cookies unten auf jeder Seite ändern."
         ]
       },
       {
@@ -203,5 +204,9 @@
     ]
   },
   "notice_link": "Diese Seite auf Deutsch ansehen",
-  "notice_close": "Schließen"
+  "notice_close": "Schließen",
+  "cookie_text": "Wir würden gern Cookies von Google Analytics verwenden, um Besuche auf dieser Website zu zählen. Ohne deine Zustimmung wird nichts geladen.",
+  "cookie_accept": "Akzeptieren",
+  "cookie_reject": "Ablehnen",
+  "cookie_link": "Cookies"
 }

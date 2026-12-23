@@ -129,7 +129,7 @@
     "Ei tiliä. Emme kysy sähköpostiasi tai salasanaa.",
     "Ei omaa palvelinta. Raporttisi luetaan laitteessasi, ja ne päätyvät meille vain, jos lähetät ne itse.",
     "Kaksi ulkopuolista palvelua saa tietoja ostoista ja sovelluksen käytöstä. Raporttejasi tai tuloksiasi ne eivät saa koskaan.",
-    "Ei mainoksia eikä seurantaa."
+    "Sovelluksessa ei ole mainoksia eikä seurantaa. Tämä sivusto laskee käynnit vain, jos hyväksyt sen."
   ],
   "privacy": {
     "title": "Tietosuoja",
@@ -191,7 +191,8 @@
       {
         "h": "Tämä sivusto",
         "p": [
-          "labimport.app toimii GitHub Pagesissa, joka kirjaa käynnit turvallisuussyistä tietosuojalausuntonsa mukaisesti: {github}. Sivusto ei käytä evästeitä eikä analytiikkaa. Jos valitset kielen, selaimesi muistaa sen."
+          "labimport.app toimii GitHub Pagesissa, joka kirjaa käynnit turvallisuussyistä tietosuojalausuntonsa mukaisesti: {github}. Jos valitset kielen, selaimesi muistaa sen.",
+          "Jos hyväksyt sen evästeilmoituksessa, sivusto käyttää myös Google Analyticsia käyntien laskemiseen ja luettujen sivujen seuraamiseen. Google tallentaa silloin evästeitä ja saa IP-osoitteesi ja selaimesi tiedot tietosuojakäytäntönsä mukaisesti: {google}. Jos hylkäät sen, analytiikkaa ei ladata eikä evästeitä tallenneta. Voit muuttaa valintaasi milloin tahansa jokaisen sivun alareunan Evästeet-linkistä."
         ]
       },
       {
@@ -203,5 +204,9 @@
     ]
   },
   "notice_link": "Näytä tämä sivu suomeksi",
-  "notice_close": "Sulje"
+  "notice_close": "Sulje",
+  "cookie_text": "Haluaisimme käyttää Google Analyticsin evästeitä tämän sivuston käyntien laskemiseen. Mitään ei ladata ilman hyväksyntääsi.",
+  "cookie_accept": "Hyväksy",
+  "cookie_reject": "Hylkää",
+  "cookie_link": "Evästeet"
 }
