@@ -107,7 +107,7 @@
         "h": "Ein Ergebnis ist falsch oder fehlt",
         "p": [
           "Korrigiere es in der App, bevor du die Werte zu Health hinzufügst. Manche Tests lassen sich nicht zu Health hinzufügen, und die App sagt dir, welche.",
-          "Wenn es beim selben Labor wieder passiert, nenne uns das Labor und den Test. Bitte schick uns nicht deinen Befund: Wir brauchen ihn nicht, und er ist privat."
+          "Wenn es beim selben Labor wieder passiert, öffne in der App Einstellungen und tippe auf Problem melden. Die App bereitet eine E-Mail an uns mit einem Diagnosebericht ohne Werte und Namen vor. Das PDF hinzuzufügen ist freiwillig: Es hilft uns, den Fehler zu finden, enthält aber sensible Daten."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Aktualisiert am 23. Dezember 2026",
   "privacy_summary": [
     "Kein Konto. Wir fragen weder nach deiner E-Mail noch nach einem Passwort.",
-    "Kein eigener Server. Deine Befunde werden auf deinem Gerät gelesen und erreichen uns nie.",
+    "Kein eigener Server. Deine Befunde werden auf deinem Gerät gelesen und erreichen uns nur, wenn du sie uns schickst.",
     "Zwei externe Dienste erhalten Daten über Käufe und die Nutzung der App. Deine Befunde und Ergebnisse erhalten sie nie.",
     "Keine Werbung und kein Tracking."
   ],
   "privacy": {
     "title": "Datenschutz",
-    "description": "Datenschutzerklärung von Lab Import: kein Konto und kein eigener Server. Deine Befunde werden auf deinem iPhone oder iPad gelesen und erreichen uns nie.",
-    "intro": "Lab Import liest Laborbefunde, und die gehören zu deinen privatesten Dokumenten. Deshalb werden sie auf deinem Gerät gelesen und erreichen uns nie.",
+    "description": "Datenschutzerklärung von Lab Import: kein Konto und kein eigener Server. Deine Befunde werden auf deinem iPhone oder iPad gelesen und erreichen uns nur, wenn du sie uns schickst.",
+    "intro": "Lab Import liest Laborbefunde, und die gehören zu deinen privatesten Dokumenten. Deshalb werden sie auf deinem Gerät gelesen und erreichen uns nur, wenn du sie uns schickst.",
     "sections": [
       {
         "h": "Deine Befunde",
@@ -171,6 +171,14 @@
         "h": "Wenn du teilst",
         "p": [
           "Wenn du deine Werte oder einen Befund teilst, gehen sie an die App oder Person, die du auswählst."
+        ]
+      },
+      {
+        "h": "Wenn du ein Problem meldest",
+        "p": [
+          "Wenn etwas nicht klappt, kannst du uns aus der App schreiben. Sie bereitet eine E-Mail mit einem Diagnosebericht vor: was die App getan hat, das Gerätemodell, sein System und der freie Speicher, die Sprache und die App-Version. Er enthält keine Werte, keine Namen und keinen Text aus deinen Befunden. Nichts wird gesendet, bis du die E-Mail abschickst, und mit ihr erhalten wir auch deine E-Mail-Adresse.",
+          "Du kannst das PDF hinzufügen, wenn du möchtest. Es enthält sensible Daten: deinen Namen, dein Geburtsdatum und deine Gesundheitswerte. Wir verwenden es nur, um den Fehler zu beheben, und löschen es danach. Wenn wir es früher löschen sollen, schreib an {mail}.",
+          "Unsere E-Mails laufen über Google Workspace, Google speichert diese Nachrichten also für uns."
         ]
       },
       {

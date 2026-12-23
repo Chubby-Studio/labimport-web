@@ -107,7 +107,7 @@
         "h": "Rezultat je pogrešan ili nedostaje",
         "p": [
           "Ispravite ga u aplikaciji prije nego što rezultate dodate u Zdravlje. Neke se pretrage ne mogu dodati u Zdravlje, a aplikacija vam kaže koje.",
-          "Ako se ponovi s istim laboratorijem, javite nam naziv laboratorija i pretrage. Molimo vas da nam ne šaljete nalaz: ne treba nam i privatan je."
+          "Ako se ponovi s istim laboratorijem, otvorite Postavke u aplikaciji i dodirnite Prijavi problem. Aplikacija priprema e-poruku za nas s dijagnostičkim izvješćem bez rezultata i imena. Dodavanje PDF-a nije obavezno: pomaže nam pronaći pogrešku, ali sadrži osjetljive podatke."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Ažurirano 23. prosinca 2026.",
   "privacy_summary": [
     "Bez računa. Ne tražimo e-mail ni lozinku.",
-    "Bez našeg poslužitelja. Vaši se nalazi čitaju na vašem uređaju i nikad ne dolaze do nas.",
+    "Bez našeg poslužitelja. Vaši se nalazi čitaju na vašem uređaju i dolaze do nas samo ako nam ih pošaljete.",
     "Dvije vanjske usluge primaju podatke o kupnjama i korištenju aplikacije. Nikad ne primaju vaše nalaze ni rezultate.",
     "Bez oglasa i bez praćenja."
   ],
   "privacy": {
     "title": "Privatnost",
-    "description": "Pravila privatnosti za Lab Import: bez računa i bez našeg poslužitelja. Vaši se nalazi čitaju na iPhoneu ili iPadu i nikad ne dolaze do nas.",
-    "intro": "Lab Import čita laboratorijske nalaze, a oni su među vašim najprivatnijim dokumentima. Zato se čitaju na vašem uređaju i nikad ne dolaze do nas.",
+    "description": "Pravila privatnosti za Lab Import: bez računa i bez našeg poslužitelja. Vaši se nalazi čitaju na iPhoneu ili iPadu i dolaze do nas samo ako nam ih pošaljete.",
+    "intro": "Lab Import čita laboratorijske nalaze, a oni su među vašim najprivatnijim dokumentima. Zato se čitaju na vašem uređaju i dolaze do nas samo ako nam ih pošaljete.",
     "sections": [
       {
         "h": "Vaši nalazi",
@@ -171,6 +171,14 @@
         "h": "Kad dijelite",
         "p": [
           "Ako podijelite svoje rezultate ili nalaz, odlaze aplikaciji ili osobi koju odaberete."
+        ]
+      },
+      {
+        "h": "Ako prijavite problem",
+        "p": [
+          "Kad nešto ne uspije, možete nam pisati iz aplikacije. Ona priprema e-poruku s dijagnostičkim izvješćem: što je aplikacija radila, model uređaja, njegov sustav i slobodan prostor, jezik i verzija aplikacije. Ne sadrži rezultate, imena ni tekst iz vaših nalaza. Ništa se ne šalje dok ne pošaljete e-poruku, a s njom primamo i vašu adresu e-pošte.",
+          "Možete dodati PDF ako želite. Sadrži osjetljive podatke: vaše ime, datum rođenja i zdravstvene rezultate. Koristimo ga samo za ispravljanje pogreške, a zatim ga brišemo. Ako želite da ga izbrišemo ranije, pišite na {mail}.",
+          "Naša je e-pošta na usluzi Google Workspace, pa Google čuva te poruke za nas."
         ]
       },
       {

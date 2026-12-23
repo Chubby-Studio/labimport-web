@@ -107,7 +107,7 @@
         "h": "Tulos on väärin tai puuttuu",
         "p": [
           "Korjaa se apissa ennen kuin lisäät tulokset Terveyteen. Joitakin kokeita ei voi lisätä Terveyteen, ja appi kertoo mitkä.",
-          "Jos sama toistuu saman laboratorion kanssa, kerro meille laboratorion ja tutkimuksen nimi. Älä lähetä meille raporttiasi: emme tarvitse sitä, ja se on yksityinen."
+          "Jos sama toistuu saman laboratorion kanssa, avaa sovelluksessa Asetukset ja napauta Ilmoita ongelmasta. Sovellus valmistelee meille sähköpostin, jossa on diagnostiikkaraportti ilman tuloksia ja nimiä. PDF:n lisääminen on vapaaehtoista: se auttaa meitä löytämään virheen, mutta siinä on arkaluonteisia tietoja."
         ]
       },
       {
@@ -127,14 +127,14 @@
   "privacy_updated": "Päivitetty 23. joulukuuta 2026",
   "privacy_summary": [
     "Ei tiliä. Emme kysy sähköpostiasi tai salasanaa.",
-    "Ei omaa palvelinta. Raporttisi luetaan laitteessasi, eivätkä ne koskaan päädy meille.",
+    "Ei omaa palvelinta. Raporttisi luetaan laitteessasi, ja ne päätyvät meille vain, jos lähetät ne itse.",
     "Kaksi ulkopuolista palvelua saa tietoja ostoista ja sovelluksen käytöstä. Raporttejasi tai tuloksiasi ne eivät saa koskaan.",
     "Ei mainoksia eikä seurantaa."
   ],
   "privacy": {
     "title": "Tietosuoja",
-    "description": "Lab Importin tietosuojakäytäntö: ei tiliä eikä omaa palvelinta. Laboratoriotuloksesi luetaan iPhonessa tai iPadissa, eivätkä ne koskaan päädy meille.",
-    "intro": "Lab Import lukee laboratoriotuloksia, jotka kuuluvat yksityisimpiin asiakirjoihisi. Siksi ne luetaan laitteessasi, eivätkä ne koskaan päädy meille.",
+    "description": "Lab Importin tietosuojakäytäntö: ei tiliä eikä omaa palvelinta. Laboratoriotuloksesi luetaan iPhonessa tai iPadissa, ja ne päätyvät meille vain, jos lähetät ne itse.",
+    "intro": "Lab Import lukee laboratoriotuloksia, jotka kuuluvat yksityisimpiin asiakirjoihisi. Siksi ne luetaan laitteessasi, ja ne päätyvät meille vain, jos lähetät ne itse.",
     "sections": [
       {
         "h": "Raporttisi",
@@ -171,6 +171,14 @@
         "h": "Kun jaat",
         "p": [
           "Jos jaat tuloksesi tai raportin, ne menevät valitsemallesi apille tai henkilölle."
+        ]
+      },
+      {
+        "h": "Jos ilmoitat ongelmasta",
+        "p": [
+          "Kun jokin epäonnistuu, voit kirjoittaa meille sovelluksesta. Se valmistelee sähköpostin, jossa on diagnostiikkaraportti: mitä sovellus teki, laitteen malli, järjestelmä ja vapaa tila, kieli ja sovelluksen versio. Siinä ei ole tuloksia, nimiä eikä tekstiä raporteistasi. Mitään ei lähetetä ennen kuin lähetät sähköpostin, ja sen mukana saamme myös sähköpostiosoitteesi.",
+          "Voit lisätä PDF:n, jos haluat. Siinä on arkaluonteisia tietoja: nimesi, syntymäaikasi ja terveystuloksesi. Käytämme sitä vain virheen korjaamiseen ja poistamme sen sitten. Jos haluat, että poistamme sen aiemmin, kirjoita osoitteeseen {mail}.",
+          "Sähköpostimme on Google Workspacessa, joten Google säilyttää nämä viestit puolestamme."
         ]
       },
       {
