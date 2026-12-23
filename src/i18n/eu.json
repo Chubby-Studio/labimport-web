@@ -124,7 +124,7 @@
       }
     ]
   },
-  "privacy_updated": "2026ko abenduaren 22an eguneratua",
+  "privacy_updated": "2026ko abenduaren 23an eguneratua",
   "privacy_summary": [
     "Konturik gabe. Ez dizugu posta elektronikorik ez pasahitzik eskatzen.",
     "Gure zerbitzaririk gabe. Zure txostenak zure gailuan irakurtzen dira, eta inoiz ez zaizkigu iristen.",
@@ -158,13 +158,13 @@
         "h": "Erosketak",
         "p": [
           "Applek kudeatzen du ordainketa. Guk ez dugu inoiz zure txartela edo ordainketa-daturik ikusten.",
-          "Zer erosi duzun jakiteko, aplikazioak RevenueCat erabiltzen du. Appleren erosketa-agiria, gailu mota eta haren sistema, aplikazioa azkenekoz noiz erabili zenuen eta ausazko identifikatzaile bat jasotzen ditu. Konexioaren arabera zure herrialdea ondoriozta dezake. Datu horiek Estatu Batuetan gordetzen ditu: {revenuecat}. Ez dizkiogu inoiz zure izena, txostenak edo emaitzak bidaltzen."
+          "Zer erosi duzun jakiteko, aplikazioak RevenueCat erabiltzen du. Appleren erosketa-agiria, gailu mota eta haren sistema, aplikazioa azkenekoz noiz erabili zenuen eta identifikatzaile anonimo bat jasotzen ditu. Aplikazioak App Storeko zure deskargatik sortzen du identifikatzaile hori, eta berdina da zure gailu guztietan. Konexioaren arabera zure herrialdea ondoriozta dezake. Datu horiek Estatu Batuetan gordetzen ditu: {revenuecat}. Ez dizkiogu inoiz zure izena, txostenak edo emaitzak bidaltzen."
         ]
       },
       {
         "h": "Nola erabiltzen den aplikazioa",
         "p": [
-          "Aplikazioa hobetzeko TelemetryDeck erabiltzen dugu. Aplikazioan zer egiten den esaten digu, adibidez inportazio bat amaitu den, orduarekin, gailuaren modeloarekin, sistemarekin, aplikazioaren bertsioarekin eta hizkuntza, eskualdea eta testuaren tamaina bezalako ezarpenekin batera. Zure gailuak modu itzulezinean zifratzen du bere identifikatzailea bidali aurretik; beraz, ez guk ez TelemetryDeckek ez dakigu nor zaren. TelemetryDeckek ez du zure IP helbidea gordetzen, eta datuak Europar Batasunean gordetzen ditu: {telemetrydeck}. Ez dizkiogu inoiz zure txostenak, emaitzak, izena edo jaioteguna bidaltzen."
+          "Aplikazioa hobetzeko TelemetryDeck erabiltzen dugu. Aplikazioan zer egiten den esaten digu, adibidez inportazio bat amaitu den, orduarekin, gailuaren modeloarekin, sistemarekin, aplikazioaren bertsioarekin eta hizkuntza, eskualdea eta testuaren tamaina bezalako ezarpenekin batera. Zure gailuak modu itzulezinean zifratzen du identifikatzaile hori bera bidali aurretik; beraz, ez guk ez TelemetryDeckek ez dakigu nor zaren. TelemetryDeckek ez du zure IP helbidea gordetzen, eta datuak Europar Batasunean gordetzen ditu: {telemetrydeck}. Ez dizkiogu inoiz zure txostenak, emaitzak, izena edo jaioteguna bidaltzen."
         ]
       },
       {

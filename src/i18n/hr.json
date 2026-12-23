@@ -124,7 +124,7 @@
       }
     ]
   },
-  "privacy_updated": "Ažurirano 22. prosinca 2026.",
+  "privacy_updated": "Ažurirano 23. prosinca 2026.",
   "privacy_summary": [
     "Bez računa. Ne tražimo e-mail ni lozinku.",
     "Bez našeg poslužitelja. Vaši se nalazi čitaju na vašem uređaju i nikad ne dolaze do nas.",
@@ -158,13 +158,13 @@
         "h": "Kupnje",
         "p": [
           "Plaćanje obavlja Apple. Nikad ne vidimo vašu bankovnu karticu ni podatke o plaćanju.",
-          "Kako bi znala što ste kupili, aplikacija koristi RevenueCat. Ta usluga prima Appleovu potvrdu o kupnji, vrstu uređaja i njegov sustav, vrijeme kad ste zadnji put koristili aplikaciju i nasumični identifikator. Iz veze može zaključiti u kojoj ste državi. Te podatke čuva u Sjedinjenim Američkim Državama: {revenuecat}. Nikad joj ne šaljemo vaše ime, nalaze ni rezultate."
+          "Kako bi znala što ste kupili, aplikacija koristi RevenueCat. Ta usluga prima Appleovu potvrdu o kupnji, vrstu uređaja i njegov sustav, vrijeme kad ste zadnji put koristili aplikaciju i anonimni identifikator. Aplikacija taj identifikator stvara iz vašeg preuzimanja s App Storea i isti je na svim vašim uređajima. Iz veze može zaključiti u kojoj ste državi. Te podatke čuva u Sjedinjenim Američkim Državama: {revenuecat}. Nikad joj ne šaljemo vaše ime, nalaze ni rezultate."
         ]
       },
       {
         "h": "Kako se aplikacija koristi",
         "p": [
-          "Za poboljšanje aplikacije koristimo TelemetryDeck. Ta nam usluga govori što se radi u aplikaciji, primjerice je li uvoz završen, uz vrijeme, model uređaja, sustav, verziju aplikacije i postavke kao što su jezik, regija i veličina teksta. Vaš uređaj nepovratno šifrira svoj identifikator prije slanja, pa ni mi ni TelemetryDeck ne znamo tko ste. TelemetryDeck ne sprema vašu IP adresu i podatke čuva u Europskoj uniji: {telemetrydeck}. Nikad joj ne šaljemo vaše nalaze, rezultate, ime ni datum rođenja."
+          "Za poboljšanje aplikacije koristimo TelemetryDeck. Ta nam usluga govori što se radi u aplikaciji, primjerice je li uvoz završen, uz vrijeme, model uređaja, sustav, verziju aplikacije i postavke kao što su jezik, regija i veličina teksta. Vaš uređaj nepovratno šifrira taj isti identifikator prije slanja, pa ni mi ni TelemetryDeck ne znamo tko ste. TelemetryDeck ne sprema vašu IP adresu i podatke čuva u Europskoj uniji: {telemetrydeck}. Nikad joj ne šaljemo vaše nalaze, rezultate, ime ni datum rođenja."
         ]
       },
       {

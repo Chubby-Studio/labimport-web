@@ -124,7 +124,7 @@
       }
     ]
   },
-  "privacy_updated": "Güncelleme: 22 Aralık 2026",
+  "privacy_updated": "Güncelleme: 23 Aralık 2026",
   "privacy_summary": [
     "Hesap yok. E-postanızı veya bir parola istemiyoruz.",
     "Bize ait bir sunucu yok. Raporlarınız aygıtınızda okunur ve bize hiç ulaşmaz.",
@@ -158,13 +158,13 @@
         "h": "Satın almalar",
         "p": [
           "Ödemeyi Apple yürütür. Banka kartınızı veya ödeme bilgilerinizi hiçbir zaman görmeyiz.",
-          "Uygulama, ne satın aldığınızı bilmek için RevenueCat’i kullanır. Bu hizmet Apple’ın satın alma makbuzunu, aygıt türünü ve sistemini, uygulamayı en son ne zaman kullandığınızı ve rastgele bir tanımlayıcı alır. Ülkenizi bağlantıdan çıkarabilir. Bu verileri Amerika Birleşik Devletleri’nde saklar: {revenuecat}. Ona adınızı, raporlarınızı veya sonuçlarınızı hiçbir zaman göndermeyiz."
+          "Uygulama, ne satın aldığınızı bilmek için RevenueCat’i kullanır. Bu hizmet Apple’ın satın alma makbuzunu, aygıt türünü ve sistemini, uygulamayı en son ne zaman kullandığınızı ve anonim bir tanımlayıcı alır. Uygulama bu tanımlayıcıyı App Store’daki indirmenizden oluşturur ve tanımlayıcı tüm aygıtlarınızda aynıdır. Ülkenizi bağlantıdan çıkarabilir. Bu verileri Amerika Birleşik Devletleri’nde saklar: {revenuecat}. Ona adınızı, raporlarınızı veya sonuçlarınızı hiçbir zaman göndermeyiz."
         ]
       },
       {
         "h": "Uygulama nasıl kullanılıyor",
         "p": [
-          "Uygulamayı geliştirmek için TelemetryDeck’i kullanırız. Bu hizmet bize uygulamada ne yapıldığını, örneğin bir aktarmanın tamamlanıp tamamlanmadığını, saat, aygıt modeli, sistem, uygulama sürümü ve dil, bölge, metin boyutu gibi ayarlarla birlikte bildirir. Aygıtınız tanımlayıcısını göndermeden önce geri döndürülemez biçimde şifreler, bu yüzden ne biz ne de TelemetryDeck kim olduğunuzu bilir. TelemetryDeck IP adresinizi kaydetmez ve verileri Avrupa Birliği’nde saklar: {telemetrydeck}. Ona raporlarınızı, sonuçlarınızı, adınızı veya doğum tarihinizi hiçbir zaman göndermeyiz."
+          "Uygulamayı geliştirmek için TelemetryDeck’i kullanırız. Bu hizmet bize uygulamada ne yapıldığını, örneğin bir aktarmanın tamamlanıp tamamlanmadığını, saat, aygıt modeli, sistem, uygulama sürümü ve dil, bölge, metin boyutu gibi ayarlarla birlikte bildirir. Aygıtınız aynı tanımlayıcıyı göndermeden önce geri döndürülemez biçimde şifreler, bu yüzden ne biz ne de TelemetryDeck kim olduğunuzu bilir. TelemetryDeck IP adresinizi kaydetmez ve verileri Avrupa Birliği’nde saklar: {telemetrydeck}. Ona raporlarınızı, sonuçlarınızı, adınızı veya doğum tarihinizi hiçbir zaman göndermeyiz."
         ]
       },
       {

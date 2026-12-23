@@ -124,7 +124,7 @@
       }
     ]
   },
-  "privacy_updated": "Uppdaterad 22 december 2026",
+  "privacy_updated": "Uppdaterad 23 december 2026",
   "privacy_summary": [
     "Inget konto. Vi ber inte om din e-post eller något lösenord.",
     "Ingen egen server. Dina provsvar läses på din enhet och når aldrig oss.",
@@ -158,13 +158,13 @@
         "h": "Köp",
         "p": [
           "Apple sköter betalningen. Vi ser aldrig ditt betalkort eller dina betalningsuppgifter.",
-          "För att veta vad du har köpt använder appen RevenueCat. Tjänsten får Apples köpkvitto, typen av enhet och dess system, när du senast använde appen och en slumpmässig identifierare. Den kan härleda ditt land från anslutningen. Uppgifterna lagras i USA: {revenuecat}. Vi skickar aldrig ditt namn, dina provsvar eller dina resultat dit."
+          "För att veta vad du har köpt använder appen RevenueCat. Tjänsten får Apples köpkvitto, typen av enhet och dess system, när du senast använde appen och en anonym identifierare. Appen skapar identifieraren utifrån din hämtning från App Store, och den är densamma på alla dina enheter. Den kan härleda ditt land från anslutningen. Uppgifterna lagras i USA: {revenuecat}. Vi skickar aldrig ditt namn, dina provsvar eller dina resultat dit."
         ]
       },
       {
         "h": "Hur appen används",
         "p": [
-          "För att förbättra appen använder vi TelemetryDeck. Tjänsten berättar vad som görs i appen, till exempel om en import blev klar, tillsammans med tidpunkt, enhetsmodell, system, appversion och inställningar som språk, region och textstorlek. Din enhet krypterar sin identifierare oåterkalleligt innan den skickas, så varken vi eller TelemetryDeck vet vem du är. TelemetryDeck sparar inte din IP-adress och lagrar uppgifterna i Europeiska unionen: {telemetrydeck}. Vi skickar aldrig dina provsvar, dina resultat, ditt namn eller ditt födelsedatum dit."
+          "För att förbättra appen använder vi TelemetryDeck. Tjänsten berättar vad som görs i appen, till exempel om en import blev klar, tillsammans med tidpunkt, enhetsmodell, system, appversion och inställningar som språk, region och textstorlek. Din enhet krypterar samma identifierare oåterkalleligt innan den skickas, så varken vi eller TelemetryDeck vet vem du är. TelemetryDeck sparar inte din IP-adress och lagrar uppgifterna i Europeiska unionen: {telemetrydeck}. Vi skickar aldrig dina provsvar, dina resultat, ditt namn eller ditt födelsedatum dit."
         ]
       },
       {

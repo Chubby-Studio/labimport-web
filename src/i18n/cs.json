@@ -124,7 +124,7 @@
       }
     ]
   },
-  "privacy_updated": "Aktualizováno 22. prosince 2026",
+  "privacy_updated": "Aktualizováno 23. prosince 2026",
   "privacy_summary": [
     "Bez účtu. Nechceme váš e-mail ani heslo.",
     "Bez našeho serveru. Vaše zprávy se čtou ve vašem zařízení a nikdy se k nám nedostanou.",
@@ -158,13 +158,13 @@
         "h": "Nákupy",
         "p": [
           "Platbu zajišťuje Apple. Vaši platební kartu ani platební údaje nikdy nevidíme.",
-          "Aby aplikace věděla, co jste koupili, používá RevenueCat. Tato služba dostává potvrzení o nákupu od Applu, typ zařízení a jeho systém, čas posledního použití aplikace a náhodný identifikátor. Z připojení může odvodit vaši zemi. Tyto údaje uchovává ve Spojených státech: {revenuecat}. Nikdy jí neposíláme vaše jméno, zprávy ani výsledky."
+          "Aby aplikace věděla, co jste koupili, používá RevenueCat. Tato služba dostává potvrzení o nákupu od Applu, typ zařízení a jeho systém, čas posledního použití aplikace a anonymní identifikátor. Aplikace tento identifikátor vytváří z vašeho stažení z App Storu a na všech vašich zařízeních je stejný. Z připojení může odvodit vaši zemi. Tyto údaje uchovává ve Spojených státech: {revenuecat}. Nikdy jí neposíláme vaše jméno, zprávy ani výsledky."
         ]
       },
       {
         "h": "Jak se aplikace používá",
         "p": [
-          "Ke zlepšování aplikace používáme TelemetryDeck. Tato služba nám říká, co se v aplikaci děje, například zda se import dokončil, spolu s časem, modelem zařízení, systémem, verzí aplikace a nastaveními, jako jsou jazyk, oblast a velikost textu. Vaše zařízení svůj identifikátor před odesláním nevratně zašifruje, takže ani my, ani TelemetryDeck nevíme, kdo jste. TelemetryDeck neukládá vaši IP adresu a údaje uchovává v Evropské unii: {telemetrydeck}. Nikdy jí neposíláme vaše zprávy, výsledky, jméno ani datum narození."
+          "Ke zlepšování aplikace používáme TelemetryDeck. Tato služba nám říká, co se v aplikaci děje, například zda se import dokončil, spolu s časem, modelem zařízení, systémem, verzí aplikace a nastaveními, jako jsou jazyk, oblast a velikost textu. Vaše zařízení tentýž identifikátor před odesláním nevratně zašifruje, takže ani my, ani TelemetryDeck nevíme, kdo jste. TelemetryDeck neukládá vaši IP adresu a údaje uchovává v Evropské unii: {telemetrydeck}. Nikdy jí neposíláme vaše zprávy, výsledky, jméno ani datum narození."
         ]
       },
       {

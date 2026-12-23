@@ -124,7 +124,7 @@
       }
     ]
   },
-  "privacy_updated": "Atualizado a 22 de dezembro de 2026",
+  "privacy_updated": "Atualizado a 23 de dezembro de 2026",
   "privacy_summary": [
     "Sem conta. Não pedimos e-mail nem palavra-passe.",
     "Sem servidor nosso. Os seus relatórios são lidos no seu dispositivo e nunca chegam até nós.",
@@ -158,13 +158,13 @@
         "h": "Compras",
         "p": [
           "A Apple trata do pagamento. Nunca vemos o seu cartão nem os seus dados de pagamento.",
-          "Para saber o que comprou, a app usa o RevenueCat. Este serviço recebe o recibo de compra da Apple, o tipo de dispositivo e o respetivo sistema, quando usou a app pela última vez e um identificador aleatório. Pode deduzir o seu país a partir da ligação. Guarda estes dados nos Estados Unidos: {revenuecat}. Nunca lhe enviamos o seu nome, os seus relatórios nem os seus resultados."
+          "Para saber o que comprou, a app usa o RevenueCat. Este serviço recebe o recibo de compra da Apple, o tipo de dispositivo e o respetivo sistema, quando usou a app pela última vez e um identificador anónimo. A app cria este identificador a partir da sua descarga da App Store e é o mesmo em todos os seus dispositivos. Pode deduzir o seu país a partir da ligação. Guarda estes dados nos Estados Unidos: {revenuecat}. Nunca lhe enviamos o seu nome, os seus relatórios nem os seus resultados."
         ]
       },
       {
         "h": "Como a app é utilizada",
         "p": [
-          "Para melhorar a app, usamos o TelemetryDeck. Este serviço diz-nos o que se faz na app, por exemplo se uma importação terminou, juntamente com a hora, o modelo do dispositivo, o sistema, a versão da app e definições como o idioma, a região e o tamanho do texto. O seu dispositivo cifra o respetivo identificador de forma irreversível antes de o enviar, pelo que nem nós nem o TelemetryDeck sabemos quem é. O TelemetryDeck não guarda o seu endereço IP e conserva os dados na União Europeia: {telemetrydeck}. Nunca lhe enviamos os seus relatórios, os seus resultados, o seu nome nem a sua data de nascimento."
+          "Para melhorar a app, usamos o TelemetryDeck. Este serviço diz-nos o que se faz na app, por exemplo se uma importação terminou, juntamente com a hora, o modelo do dispositivo, o sistema, a versão da app e definições como o idioma, a região e o tamanho do texto. O seu dispositivo cifra esse mesmo identificador de forma irreversível antes de o enviar, pelo que nem nós nem o TelemetryDeck sabemos quem é. O TelemetryDeck não guarda o seu endereço IP e conserva os dados na União Europeia: {telemetrydeck}. Nunca lhe enviamos os seus relatórios, os seus resultados, o seu nome nem a sua data de nascimento."
         ]
       },
       {

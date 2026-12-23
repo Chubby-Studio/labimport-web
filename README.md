@@ -52,7 +52,8 @@ Merging to `main` does not publish. To publish, run the Deploy workflow by hand.
 The page already describes TelemetryDeck and RevenueCat, which the app does not have yet. The text
 comes from their documentation, read on 22 December 2026. Once both are in the app, check that:
 
-- RevenueCat runs with its anonymous identifiers, without a user identifier of ours or attribution.
+- RevenueCat receives the anonymous identifier that the app makes from the App Store download, and
+  nothing else that identifies the person, nor attribution.
 - No TelemetryDeck event carries report contents, results, test names, a name or a date of birth.
 - Nothing else leaves the device, and the app does not read Health.
 - The App Store privacy labels say the same as the page.

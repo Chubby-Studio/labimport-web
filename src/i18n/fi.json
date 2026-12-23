@@ -124,7 +124,7 @@
       }
     ]
   },
-  "privacy_updated": "Päivitetty 22. joulukuuta 2026",
+  "privacy_updated": "Päivitetty 23. joulukuuta 2026",
   "privacy_summary": [
     "Ei tiliä. Emme kysy sähköpostiasi tai salasanaa.",
     "Ei omaa palvelinta. Raporttisi luetaan laitteessasi, eivätkä ne koskaan päädy meille.",
@@ -158,13 +158,13 @@
         "h": "Ostot",
         "p": [
           "Apple hoitaa maksun. Emme koskaan näe maksukorttiasi tai maksutietojasi.",
-          "Sovellus käyttää RevenueCatia tietääkseen, mitä olet ostanut. Palvelu saa Applen ostokuitin, laitteen tyypin ja järjestelmän, ajankohdan, jolloin käytit sovellusta viimeksi, ja satunnaisen tunnisteen. Se voi päätellä maasi yhteydestä. Se säilyttää tiedot Yhdysvalloissa: {revenuecat}. Emme koskaan lähetä sille nimeäsi, raporttejasi tai tuloksiasi."
+          "Sovellus käyttää RevenueCatia tietääkseen, mitä olet ostanut. Palvelu saa Applen ostokuitin, laitteen tyypin ja järjestelmän, ajankohdan, jolloin käytit sovellusta viimeksi, ja anonyymin tunnisteen. Sovellus luo tunnisteen App Store -latauksestasi, ja se on sama kaikilla laitteillasi. Se voi päätellä maasi yhteydestä. Se säilyttää tiedot Yhdysvalloissa: {revenuecat}. Emme koskaan lähetä sille nimeäsi, raporttejasi tai tuloksiasi."
         ]
       },
       {
         "h": "Miten sovellusta käytetään",
         "p": [
-          "Käytämme TelemetryDeckiä sovelluksen parantamiseen. Se kertoo meille, mitä sovelluksessa tehdään, esimerkiksi valmistuiko tuonti, sekä kellonajan, laitteen mallin, järjestelmän, sovelluksen version ja asetuksia, kuten kielen, alueen ja tekstin koon. Laitteesi salaa tunnisteensa peruuttamattomasti ennen lähettämistä, joten me tai TelemetryDeck emme tiedä, kuka olet. TelemetryDeck ei tallenna IP-osoitettasi ja säilyttää tiedot Euroopan unionissa: {telemetrydeck}. Emme koskaan lähetä sille raporttejasi, tuloksiasi, nimeäsi tai syntymäaikaasi."
+          "Käytämme TelemetryDeckiä sovelluksen parantamiseen. Se kertoo meille, mitä sovelluksessa tehdään, esimerkiksi valmistuiko tuonti, sekä kellonajan, laitteen mallin, järjestelmän, sovelluksen version ja asetuksia, kuten kielen, alueen ja tekstin koon. Laitteesi salaa saman tunnisteen peruuttamattomasti ennen lähettämistä, joten me tai TelemetryDeck emme tiedä, kuka olet. TelemetryDeck ei tallenna IP-osoitettasi ja säilyttää tiedot Euroopan unionissa: {telemetrydeck}. Emme koskaan lähetä sille raporttejasi, tuloksiasi, nimeäsi tai syntymäaikaasi."
         ]
       },
       {

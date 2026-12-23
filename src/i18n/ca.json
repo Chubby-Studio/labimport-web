@@ -124,7 +124,7 @@
       }
     ]
   },
-  "privacy_updated": "Actualitzat el 22 de desembre de 2026",
+  "privacy_updated": "Actualitzat el 23 de desembre de 2026",
   "privacy_summary": [
     "Sense compte. No et demanem el correu ni cap contrasenya.",
     "Sense servidor propi. Els teus informes es llegeixen al teu dispositiu i no ens arriben mai.",
@@ -158,13 +158,13 @@
         "h": "Compres",
         "p": [
           "Apple gestiona el pagament. No veiem mai la teva targeta ni les dades de pagament.",
-          "Per saber què has comprat, l’app fa servir RevenueCat. Rep el rebut de compra d’Apple, el tipus de dispositiu i el seu sistema, quan vas fer servir l’app per última vegada i un identificador aleatori. Pot deduir el teu país per la connexió. Desa aquestes dades als Estats Units: {revenuecat}. No li enviem mai el teu nom, els teus informes ni els teus resultats."
+          "Per saber què has comprat, l’app fa servir RevenueCat. Rep el rebut de compra d’Apple, el tipus de dispositiu i el seu sistema, quan vas fer servir l’app per última vegada i un identificador anònim. L’app crea aquest identificador a partir de la teva descàrrega de l’App Store, i és el mateix en tots els teus dispositius. Pot deduir el teu país per la connexió. Desa aquestes dades als Estats Units: {revenuecat}. No li enviem mai el teu nom, els teus informes ni els teus resultats."
         ]
       },
       {
         "h": "Com es fa servir l’app",
         "p": [
-          "Per millorar l’app fem servir TelemetryDeck. Ens diu què s’hi fa, per exemple si una importació ha acabat, juntament amb l’hora, el model de dispositiu, el sistema, la versió de l’app i ajustos com l’idioma, la regió i la mida del text. El teu dispositiu xifra el seu identificador de manera irreversible abans d’enviar-lo, de manera que ni nosaltres ni TelemetryDeck sabem qui ets. TelemetryDeck no desa la teva adreça IP i conserva les dades a la Unió Europea: {telemetrydeck}. No li enviem mai els teus informes, els teus resultats, el teu nom ni la teva data de naixement."
+          "Per millorar l’app fem servir TelemetryDeck. Ens diu què s’hi fa, per exemple si una importació ha acabat, juntament amb l’hora, el model de dispositiu, el sistema, la versió de l’app i ajustos com l’idioma, la regió i la mida del text. El teu dispositiu xifra aquest mateix identificador de manera irreversible abans d’enviar-lo, de manera que ni nosaltres ni TelemetryDeck sabem qui ets. TelemetryDeck no desa la teva adreça IP i conserva les dades a la Unió Europea: {telemetrydeck}. No li enviem mai els teus informes, els teus resultats, el teu nom ni la teva data de naixement."
         ]
       },
       {

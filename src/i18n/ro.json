@@ -124,7 +124,7 @@
       }
     ]
   },
-  "privacy_updated": "Actualizat la 22 decembrie 2026",
+  "privacy_updated": "Actualizat la 23 decembrie 2026",
   "privacy_summary": [
     "Fără cont. Nu îți cerem e-mailul sau o parolă.",
     "Fără server al nostru. Buletinele tale sunt citite pe dispozitivul tău și nu ajung niciodată la noi.",
@@ -158,13 +158,13 @@
         "h": "Achiziții",
         "p": [
           "Apple se ocupă de plată. Nu vedem niciodată cardul tău bancar sau datele de plată.",
-          "Ca să știe ce ai cumpărat, aplicația folosește RevenueCat. Serviciul primește chitanța de achiziție de la Apple, tipul de dispozitiv și sistemul lui, când ai folosit ultima dată aplicația și un identificator aleatoriu. Poate deduce țara ta din conexiune. Păstrează aceste date în Statele Unite: {revenuecat}. Nu îi trimitem niciodată numele, buletinele sau rezultatele tale."
+          "Ca să știe ce ai cumpărat, aplicația folosește RevenueCat. Serviciul primește chitanța de achiziție de la Apple, tipul de dispozitiv și sistemul lui, când ai folosit ultima dată aplicația și un identificator anonim. Aplicația creează acest identificator pornind de la descărcarea ta din App Store și este același pe toate dispozitivele tale. Poate deduce țara ta din conexiune. Păstrează aceste date în Statele Unite: {revenuecat}. Nu îi trimitem niciodată numele, buletinele sau rezultatele tale."
         ]
       },
       {
         "h": "Cum este folosită aplicația",
         "p": [
-          "Ca să îmbunătățim aplicația, folosim TelemetryDeck. Serviciul ne spune ce se face în aplicație, de exemplu dacă un import s-a încheiat, împreună cu ora, modelul dispozitivului, sistemul, versiunea aplicației și configurări precum limba, regiunea și dimensiunea textului. Dispozitivul tău își criptează ireversibil identificatorul înainte de a-l trimite, așa că nici noi, nici TelemetryDeck nu știm cine ești. TelemetryDeck nu stochează adresa ta IP și păstrează datele în Uniunea Europeană: {telemetrydeck}. Nu îi trimitem niciodată buletinele, rezultatele, numele sau data ta de naștere."
+          "Ca să îmbunătățim aplicația, folosim TelemetryDeck. Serviciul ne spune ce se face în aplicație, de exemplu dacă un import s-a încheiat, împreună cu ora, modelul dispozitivului, sistemul, versiunea aplicației și configurări precum limba, regiunea și dimensiunea textului. Dispozitivul tău criptează ireversibil același identificator înainte de a-l trimite, așa că nici noi, nici TelemetryDeck nu știm cine ești. TelemetryDeck nu stochează adresa ta IP și păstrează datele în Uniunea Europeană: {telemetrydeck}. Nu îi trimitem niciodată buletinele, rezultatele, numele sau data ta de naștere."
         ]
       },
       {
