@@ -158,7 +158,7 @@
         "h": "Achats",
         "p": [
           "Apple gère le paiement. Nous ne voyons jamais votre carte bancaire ni vos informations de paiement.",
-          "Pour savoir ce que vous avez acheté, l’app utilise RevenueCat. Ce service reçoit le reçu d’achat d’Apple, le type d’appareil et son système, la date de votre dernière utilisation de l’app et un identifiant anonyme. L’app crée cet identifiant à partir de votre téléchargement sur l’App Store, et il est le même sur tous vos appareils. Il peut déduire votre pays de la connexion. Il conserve ces données aux États-Unis : {revenuecat}. Nous ne lui envoyons jamais votre nom, vos comptes rendus ni vos résultats."
+          "Pour savoir ce que vous avez acheté, l’app utilise RevenueCat. Ce service reçoit le reçu d’achat d’Apple, le type d’appareil et son système, la date de votre dernière utilisation de l’app et un identifiant anonyme. L’app crée cet identifiant à partir de votre téléchargement sur l’App Store, et il est le même sur tous vos appareils. Il reçoit aussi le moment où vous voyez l’écran d’achat et l’endroit d’où vous l’avez ouvert. Il peut déduire votre pays de la connexion. Il conserve ces données aux États-Unis : {revenuecat}. Nous ne lui envoyons jamais votre nom, vos comptes rendus ni vos résultats."
         ]
       },
       {

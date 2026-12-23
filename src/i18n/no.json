@@ -158,7 +158,7 @@
         "h": "Kjøp",
         "p": [
           "Apple tar seg av betalingen. Vi ser aldri betalingskortet eller betalingsopplysningene dine.",
-          "For å vite hva du har kjøpt, bruker appen RevenueCat. Tjenesten mottar kjøpskvitteringen fra Apple, typen enhet og systemet på den, når du sist brukte appen, og en anonym identifikator. Appen lager denne identifikatoren ut fra nedlastingen din fra App Store, og den er den samme på alle enhetene dine. Den kan utlede landet ditt fra tilkoblingen. Den lagrer disse dataene i USA: {revenuecat}. Vi sender den aldri navnet ditt, prøvesvarene dine eller resultatene dine."
+          "For å vite hva du har kjøpt, bruker appen RevenueCat. Tjenesten mottar kjøpskvitteringen fra Apple, typen enhet og systemet på den, når du sist brukte appen, og en anonym identifikator. Appen lager denne identifikatoren ut fra nedlastingen din fra App Store, og den er den samme på alle enhetene dine. Tjenesten får også vite når du ser kjøpsskjermen, og hvor du åpnet den fra. Den kan utlede landet ditt fra tilkoblingen. Den lagrer disse dataene i USA: {revenuecat}. Vi sender den aldri navnet ditt, prøvesvarene dine eller resultatene dine."
         ]
       },
       {

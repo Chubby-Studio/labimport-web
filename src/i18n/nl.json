@@ -158,7 +158,7 @@
         "h": "Aankopen",
         "p": [
           "Apple regelt de betaling. Wij zien je kaart en je betaalgegevens nooit.",
-          "Om te weten wat je hebt gekocht, gebruikt de app RevenueCat. Die dienst ontvangt het aankoopbewijs van Apple, het type apparaat en het systeem, wanneer je de app voor het laatst hebt gebruikt en een anonieme code. De app maakt deze code op basis van je download uit de App Store, en die is op al je apparaten hetzelfde. Uit de verbinding kan de dienst je land afleiden. De gegevens worden bewaard in de Verenigde Staten: {revenuecat}. We sturen nooit je naam, je uitslagen of je resultaten."
+          "Om te weten wat je hebt gekocht, gebruikt de app RevenueCat. Die dienst ontvangt het aankoopbewijs van Apple, het type apparaat en het systeem, wanneer je de app voor het laatst hebt gebruikt en een anonieme code. De app maakt deze code op basis van je download uit de App Store, en die is op al je apparaten hetzelfde. De dienst ontvangt ook wanneer je het aankoopscherm ziet en van waaruit je het hebt geopend. Uit de verbinding kan de dienst je land afleiden. De gegevens worden bewaard in de Verenigde Staten: {revenuecat}. We sturen nooit je naam, je uitslagen of je resultaten."
         ]
       },
       {

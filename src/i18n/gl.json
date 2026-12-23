@@ -158,7 +158,7 @@
         "h": "Compras",
         "p": [
           "Apple xestiona o pagamento. Nunca vemos a túa tarxeta nin os teus datos de pagamento.",
-          "Para saber que compraches, a app usa RevenueCat. Recibe o recibo de compra de Apple, o tipo de dispositivo e o seu sistema, cando usaches a app por última vez e un identificador anónimo. A app crea este identificador a partir da túa descarga da App Store e é o mesmo en todos os teus dispositivos. Pode deducir o teu país pola conexión. Garda estes datos nos Estados Unidos: {revenuecat}. Nunca lle enviamos o teu nome, os teus informes nin os teus resultados."
+          "Para saber que compraches, a app usa RevenueCat. Recibe o recibo de compra de Apple, o tipo de dispositivo e o seu sistema, cando usaches a app por última vez e un identificador anónimo. A app crea este identificador a partir da túa descarga da App Store e é o mesmo en todos os teus dispositivos. Tamén recibe cando ves a pantalla de compra e desde onde a abriches. Pode deducir o teu país pola conexión. Garda estes datos nos Estados Unidos: {revenuecat}. Nunca lle enviamos o teu nome, os teus informes nin os teus resultados."
         ]
       },
       {
