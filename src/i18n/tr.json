@@ -129,7 +129,7 @@
     "Hesap yok. E-postanızı veya bir parola istemiyoruz.",
     "Bize ait bir sunucu yok. Raporlarınız aygıtınızda okunur ve bize hiç ulaşmaz.",
     "İki dış hizmet, satın almalar ve uygulamanın kullanımı hakkında veri alır. Raporlarınızı veya sonuçlarınızı hiçbir zaman almazlar.",
-    "Reklam yok, izleme yok."
+    "Uygulamada reklam yok, izleme yok. Bu site ziyaretleri yalnızca kabul ederseniz sayar."
   ],
   "privacy": {
     "title": "Gizlilik",
@@ -182,7 +182,8 @@
       {
         "h": "Bu web sitesi",
         "p": [
-          "labimport.app, GitHub Pages üzerinden sunulur. GitHub Pages, ziyaretleri güvenlik nedeniyle gizlilik bildirimine göre kaydeder: {github}. Site çerez veya analiz kullanmaz. Bir dil seçerseniz tarayıcınız bunu hatırlar."
+          "labimport.app, GitHub Pages üzerinden sunulur. GitHub Pages, ziyaretleri güvenlik nedeniyle gizlilik bildirimine göre kaydeder: {github}. Bir dil seçerseniz tarayıcınız bunu hatırlar.",
+          "Çerez bildiriminde kabul ederseniz site, ziyaretleri saymak ve hangi sayfaların okunduğunu görmek için Google Analytics de kullanır. Google bu durumda çerezler yerleştirir ve IP adresinizi ile tarayıcı bilgilerinizi kendi gizlilik politikası uyarınca alır: {google}. Reddederseniz hiçbir analiz yüklenmez ve hiçbir çerez yerleştirilmez. Seçiminizi her sayfanın altındaki Çerezler bağlantısından istediğiniz zaman değiştirebilirsiniz."
         ]
       },
       {
@@ -194,5 +195,9 @@
     ]
   },
   "notice_link": "Bu sayfayı Türkçe görüntüleyin",
-  "notice_close": "Kapat"
+  "notice_close": "Kapat",
+  "cookie_text": "Bu sitenin ziyaretlerini saymak için Google Analytics çerezlerini kullanmak istiyoruz. Kabul etmezseniz hiçbir şey yüklenmez.",
+  "cookie_accept": "Kabul et",
+  "cookie_reject": "Reddet",
+  "cookie_link": "Çerezler"
 }

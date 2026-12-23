@@ -129,7 +129,7 @@
     "Sense compte. No et demanem el correu ni cap contrasenya.",
     "Sense servidor propi. Els teus informes es llegeixen al teu dispositiu i no ens arriben mai.",
     "Dos serveis externs reben dades de les compres i de l’ús de l’app. No reben mai els teus informes ni els teus resultats.",
-    "Sense anuncis i sense seguiment."
+    "Sense anuncis i sense seguiment a l’app. Aquest web només compta les visites si ho acceptes."
   ],
   "privacy": {
     "title": "Privacitat",
@@ -182,7 +182,8 @@
       {
         "h": "Aquest web",
         "p": [
-          "labimport.app se serveix des de GitHub Pages, que registra les visites per seguretat segons la seva declaració de privacitat: {github}. El web no fa servir galetes ni analítica. Si tries un idioma, el navegador el recorda."
+          "labimport.app se serveix des de GitHub Pages, que registra les visites per seguretat segons la seva declaració de privacitat: {github}. Si tries un idioma, el navegador el recorda.",
+          "Si ho acceptes a l’avís de galetes, el web també fa servir Google Analytics per comptar les visites i veure quines pàgines es llegeixen. Google instal·la llavors galetes i rep la teva adreça IP i dades del navegador segons la seva política de privadesa: {google}. Si ho rebutges, no es carrega cap analítica ni s’instal·la cap galeta. Pots canviar la teva elecció quan vulguis amb l’enllaç Galetes del peu de cada pàgina."
         ]
       },
       {
@@ -194,5 +195,9 @@
     ]
   },
   "notice_link": "Mostra aquesta pàgina en català",
-  "notice_close": "Tanca"
+  "notice_close": "Tanca",
+  "cookie_text": "Ens agradaria fer servir galetes de Google Analytics per comptar les visites a aquest web. No es carrega res si no acceptes.",
+  "cookie_accept": "Accepta",
+  "cookie_reject": "Rebutja",
+  "cookie_link": "Galetes"
 }

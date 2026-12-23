@@ -129,7 +129,7 @@
     "Fără cont. Nu îți cerem e-mailul sau o parolă.",
     "Fără server al nostru. Buletinele tale sunt citite pe dispozitivul tău și nu ajung niciodată la noi.",
     "Două servicii externe primesc date despre achiziții și despre folosirea aplicației. Nu primesc niciodată buletinele sau rezultatele tale.",
-    "Fără reclame și fără urmărire."
+    "Fără reclame și fără urmărire în aplicație. Acest site numără vizitele doar dacă accepți."
   ],
   "privacy": {
     "title": "Confidențialitate",
@@ -182,7 +182,8 @@
       {
         "h": "Acest site",
         "p": [
-          "labimport.app este găzduit de GitHub Pages, care înregistrează vizitele din motive de securitate, conform declarației sale de confidențialitate: {github}. Site-ul nu folosește cookie-uri și nici instrumente de analiză. Dacă alegi o limbă, browserul o ține minte."
+          "labimport.app este găzduit de GitHub Pages, care înregistrează vizitele din motive de securitate, conform declarației sale de confidențialitate: {github}. Dacă alegi o limbă, browserul o ține minte.",
+          "Dacă accepți în notificarea despre cookie-uri, site-ul folosește și Google Analytics pentru a număra vizitele și a vedea ce pagini sunt citite. Google plasează atunci cookie-uri și primește adresa ta IP și date despre browser conform politicii de confidențialitate sale: {google}. Dacă refuzi, nu se încarcă nicio analiză și nu se plasează niciun cookie. Îți poți schimba alegerea oricând din linkul Cookie-uri din subsolul fiecărei pagini."
         ]
       },
       {
@@ -194,5 +195,9 @@
     ]
   },
   "notice_link": "Vezi această pagină în română",
-  "notice_close": "Închide"
+  "notice_close": "Închide",
+  "cookie_text": "Am dori să folosim cookie-uri Google Analytics pentru a număra vizitele pe acest site. Nu se încarcă nimic dacă nu accepți.",
+  "cookie_accept": "Accept",
+  "cookie_reject": "Refuz",
+  "cookie_link": "Cookie-uri"
 }

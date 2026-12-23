@@ -129,7 +129,7 @@
     "沒有帳號。我們不會要求您的電子郵件或密碼。",
     "沒有我們的伺服器。報告在您的裝置上讀取，絕不會傳給我們。",
     "兩項外部服務會收到有關購買和 App 使用情況的資料，但絕不會收到您的報告或結果。",
-    "沒有廣告，也沒有追蹤。"
+    "App 中沒有廣告，也沒有追蹤。只有在您同意後，本網站才會統計造訪次數。"
   ],
   "privacy": {
     "title": "隱私權",
@@ -182,7 +182,8 @@
       {
         "h": "本網站",
         "p": [
-          "labimport.app 由 GitHub Pages 提供。基於安全考量，GitHub Pages 會依照其隱私權聲明記錄造訪：{github}。本網站不使用 Cookie，也不使用分析工具。如果您選擇了語言，瀏覽器會記住它。"
+          "labimport.app 由 GitHub Pages 提供。基於安全考量，GitHub Pages 會依照其隱私權聲明記錄造訪：{github}。如果您選擇了語言，瀏覽器會記住它。",
+          "如果您在 Cookie 提示中同意，本網站也會使用 Google Analytics 統計造訪次數，並了解哪些頁面被閱讀。屆時 Google 會設定 Cookie，並依其隱私權政策接收您的 IP 位址與瀏覽器資訊：{google}。如果您拒絕，不會載入任何分析工具，也不會設定任何 Cookie。您可以隨時透過每個頁面底部的「Cookie」連結變更選擇。"
         ]
       },
       {
@@ -194,5 +195,9 @@
     ]
   },
   "notice_link": "以繁體中文檢視此頁面",
-  "notice_close": "關閉"
+  "notice_close": "關閉",
+  "cookie_text": "我們希望使用 Google Analytics 的 Cookie 統計本網站的造訪次數。除非您同意，否則不會載入任何內容。",
+  "cookie_accept": "同意",
+  "cookie_reject": "拒絕",
+  "cookie_link": "Cookie"
 }

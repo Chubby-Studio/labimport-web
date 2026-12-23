@@ -129,7 +129,7 @@
     "Nincs fiók. Nem kérünk e-mail-címet vagy jelszót.",
     "Nincs saját szerverünk. A leleteidet az eszközöd olvassa be, és soha nem jutnak el hozzánk.",
     "Két külső szolgáltatás kap adatokat a vásárlásokról és az app használatáról. A leleteidet és az eredményeidet soha nem kapják meg.",
-    "Nincs reklám és nincs követés."
+    "Az appban nincs reklám és nincs követés. Ez a weboldal csak akkor számolja a látogatásokat, ha elfogadod."
   ],
   "privacy": {
     "title": "Adatvédelem",
@@ -182,7 +182,8 @@
       {
         "h": "Ez a weboldal",
         "p": [
-          "A labimport.app oldalt a GitHub Pages szolgálja ki, amely biztonsági okból naplózza a látogatásokat az adatvédelmi nyilatkozata szerint: {github}. A weboldal nem használ sütiket és elemzést. Ha nyelvet választasz, a böngésződ megjegyzi."
+          "A labimport.app oldalt a GitHub Pages szolgálja ki, amely biztonsági okból naplózza a látogatásokat az adatvédelmi nyilatkozata szerint: {github}. Ha nyelvet választasz, a böngésződ megjegyzi.",
+          "Ha a sütikről szóló értesítésben elfogadod, a webhely a Google Analyticset is használja a látogatások számlálására és annak megismerésére, mely oldalakat olvassák. A Google ekkor sütiket helyez el, és megkapja az IP-címedet és a böngésződ adatait a saját adatvédelmi irányelvei szerint: {google}. Ha elutasítod, semmilyen analitika nem töltődik be, és nem kerül elhelyezésre süti. A döntésedet bármikor megváltoztathatod minden oldal alján a Sütik hivatkozással."
         ]
       },
       {
@@ -194,5 +195,9 @@
     ]
   },
   "notice_link": "Az oldal megtekintése magyarul",
-  "notice_close": "Bezárás"
+  "notice_close": "Bezárás",
+  "cookie_text": "Szeretnénk a Google Analytics sütijeit használni a webhely látogatásainak számlálására. Elfogadás nélkül semmi sem töltődik be.",
+  "cookie_accept": "Elfogadom",
+  "cookie_reject": "Elutasítom",
+  "cookie_link": "Sütik"
 }
