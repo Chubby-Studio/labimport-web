@@ -158,7 +158,7 @@
         "h": "Achiziții",
         "p": [
           "Apple se ocupă de plată. Nu vedem niciodată cardul tău bancar sau datele de plată.",
-          "Ca să știe ce ai cumpărat, aplicația folosește RevenueCat. Serviciul primește chitanța de achiziție de la Apple, tipul de dispozitiv și sistemul lui, când ai folosit ultima dată aplicația și un identificator anonim. Aplicația creează acest identificator pornind de la descărcarea ta din App Store și este același pe toate dispozitivele tale. Poate deduce țara ta din conexiune. Păstrează aceste date în Statele Unite: {revenuecat}. Nu îi trimitem niciodată numele, buletinele sau rezultatele tale."
+          "Ca să știe ce ai cumpărat, aplicația folosește RevenueCat. Serviciul primește chitanța de achiziție de la Apple, tipul de dispozitiv și sistemul lui, când ai folosit ultima dată aplicația și un identificator anonim. Aplicația creează acest identificator pornind de la descărcarea ta din App Store și este același pe toate dispozitivele tale. Primește și informația despre când vezi ecranul de cumpărare și de unde l-ai deschis. Poate deduce țara ta din conexiune. Păstrează aceste date în Statele Unite: {revenuecat}. Nu îi trimitem niciodată numele, buletinele sau rezultatele tale."
         ]
       },
       {

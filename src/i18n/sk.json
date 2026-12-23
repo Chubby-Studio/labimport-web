@@ -158,7 +158,7 @@
         "h": "Nákupy",
         "p": [
           "Platbu zabezpečuje Apple. Vašu platobnú kartu ani platobné údaje nikdy nevidíme.",
-          "Aby aplikácia vedela, čo ste kúpili, používa RevenueCat. Táto služba dostáva potvrdenie o nákupe od Applu, typ zariadenia a jeho systém, čas posledného použitia aplikácie a anonymný identifikátor. Aplikácia tento identifikátor vytvára z vášho stiahnutia z App Storu a na všetkých vašich zariadeniach je rovnaký. Z pripojenia môže odvodiť vašu krajinu. Tieto údaje uchováva v Spojených štátoch: {revenuecat}. Nikdy jej neposielame vaše meno, správy ani výsledky."
+          "Aby aplikácia vedela, čo ste kúpili, používa RevenueCat. Táto služba dostáva potvrdenie o nákupe od Applu, typ zariadenia a jeho systém, čas posledného použitia aplikácie a anonymný identifikátor. Aplikácia tento identifikátor vytvára z vášho stiahnutia z App Storu a na všetkých vašich zariadeniach je rovnaký. Dostáva aj informáciu o tom, kedy sa vám zobrazí obrazovka nákupu a odkiaľ ste ju otvorili. Z pripojenia môže odvodiť vašu krajinu. Tieto údaje uchováva v Spojených štátoch: {revenuecat}. Nikdy jej neposielame vaše meno, správy ani výsledky."
         ]
       },
       {

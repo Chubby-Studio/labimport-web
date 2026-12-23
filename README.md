@@ -54,6 +54,7 @@ comes from their documentation, read on 22 December 2026. Once both are in the a
 
 - RevenueCat receives the anonymous identifier that the app makes from the App Store download, and
   nothing else that identifies the person, nor attribution.
+- RevenueCat also receives each view of the purchase screen and where it was opened from.
 - No TelemetryDeck event carries report contents, results, test names, a name or a date of birth.
 - Nothing else leaves the device, and the app does not read Health.
 - The App Store privacy labels say the same as the page.

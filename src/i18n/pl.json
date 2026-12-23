@@ -158,7 +158,7 @@
         "h": "Zakupy",
         "p": [
           "Płatność obsługuje Apple. Nigdy nie widzimy Twojej karty płatniczej ani danych płatności.",
-          "Aby wiedzieć, co zostało kupione, aplikacja korzysta z RevenueCat. Usługa otrzymuje potwierdzenie zakupu od Apple, typ urządzenia i jego system, datę ostatniego użycia aplikacji oraz anonimowy identyfikator. Aplikacja tworzy ten identyfikator na podstawie pobrania z App Store i jest on taki sam na wszystkich Twoich urządzeniach. Na podstawie połączenia może ustalić Twój kraj. Przechowuje te dane w Stanach Zjednoczonych: {revenuecat}. Nigdy nie wysyłamy jej Twojego imienia i nazwiska ani wyników badań."
+          "Aby wiedzieć, co zostało kupione, aplikacja korzysta z RevenueCat. Usługa otrzymuje potwierdzenie zakupu od Apple, typ urządzenia i jego system, datę ostatniego użycia aplikacji oraz anonimowy identyfikator. Aplikacja tworzy ten identyfikator na podstawie pobrania z App Store i jest on taki sam na wszystkich Twoich urządzeniach. Otrzymuje też informację, kiedy wyświetla się ekran zakupu i skąd został otwarty. Na podstawie połączenia może ustalić Twój kraj. Przechowuje te dane w Stanach Zjednoczonych: {revenuecat}. Nigdy nie wysyłamy jej Twojego imienia i nazwiska ani wyników badań."
         ]
       },
       {

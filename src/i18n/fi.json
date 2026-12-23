@@ -158,7 +158,7 @@
         "h": "Ostot",
         "p": [
           "Apple hoitaa maksun. Emme koskaan näe maksukorttiasi tai maksutietojasi.",
-          "Sovellus käyttää RevenueCatia tietääkseen, mitä olet ostanut. Palvelu saa Applen ostokuitin, laitteen tyypin ja järjestelmän, ajankohdan, jolloin käytit sovellusta viimeksi, ja anonyymin tunnisteen. Sovellus luo tunnisteen App Store -latauksestasi, ja se on sama kaikilla laitteillasi. Se voi päätellä maasi yhteydestä. Se säilyttää tiedot Yhdysvalloissa: {revenuecat}. Emme koskaan lähetä sille nimeäsi, raporttejasi tai tuloksiasi."
+          "Sovellus käyttää RevenueCatia tietääkseen, mitä olet ostanut. Palvelu saa Applen ostokuitin, laitteen tyypin ja järjestelmän, ajankohdan, jolloin käytit sovellusta viimeksi, ja anonyymin tunnisteen. Sovellus luo tunnisteen App Store -latauksestasi, ja se on sama kaikilla laitteillasi. Palvelu saa myös tiedon siitä, milloin näet ostonäytön ja mistä avasit sen. Se voi päätellä maasi yhteydestä. Se säilyttää tiedot Yhdysvalloissa: {revenuecat}. Emme koskaan lähetä sille nimeäsi, raporttejasi tai tuloksiasi."
         ]
       },
       {

@@ -158,7 +158,7 @@
         "h": "Vásárlások",
         "p": [
           "A fizetést az Apple intézi. A bankkártyádat és a fizetési adataidat soha nem látjuk.",
-          "Az app a RevenueCat segítségével tudja, mit vásároltál. A szolgáltatás megkapja az Apple vásárlási bizonylatát, az eszköz típusát és rendszerét, az app legutóbbi használatának idejét és egy névtelen azonosítót. Az app ezt az azonosítót az App Store-beli letöltésedből hozza létre, és minden eszközödön ugyanaz. A kapcsolatból következtethet az országodra. Ezeket az adatokat az Egyesült Államokban tárolja: {revenuecat}. A nevedet, a leleteidet és az eredményeidet soha nem küldjük el neki."
+          "Az app a RevenueCat segítségével tudja, mit vásároltál. A szolgáltatás megkapja az Apple vásárlási bizonylatát, az eszköz típusát és rendszerét, az app legutóbbi használatának idejét és egy névtelen azonosítót. Az app ezt az azonosítót az App Store-beli letöltésedből hozza létre, és minden eszközödön ugyanaz. Azt is megkapja, mikor látod a vásárlási képernyőt, és honnan nyitottad meg. A kapcsolatból következtethet az országodra. Ezeket az adatokat az Egyesült Államokban tárolja: {revenuecat}. A nevedet, a leleteidet és az eredményeidet soha nem küldjük el neki."
         ]
       },
       {
