@@ -164,7 +164,8 @@
       {
         "h": "Hogyan használják az appot",
         "p": [
-          "Az app fejlesztéséhez a TelemetryDecket használjuk. Megmutatja, mi történik az appban, például hogy befejeződött-e egy importálás, az időponttal, az eszköz modelljével, a rendszerrel, az app verziójával és olyan beállításokkal együtt, mint a nyelv, a régió és a szövegméret. Az eszközöd küldés előtt visszafordíthatatlanul titkosítja ugyanezt az azonosítót, így sem mi, sem a TelemetryDeck nem tudjuk, ki vagy. A TelemetryDeck nem tárolja az IP-címedet, és az adatokat az Európai Unióban őrzi: {telemetrydeck}. A leleteidet, az eredményeidet, a nevedet és a születési dátumodat soha nem küldjük el neki."
+          "Az app fejlesztéséhez a TelemetryDecket használjuk. Megmutatja, mi történik az appban, például hogy befejeződött-e egy importálás, az időponttal, az eszköz modelljével, a rendszerrel, az app verziójával és olyan beállításokkal együtt, mint a nyelv, a régió és a szövegméret. Az eszközöd küldés előtt visszafordíthatatlanul titkosítja ugyanezt az azonosítót, így sem mi, sem a TelemetryDeck nem tudjuk, ki vagy. A TelemetryDeck nem tárolja az IP-címedet, és az adatokat az Európai Unióban őrzi: {telemetrydeck}. A leleteidet, az eredményeidet, a nevedet és a születési dátumodat soha nem küldjük el neki.",
+          "Ha vásárolsz valamit vagy visszakapod a pénzed, a RevenueCat erről a TelemetryDecket is értesíti: mi volt az, mikor, az ár, a pénznem, az ország és az Apple tranzakciószáma. Ezt a titkosított azonosítóval küldi, néha pedig az eredetivel, amely szintén névtelen."
         ]
       },
       {

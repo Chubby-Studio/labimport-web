@@ -164,7 +164,8 @@
       {
         "h": "Jak se aplikace používá",
         "p": [
-          "Ke zlepšování aplikace používáme TelemetryDeck. Tato služba nám říká, co se v aplikaci děje, například zda se import dokončil, spolu s časem, modelem zařízení, systémem, verzí aplikace a nastaveními, jako jsou jazyk, oblast a velikost textu. Vaše zařízení tentýž identifikátor před odesláním nevratně zašifruje, takže ani my, ani TelemetryDeck nevíme, kdo jste. TelemetryDeck neukládá vaši IP adresu a údaje uchovává v Evropské unii: {telemetrydeck}. Nikdy jí neposíláme vaše zprávy, výsledky, jméno ani datum narození."
+          "Ke zlepšování aplikace používáme TelemetryDeck. Tato služba nám říká, co se v aplikaci děje, například zda se import dokončil, spolu s časem, modelem zařízení, systémem, verzí aplikace a nastaveními, jako jsou jazyk, oblast a velikost textu. Vaše zařízení tentýž identifikátor před odesláním nevratně zašifruje, takže ani my, ani TelemetryDeck nevíme, kdo jste. TelemetryDeck neukládá vaši IP adresu a údaje uchovává v Evropské unii: {telemetrydeck}. Nikdy jí neposíláme vaše zprávy, výsledky, jméno ani datum narození.",
+          "Když něco koupíte nebo dostanete peníze zpět, RevenueCat to oznámí i službě TelemetryDeck: co to bylo, kdy, cenu, měnu, zemi a číslo transakce od Applu. Posílá to se zašifrovaným identifikátorem a někdy i s původním, který je také anonymní."
         ]
       },
       {

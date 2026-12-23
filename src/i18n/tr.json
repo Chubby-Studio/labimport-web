@@ -164,7 +164,8 @@
       {
         "h": "Uygulama nasıl kullanılıyor",
         "p": [
-          "Uygulamayı geliştirmek için TelemetryDeck’i kullanırız. Bu hizmet bize uygulamada ne yapıldığını, örneğin bir aktarmanın tamamlanıp tamamlanmadığını, saat, aygıt modeli, sistem, uygulama sürümü ve dil, bölge, metin boyutu gibi ayarlarla birlikte bildirir. Aygıtınız aynı tanımlayıcıyı göndermeden önce geri döndürülemez biçimde şifreler, bu yüzden ne biz ne de TelemetryDeck kim olduğunuzu bilir. TelemetryDeck IP adresinizi kaydetmez ve verileri Avrupa Birliği’nde saklar: {telemetrydeck}. Ona raporlarınızı, sonuçlarınızı, adınızı veya doğum tarihinizi hiçbir zaman göndermeyiz."
+          "Uygulamayı geliştirmek için TelemetryDeck’i kullanırız. Bu hizmet bize uygulamada ne yapıldığını, örneğin bir aktarmanın tamamlanıp tamamlanmadığını, saat, aygıt modeli, sistem, uygulama sürümü ve dil, bölge, metin boyutu gibi ayarlarla birlikte bildirir. Aygıtınız aynı tanımlayıcıyı göndermeden önce geri döndürülemez biçimde şifreler, bu yüzden ne biz ne de TelemetryDeck kim olduğunuzu bilir. TelemetryDeck IP adresinizi kaydetmez ve verileri Avrupa Birliği’nde saklar: {telemetrydeck}. Ona raporlarınızı, sonuçlarınızı, adınızı veya doğum tarihinizi hiçbir zaman göndermeyiz.",
+          "Bir şey satın aldığınızda veya para iadesi aldığınızda RevenueCat bunu TelemetryDeck’e de bildirir: ne olduğu, ne zaman olduğu, fiyatı, para birimi, ülke ve Apple’ın işlem numarası. Bunu şifrelenmiş tanımlayıcıyla, bazen de yine anonim olan asıl tanımlayıcıyla gönderir."
         ]
       },
       {

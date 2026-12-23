@@ -164,7 +164,8 @@
       {
         "h": "Jak używana jest aplikacja",
         "p": [
-          "Aby ulepszać aplikację, korzystamy z TelemetryDeck. Usługa informuje nas, co dzieje się w aplikacji, na przykład czy import się zakończył, a także podaje godzinę, model urządzenia, system, wersję aplikacji oraz ustawienia takie jak język, region i rozmiar tekstu. Urządzenie nieodwracalnie szyfruje ten sam identyfikator przed wysłaniem, więc ani my, ani TelemetryDeck nie wiemy, kim jesteś. TelemetryDeck nie zapisuje Twojego adresu IP i przechowuje dane w Unii Europejskiej: {telemetrydeck}. Nigdy nie wysyłamy tam Twoich wyników badań, imienia i nazwiska ani daty urodzenia."
+          "Aby ulepszać aplikację, korzystamy z TelemetryDeck. Usługa informuje nas, co dzieje się w aplikacji, na przykład czy import się zakończył, a także podaje godzinę, model urządzenia, system, wersję aplikacji oraz ustawienia takie jak język, region i rozmiar tekstu. Urządzenie nieodwracalnie szyfruje ten sam identyfikator przed wysłaniem, więc ani my, ani TelemetryDeck nie wiemy, kim jesteś. TelemetryDeck nie zapisuje Twojego adresu IP i przechowuje dane w Unii Europejskiej: {telemetrydeck}. Nigdy nie wysyłamy tam Twoich wyników badań, imienia i nazwiska ani daty urodzenia.",
+          "Gdy coś kupujesz lub otrzymujesz zwrot pieniędzy, RevenueCat informuje o tym także TelemetryDeck: co to było, kiedy, cena, waluta, kraj i numer transakcji Apple. Wysyła to z zaszyfrowanym identyfikatorem, a czasem z pierwotnym, który też jest anonimowy."
         ]
       },
       {

@@ -164,7 +164,8 @@
       {
         "h": "Cómo se usa la app",
         "p": [
-          "Para mejorar la app usamos TelemetryDeck. Nos dice qué se hace en ella, por ejemplo si una importación terminó, junto con la hora, el modelo de dispositivo, el sistema, la versión de la app y ajustes como el idioma, la región y el tamaño del texto. Tu dispositivo cifra ese mismo identificador de forma irreversible antes de enviarlo, así que ni nosotros ni TelemetryDeck sabemos quién eres. TelemetryDeck no guarda tu dirección IP y conserva los datos en la Unión Europea: {telemetrydeck}. Nunca le enviamos tus informes, tus resultados, tu nombre ni tu fecha de nacimiento."
+          "Para mejorar la app usamos TelemetryDeck. Nos dice qué se hace en ella, por ejemplo si una importación terminó, junto con la hora, el modelo de dispositivo, el sistema, la versión de la app y ajustes como el idioma, la región y el tamaño del texto. Tu dispositivo cifra ese mismo identificador de forma irreversible antes de enviarlo, así que ni nosotros ni TelemetryDeck sabemos quién eres. TelemetryDeck no guarda tu dirección IP y conserva los datos en la Unión Europea: {telemetrydeck}. Nunca le enviamos tus informes, tus resultados, tu nombre ni tu fecha de nacimiento.",
+          "Cuando compras algo o te devuelven el dinero, RevenueCat también se lo dice a TelemetryDeck: qué era, cuándo, el precio, la moneda, el país y el número de transacción de Apple. Lo envía con el identificador cifrado y a veces con el original, que también es anónimo."
         ]
       },
       {

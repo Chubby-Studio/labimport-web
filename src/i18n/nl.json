@@ -164,7 +164,8 @@
       {
         "h": "Hoe de app wordt gebruikt",
         "p": [
-          "Om de app te verbeteren gebruiken we TelemetryDeck. Die dienst vertelt ons wat er in de app gebeurt, bijvoorbeeld of een import is afgerond, samen met de tijd, het model van het apparaat, het systeem, de appversie en instellingen zoals taal, regio en tekstgrootte. Je apparaat versleutelt diezelfde code onomkeerbaar voordat die wordt verstuurd, dus wij noch TelemetryDeck weten wie je bent. TelemetryDeck slaat je IP-adres niet op en bewaart de gegevens in de Europese Unie: {telemetrydeck}. We sturen nooit je uitslagen, je resultaten, je naam of je geboortedatum."
+          "Om de app te verbeteren gebruiken we TelemetryDeck. Die dienst vertelt ons wat er in de app gebeurt, bijvoorbeeld of een import is afgerond, samen met de tijd, het model van het apparaat, het systeem, de appversie en instellingen zoals taal, regio en tekstgrootte. Je apparaat versleutelt diezelfde code onomkeerbaar voordat die wordt verstuurd, dus wij noch TelemetryDeck weten wie je bent. TelemetryDeck slaat je IP-adres niet op en bewaart de gegevens in de Europese Unie: {telemetrydeck}. We sturen nooit je uitslagen, je resultaten, je naam of je geboortedatum.",
+          "Als je iets koopt of je geld terugkrijgt, meldt RevenueCat dat ook aan TelemetryDeck: wat het was, wanneer, de prijs, de valuta, het land en het transactienummer van Apple. Dat gebeurt met de versleutelde code en soms met de oorspronkelijke, die ook anoniem is."
         ]
       },
       {

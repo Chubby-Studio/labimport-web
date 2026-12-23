@@ -164,7 +164,8 @@
       {
         "h": "Nola erabiltzen den aplikazioa",
         "p": [
-          "Aplikazioa hobetzeko TelemetryDeck erabiltzen dugu. Aplikazioan zer egiten den esaten digu, adibidez inportazio bat amaitu den, orduarekin, gailuaren modeloarekin, sistemarekin, aplikazioaren bertsioarekin eta hizkuntza, eskualdea eta testuaren tamaina bezalako ezarpenekin batera. Zure gailuak modu itzulezinean zifratzen du identifikatzaile hori bera bidali aurretik; beraz, ez guk ez TelemetryDeckek ez dakigu nor zaren. TelemetryDeckek ez du zure IP helbidea gordetzen, eta datuak Europar Batasunean gordetzen ditu: {telemetrydeck}. Ez dizkiogu inoiz zure txostenak, emaitzak, izena edo jaioteguna bidaltzen."
+          "Aplikazioa hobetzeko TelemetryDeck erabiltzen dugu. Aplikazioan zer egiten den esaten digu, adibidez inportazio bat amaitu den, orduarekin, gailuaren modeloarekin, sistemarekin, aplikazioaren bertsioarekin eta hizkuntza, eskualdea eta testuaren tamaina bezalako ezarpenekin batera. Zure gailuak modu itzulezinean zifratzen du identifikatzaile hori bera bidali aurretik; beraz, ez guk ez TelemetryDeckek ez dakigu nor zaren. TelemetryDeckek ez du zure IP helbidea gordetzen, eta datuak Europar Batasunean gordetzen ditu: {telemetrydeck}. Ez dizkiogu inoiz zure txostenak, emaitzak, izena edo jaioteguna bidaltzen.",
+          "Zerbait erosten duzunean edo dirua itzultzen dizutenean, RevenueCatek TelemetryDecki ere jakinarazten dio: zer zen, noiz, prezioa, moneta, herrialdea eta Appleren transakzio-zenbakia. Identifikatzaile zifratuarekin bidaltzen du, eta batzuetan jatorrizkoarekin, hura ere anonimoa baita."
         ]
       },
       {
