@@ -124,7 +124,7 @@
       }
     ]
   },
-  "privacy_updated": "Zaktualizowano 22 grudnia 2026",
+  "privacy_updated": "Zaktualizowano 23 grudnia 2026",
   "privacy_summary": [
     "Bez konta. Nie prosimy o e-mail ani hasło.",
     "Bez naszego serwera. Twoje wyniki są odczytywane na Twoim urządzeniu i nigdy do nas nie trafiają.",
@@ -158,7 +158,7 @@
         "h": "Zakupy",
         "p": [
           "Płatność obsługuje Apple. Nigdy nie widzimy Twojej karty płatniczej ani danych płatności.",
-          "Aby wiedzieć, co zostało kupione, aplikacja korzysta z RevenueCat. Usługa otrzymuje potwierdzenie zakupu od Apple, typ urządzenia i jego system, datę ostatniego użycia aplikacji oraz losowy identyfikator. Na podstawie połączenia może ustalić Twój kraj. Przechowuje te dane w Stanach Zjednoczonych: {revenuecat}. Nigdy nie wysyłamy jej Twojego imienia i nazwiska ani wyników badań."
+          "Aby wiedzieć, co zostało kupione, aplikacja korzysta z RevenueCat. Usługa otrzymuje potwierdzenie zakupu od Apple, typ urządzenia i jego system, datę ostatniego użycia aplikacji oraz anonimowy identyfikator. Aplikacja tworzy ten identyfikator na podstawie pobrania z App Store i jest on taki sam na wszystkich Twoich urządzeniach. Na podstawie połączenia może ustalić Twój kraj. Przechowuje te dane w Stanach Zjednoczonych: {revenuecat}. Nigdy nie wysyłamy jej Twojego imienia i nazwiska ani wyników badań."
         ]
       },
       {

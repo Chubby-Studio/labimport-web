@@ -124,7 +124,7 @@
       }
     ]
   },
-  "privacy_updated": "Aktualisiert am 22. Dezember 2026",
+  "privacy_updated": "Aktualisiert am 23. Dezember 2026",
   "privacy_summary": [
     "Kein Konto. Wir fragen weder nach deiner E-Mail noch nach einem Passwort.",
     "Kein eigener Server. Deine Befunde werden auf deinem Gerät gelesen und erreichen uns nie.",
@@ -158,7 +158,7 @@
         "h": "Käufe",
         "p": [
           "Apple wickelt die Zahlung ab. Wir sehen weder deine Karte noch deine Zahlungsdaten.",
-          "Um zu wissen, was du gekauft hast, nutzt die App RevenueCat. Der Dienst erhält den Kaufbeleg von Apple, den Gerätetyp und das System, den Zeitpunkt der letzten Nutzung der App und eine zufällige Kennung. Aus der Verbindung kann er dein Land ableiten. Er speichert diese Daten in den USA: {revenuecat}. Deinen Namen, deine Befunde und deine Ergebnisse senden wir ihm nie."
+          "Um zu wissen, was du gekauft hast, nutzt die App RevenueCat. Der Dienst erhält den Kaufbeleg von Apple, den Gerätetyp und das System, den Zeitpunkt der letzten Nutzung der App und eine anonyme Kennung. Die App erstellt diese Kennung aus deinem Download im App Store, und sie ist auf allen deinen Geräten gleich. Aus der Verbindung kann er dein Land ableiten. Er speichert diese Daten in den USA: {revenuecat}. Deinen Namen, deine Befunde und deine Ergebnisse senden wir ihm nie."
         ]
       },
       {

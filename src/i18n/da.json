@@ -124,7 +124,7 @@
       }
     ]
   },
-  "privacy_updated": "Opdateret 22. december 2026",
+  "privacy_updated": "Opdateret 23. december 2026",
   "privacy_summary": [
     "Ingen konto. Vi beder ikke om din mail eller en adgangskode.",
     "Ingen server hos os. Dine prøvesvar læses på din enhed og når aldrig frem til os.",
@@ -158,7 +158,7 @@
         "h": "Køb",
         "p": [
           "Apple står for betalingen. Vi ser aldrig dit betalingskort eller dine betalingsoplysninger.",
-          "For at vide, hvad du har købt, bruger appen RevenueCat. Tjenesten modtager Apples købskvittering, typen af enhed og dens system, hvornår du sidst brugte appen, og en tilfældig identifikator. Den kan udlede dit land af forbindelsen. Den opbevarer disse data i USA: {revenuecat}. Vi sender den aldrig dit navn, dine prøvesvar eller dine resultater."
+          "For at vide, hvad du har købt, bruger appen RevenueCat. Tjenesten modtager Apples købskvittering, typen af enhed og dens system, hvornår du sidst brugte appen, og en anonym identifikator. Appen danner denne identifikator ud fra din download fra App Store, og den er den samme på alle dine enheder. Den kan udlede dit land af forbindelsen. Den opbevarer disse data i USA: {revenuecat}. Vi sender den aldrig dit navn, dine prøvesvar eller dine resultater."
         ]
       },
       {
