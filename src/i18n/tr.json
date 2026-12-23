@@ -164,7 +164,7 @@
       {
         "h": "Uygulama nasıl kullanılıyor",
         "p": [
-          "Uygulamayı geliştirmek için TelemetryDeck’i kullanırız. Bu hizmet bize uygulamada ne yapıldığını, örneğin bir aktarmanın tamamlanıp tamamlanmadığını, saat, aygıt modeli, sistem, uygulama sürümü ve dil, bölge, metin boyutu gibi ayarlarla birlikte bildirir. Aygıtınız tanımlayıcısını göndermeden önce geri döndürülemez biçimde şifreler, bu yüzden ne biz ne de TelemetryDeck kim olduğunuzu bilir. TelemetryDeck IP adresinizi kaydetmez ve verileri Avrupa Birliği’nde saklar: {telemetrydeck}. Ona raporlarınızı, sonuçlarınızı, adınızı veya doğum tarihinizi hiçbir zaman göndermeyiz."
+          "Uygulamayı geliştirmek için TelemetryDeck’i kullanırız. Bu hizmet bize uygulamada ne yapıldığını, örneğin bir aktarmanın tamamlanıp tamamlanmadığını, saat, aygıt modeli, sistem, uygulama sürümü ve dil, bölge, metin boyutu gibi ayarlarla birlikte bildirir. Aygıtınız aynı tanımlayıcıyı göndermeden önce geri döndürülemez biçimde şifreler, bu yüzden ne biz ne de TelemetryDeck kim olduğunuzu bilir. TelemetryDeck IP adresinizi kaydetmez ve verileri Avrupa Birliği’nde saklar: {telemetrydeck}. Ona raporlarınızı, sonuçlarınızı, adınızı veya doğum tarihinizi hiçbir zaman göndermeyiz."
         ]
       },
       {

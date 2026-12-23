@@ -164,7 +164,7 @@
       {
         "h": "Utilisation de l’app",
         "p": [
-          "Pour améliorer l’app, nous utilisons TelemetryDeck. Ce service nous indique ce qui est fait dans l’app, par exemple si une importation s’est terminée, avec l’heure, le modèle d’appareil, le système, la version de l’app et des réglages comme la langue, la région et la taille du texte. Votre appareil chiffre son identifiant de façon irréversible avant de l’envoyer : ni nous ni TelemetryDeck ne savons qui vous êtes. TelemetryDeck n’enregistre pas votre adresse IP et conserve les données dans l’Union européenne : {telemetrydeck}. Nous ne lui envoyons jamais vos comptes rendus, vos résultats, votre nom ni votre date de naissance."
+          "Pour améliorer l’app, nous utilisons TelemetryDeck. Ce service nous indique ce qui est fait dans l’app, par exemple si une importation s’est terminée, avec l’heure, le modèle d’appareil, le système, la version de l’app et des réglages comme la langue, la région et la taille du texte. Votre appareil chiffre ce même identifiant de façon irréversible avant de l’envoyer : ni nous ni TelemetryDeck ne savons qui vous êtes. TelemetryDeck n’enregistre pas votre adresse IP et conserve les données dans l’Union européenne : {telemetrydeck}. Nous ne lui envoyons jamais vos comptes rendus, vos résultats, votre nom ni votre date de naissance."
         ]
       },
       {

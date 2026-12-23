@@ -164,7 +164,7 @@
       {
         "h": "How the app is used",
         "p": [
-          "To improve the app we use TelemetryDeck. It tells us what is done in the app, such as whether an import finished, along with the time, the device model, the system, the app version and settings such as language, region and text size. Your device scrambles its identifier before sending it, so neither we nor TelemetryDeck know who you are. TelemetryDeck does not store your IP address and keeps the data in the European Union: {telemetrydeck}. We never send it your reports, your results, your name or your date of birth."
+          "To improve the app we use TelemetryDeck. It tells us what is done in the app, such as whether an import finished, along with the time, the device model, the system, the app version and settings such as language, region and text size. Your device scrambles that same identifier before sending it, so neither we nor TelemetryDeck know who you are. TelemetryDeck does not store your IP address and keeps the data in the European Union: {telemetrydeck}. We never send it your reports, your results, your name or your date of birth."
         ]
       },
       {

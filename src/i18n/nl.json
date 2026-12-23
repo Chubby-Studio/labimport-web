@@ -164,7 +164,7 @@
       {
         "h": "Hoe de app wordt gebruikt",
         "p": [
-          "Om de app te verbeteren gebruiken we TelemetryDeck. Die dienst vertelt ons wat er in de app gebeurt, bijvoorbeeld of een import is afgerond, samen met de tijd, het model van het apparaat, het systeem, de appversie en instellingen zoals taal, regio en tekstgrootte. Je apparaat versleutelt zijn identificatiecode onomkeerbaar voordat die wordt verstuurd, dus wij noch TelemetryDeck weten wie je bent. TelemetryDeck slaat je IP-adres niet op en bewaart de gegevens in de Europese Unie: {telemetrydeck}. We sturen nooit je uitslagen, je resultaten, je naam of je geboortedatum."
+          "Om de app te verbeteren gebruiken we TelemetryDeck. Die dienst vertelt ons wat er in de app gebeurt, bijvoorbeeld of een import is afgerond, samen met de tijd, het model van het apparaat, het systeem, de appversie en instellingen zoals taal, regio en tekstgrootte. Je apparaat versleutelt diezelfde code onomkeerbaar voordat die wordt verstuurd, dus wij noch TelemetryDeck weten wie je bent. TelemetryDeck slaat je IP-adres niet op en bewaart de gegevens in de Europese Unie: {telemetrydeck}. We sturen nooit je uitslagen, je resultaten, je naam of je geboortedatum."
         ]
       },
       {

@@ -164,7 +164,7 @@
       {
         "h": "Com es fa servir l’app",
         "p": [
-          "Per millorar l’app fem servir TelemetryDeck. Ens diu què s’hi fa, per exemple si una importació ha acabat, juntament amb l’hora, el model de dispositiu, el sistema, la versió de l’app i ajustos com l’idioma, la regió i la mida del text. El teu dispositiu xifra el seu identificador de manera irreversible abans d’enviar-lo, de manera que ni nosaltres ni TelemetryDeck sabem qui ets. TelemetryDeck no desa la teva adreça IP i conserva les dades a la Unió Europea: {telemetrydeck}. No li enviem mai els teus informes, els teus resultats, el teu nom ni la teva data de naixement."
+          "Per millorar l’app fem servir TelemetryDeck. Ens diu què s’hi fa, per exemple si una importació ha acabat, juntament amb l’hora, el model de dispositiu, el sistema, la versió de l’app i ajustos com l’idioma, la regió i la mida del text. El teu dispositiu xifra aquest mateix identificador de manera irreversible abans d’enviar-lo, de manera que ni nosaltres ni TelemetryDeck sabem qui ets. TelemetryDeck no desa la teva adreça IP i conserva les dades a la Unió Europea: {telemetrydeck}. No li enviem mai els teus informes, els teus resultats, el teu nom ni la teva data de naixement."
         ]
       },
       {

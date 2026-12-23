@@ -164,7 +164,7 @@
       {
         "h": "Wie die App genutzt wird",
         "p": [
-          "Um die App zu verbessern, nutzen wir TelemetryDeck. Der Dienst sagt uns, was in der App geschieht, zum Beispiel ob ein Import abgeschlossen wurde, dazu die Uhrzeit, das Gerätemodell, das System, die App-Version und Einstellungen wie Sprache, Region und Textgröße. Dein Gerät verschlüsselt seine Kennung vor dem Senden unumkehrbar, sodass weder wir noch TelemetryDeck wissen, wer du bist. TelemetryDeck speichert deine IP-Adresse nicht und bewahrt die Daten in der Europäischen Union auf: {telemetrydeck}. Deine Befunde, deine Ergebnisse, deinen Namen und dein Geburtsdatum senden wir ihm nie."
+          "Um die App zu verbessern, nutzen wir TelemetryDeck. Der Dienst sagt uns, was in der App geschieht, zum Beispiel ob ein Import abgeschlossen wurde, dazu die Uhrzeit, das Gerätemodell, das System, die App-Version und Einstellungen wie Sprache, Region und Textgröße. Dein Gerät verschlüsselt dieselbe Kennung vor dem Senden unumkehrbar, sodass weder wir noch TelemetryDeck wissen, wer du bist. TelemetryDeck speichert deine IP-Adresse nicht und bewahrt die Daten in der Europäischen Union auf: {telemetrydeck}. Deine Befunde, deine Ergebnisse, deinen Namen und dein Geburtsdatum senden wir ihm nie."
         ]
       },
       {

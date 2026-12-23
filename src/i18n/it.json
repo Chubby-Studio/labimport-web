@@ -164,7 +164,7 @@
       {
         "h": "Come viene usata l’app",
         "p": [
-          "Per migliorare l’app usiamo TelemetryDeck. Ci dice che cosa si fa nell’app, per esempio se un’importazione è terminata, insieme all’ora, al modello del dispositivo, al sistema, alla versione dell’app e a impostazioni come lingua, regione e dimensione del testo. Il tuo dispositivo cifra il proprio identificativo in modo irreversibile prima di inviarlo, quindi né noi né TelemetryDeck sappiamo chi sei. TelemetryDeck non salva il tuo indirizzo IP e conserva i dati nell’Unione europea: {telemetrydeck}. Non gli inviamo mai i tuoi referti, i tuoi risultati, il tuo nome né la tua data di nascita."
+          "Per migliorare l’app usiamo TelemetryDeck. Ci dice che cosa si fa nell’app, per esempio se un’importazione è terminata, insieme all’ora, al modello del dispositivo, al sistema, alla versione dell’app e a impostazioni come lingua, regione e dimensione del testo. Il tuo dispositivo cifra quello stesso identificativo in modo irreversibile prima di inviarlo, quindi né noi né TelemetryDeck sappiamo chi sei. TelemetryDeck non salva il tuo indirizzo IP e conserva i dati nell’Unione europea: {telemetrydeck}. Non gli inviamo mai i tuoi referti, i tuoi risultati, il tuo nome né la tua data di nascita."
         ]
       },
       {

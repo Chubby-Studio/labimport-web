@@ -164,7 +164,7 @@
       {
         "h": "Hur appen används",
         "p": [
-          "För att förbättra appen använder vi TelemetryDeck. Tjänsten berättar vad som görs i appen, till exempel om en import blev klar, tillsammans med tidpunkt, enhetsmodell, system, appversion och inställningar som språk, region och textstorlek. Din enhet krypterar sin identifierare oåterkalleligt innan den skickas, så varken vi eller TelemetryDeck vet vem du är. TelemetryDeck sparar inte din IP-adress och lagrar uppgifterna i Europeiska unionen: {telemetrydeck}. Vi skickar aldrig dina provsvar, dina resultat, ditt namn eller ditt födelsedatum dit."
+          "För att förbättra appen använder vi TelemetryDeck. Tjänsten berättar vad som görs i appen, till exempel om en import blev klar, tillsammans med tidpunkt, enhetsmodell, system, appversion och inställningar som språk, region och textstorlek. Din enhet krypterar samma identifierare oåterkalleligt innan den skickas, så varken vi eller TelemetryDeck vet vem du är. TelemetryDeck sparar inte din IP-adress och lagrar uppgifterna i Europeiska unionen: {telemetrydeck}. Vi skickar aldrig dina provsvar, dina resultat, ditt namn eller ditt födelsedatum dit."
         ]
       },
       {
