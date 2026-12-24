@@ -31,7 +31,7 @@ const style = `
 `;
 
 const browser = await chromium.launch();
-const tab = await browser.newPage({ viewport: { width: 1200, height: 630 } });
+const tab = await browser.newPage({ viewport: { width: 1200, height: 630 }, reducedMotion: "reduce" });
 await tab.route("http://site/**", (route) => {
   const { pathname } = new URL(route.request().url());
   route.fulfill({ path: join(dist, decodeURIComponent(pathname), pathname.endsWith("/") ? "index.html" : "") });
