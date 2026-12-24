@@ -1,5 +1,5 @@
 // Puts a capture of the app inside the picture of a real device and saves it for the web:
-//   node tools/frames.mjs <capture.png> <device> <name>
+//   node tools/frames.mjs <capture.png> <device> <name>, with the language in the name: es/report
 // The pictures of the devices are not in the repository. FRAMES is the folder that has them, with
 // the names of the Apple Frames shortcut.
 import { join } from "node:path";

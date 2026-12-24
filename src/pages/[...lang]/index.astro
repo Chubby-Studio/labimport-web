@@ -1,9 +1,12 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Bar from "../../components/Bar.astro";
+import Gap from "../../components/Gap.astro";
 import Horizon from "../../components/Horizon.astro";
 import Paper from "../../components/Paper.astro";
+import Prices from "../../components/Prices.astro";
 import Result from "../../components/Result.astro";
+import Together from "../../components/Together.astro";
 import { EMAIL, LANGUAGES, alternates, codeFromParam, language, localized, pagePath, routeParam, texts } from "../../lib/i18n";
 import { row, type TestID } from "../../lib/sample";
 import { app, organization, website } from "../../lib/schema";
@@ -20,6 +23,8 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [organization, website(inLanguage), app(t.home_description, inLanguage)],
 };
+// Galician and Basque have no captures of the app yet, and show the Spanish ones.
+const shots = `/assets/app/${["gl", "eu"].includes(code) ? "es" : code}`;
 const read: TestID[] = ["glucose", "tsh", "calcium"];
 // The wall of names: glucose and creatinine as each language writes them, without repeats.
 const wall = ["es", "el", "ja", "ru", "de", "ko", "fi", "tr", "zh-hans", "uk", "hu", "pl"];
@@ -40,52 +45,62 @@ const lines = Array.from({ length: 3 }, (_, i) => names.slice(i * 5, i * 5 + 7))
     </div>
     <div class="stage" aria-hidden="true">
       <Paper code={code} />
-      <img class="device" src="/assets/app/report.webp" width="900" height="1855" alt="">
+      <img class="device" src={`${shots}/report.webp`} width="900" height="1855" alt="">
       {read.map((id) => <Result code={code} id={id} />)}
     </div>
   </div>
 
   <main>
+    <section class="sheet">
+      <h2 class="wide duo">{t.gap_h}</h2>
+      <p class="after">{t.gap_p}</p>
+      <Gap code={code} />
+    </section>
+
     <section class="sheet" id="how">
-      <h2 class="wide duo">{t.flow_h} <span>{t.flow_p}</span></h2>
+      <h2 class="wide duo">{t.flow_h}</h2>
+      <p class="after">{t.flow_p}</p>
       <div class="panels">
         <article class="panel night broad">
           <Horizon />
-          <div class="panel-text"><h3 class="wide">{t.read_h}</h3><p>{t.read_p}</p></div>
-          <img class="device open" src="/assets/app/duo-open.webp" width="2000" height="1433" alt="" loading="lazy">
+          <img class="device open" src={`${shots}/duo-open.webp`} width="2000" height="1433" alt="" loading="lazy">
           <p class="note">{t.duo_p}</p>
         </article>
 
         <article class="panel pale">
           <div class="panel-text"><h3 class="wide">{t.check_h}</h3><p>{t.check_p}</p></div>
-          <img class="device" src="/assets/app/check.webp" width="900" height="1855" alt="" loading="lazy">
+          <img class="device" src={`${shots}/check.webp`} width="900" height="1855" alt="" loading="lazy">
         </article>
 
         <article class="panel blue">
           <div class="panel-text"><h3 class="wide">{t.card_h}</h3><p>{t.card_p}</p><p><a href={pagePath(code, "guide")}>{t.guide.title}</a></p></div>
-          <img class="device" src="/assets/app/ready.webp" width="900" height="1855" alt="" loading="lazy">
+          <img class="device" src={`${shots}/ready.webp`} width="900" height="1855" alt="" loading="lazy">
         </article>
       </div>
     </section>
 
-    <section class="languages">
-      <div class="sheet"><h2 class="wide duo">{t.languages_h} <span>{t.languages_p}</span></h2></div>
-      <div class="names wide" aria-hidden="true">{lines.map((line) => <div>{line.map((n) => <span lang={n.lang}>{n.name}</span>)}</div>)}</div>
+    <section class="sheet">
+      <div class="panel private">
+        <div class="panel-text"><h2 class="wide duo">{t.private_h}</h2><p>{t.private_p}</p><p><a href={pagePath(code, "privacy")}>{t.privacy.title}</a></p></div>
+        <img class="device" src={`${shots}/duo-closed.webp`} width="1000" height="1396" alt="" loading="lazy">
+      </div>
     </section>
 
     <section class="sheet">
-      <div class="panel private">
-        <div class="panel-text"><h2 class="wide duo">{t.private_h} <span>{t.private_p}</span></h2><p><a href={pagePath(code, "privacy")}>{t.privacy.title}</a></p></div>
-        <img class="device" src="/assets/app/duo-closed.webp" width="1000" height="1396" alt="" loading="lazy">
+      <div class="panel gain">
+        <div class="panel-text"><h2 class="wide duo">{t.gain_h}</h2><p>{t.gain_p}</p></div>
+        <Together code={code} />
       </div>
     </section>
 
+    <section class="languages">
+      <div class="sheet"><h2 class="wide duo">{t.languages_h}</h2><p class="after">{t.languages_p}</p></div>
+      <div class="names wide" aria-hidden="true">{lines.map((line) => <div>{line.map((n) => <span lang={n.lang}>{n.name}</span>)}</div>)}</div>
+    </section>
+
     <section class="sheet" id="price">
-      <h2 class="wide duo">{t.price_h} <span>{t.price_p}</span></h2>
-      <div class="prices">
-        <div><h3>{t.price_first}</h3><p class="wide amount">{t.price_free}</p><p>{t.price_free_p}</p></div>
-        <div><h3>{t.price_rest}</h3><p class="wide amount">{t.price_once}</p><p>{t.price_once_p}</p></div>
-      </div>
+      <h2 class="wide duo">{t.price_h}</h2>
+      <Prices code={code} />
     </section>
 
     <section class="sheet questions">

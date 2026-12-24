@@ -20,10 +20,15 @@ prefers another language, a notice offers it.
 ## Where things are
 
 - `src/i18n/<code>.json`: every text. English is the reference, and the build fails if another
-  language is missing a text or has one too many. `{n}` and the names of links such as
-  `{mail}` are filled in by the site.
+  language is missing a text or has one too many. `{n}`, `{later}` and the names of links
+  such as `{mail}` are filled in by the site.
 - `src/lib/i18n.ts`: the list of languages, the domain and the contact address.
 - `src/lib/sample.ts`: the invented report of the pictures. Never use a real one.
+- `src/components/Gap.astro` and `Together.astro`: what Health shows, redrawn. No picture of Apple's app
+  is used.
+- `src/lib/prices.json`: the price of each country, at launch and after the offer, and the country of
+  each time zone. `tools/prices.py` writes it. The browser picks the country from its own time zone and
+  sends nothing.
 - `src/lib/analytes.json`: names of the tests in each language, taken from LabReportKit. Traditional
   Chinese is written by hand, because the package only has Simplified.
 - `src/lib/store.ts`: the App Store identifier. While it is empty the site says "Coming soon"; once
@@ -31,6 +36,8 @@ prefers another language, a notice offers it.
 - `src/lib/analytics.ts`: the Google Tag Manager container. See Analytics below.
 - `public/assets/`: styles, icon, fonts and social previews. Apple devices use SF Pro from the system
   and the rest Roboto Flex, whose license is in the same folder.
+- `public/assets/app/<code>/`: the captures of the app in each language. Basque and Galician show the
+  Spanish ones, because there are none of theirs yet.
 - `tools/frames.mjs`: puts a capture of the app inside the picture of a real iPhone. The pictures are
   not in the repository; `FRAMES` is the folder that has them.
 - `tools/og.mjs`: renders the social previews from the built home. Run it again after changing a

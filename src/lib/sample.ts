@@ -70,6 +70,6 @@ export function row(code: string, id: TestID): Row {
   };
 }
 
-export function sampleDate(code: string): string {
-  return new Intl.DateTimeFormat(language(code).hreflang, { dateStyle: "medium", timeZone: "UTC" }).format(new Date(Date.UTC(2026, 3, 3)));
+export function sampleDate(code: string, year = 2026, month = 3, day = 3): string {
+  return new Intl.DateTimeFormat(language(code).hreflang, { dateStyle: "medium", timeZone: "UTC" }).format(new Date(Date.UTC(year, month, day)));
 }

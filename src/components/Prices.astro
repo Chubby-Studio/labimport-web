@@ -1,0 +1,25 @@
+---
+// What is free and what is paid. The page comes with the price of the country of its language, and
+// the browser changes it for the one of its own time zone. Nothing is sent anywhere.
+import { language, texts } from "../lib/i18n";
+import { country, money } from "../lib/prices";
+
+const { code } = Astro.props as { code: string };
+const t = texts(code);
+const { hreflang } = language(code);
+const [launch, later] = money(country(hreflang), hreflang);
+const [before, after] = t.price_once_p.split("{later}");
+---
+<div class="prices">
+  <div><h3>{t.price_first}</h3><p class="wide amount">{t.price_free}</p><p>{t.price_free_p}</p></div>
+  <div><h3 class="offer">{t.price_offer}</h3><p class="wide amount"><span data-price="0">{launch}</span> <small>{t.price_rest}</small></p><p>{before}<span data-price="1">{later}</span>{after}</p></div>
+</div>
+<script>
+  import { countryHere, money } from "../lib/prices";
+
+  const here = countryHere();
+  if (here) {
+    const prices = money(here, document.documentElement.lang);
+    document.querySelectorAll<HTMLElement>("[data-price]").forEach((place) => (place.textContent = prices[Number(place.dataset.price)]));
+  }
+</script>

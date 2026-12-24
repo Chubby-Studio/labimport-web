@@ -64,10 +64,10 @@ export interface Texts {
   home_store: string;
   nav_how: string;
   nav_price: string;
+  gap_h: string;
+  gap_p: string;
   flow_h: string;
   flow_p: string;
-  read_h: string;
-  read_p: string;
   duo_p: string;
   check_h: string;
   check_p: string;
@@ -75,15 +75,17 @@ export interface Texts {
   card_p: string;
   private_h: string;
   private_p: string;
+  gain_h: string;
+  gain_p: string;
   languages_h: string;
   languages_p: string;
   price_h: string;
-  price_p: string;
   price_first: string;
   price_free: string;
   price_free_p: string;
+  price_offer: string;
   price_rest: string;
-  price_once: string;
+  // Has {later}, the price after the offer.
   price_once_p: string;
   faq_h: string;
   faq_p: string;
@@ -97,6 +99,14 @@ export interface Texts {
     unit: string;
     range: string;
     section: string;
+    hospital: string;
+    clinic: string;
+    health: string;
+    labs: string;
+    in_range: string;
+    sleep: string;
+    weight: string;
+    pressure: string;
   };
   // The guide has its address in each language, so its slug is one more text.
   guide_slug: string;
