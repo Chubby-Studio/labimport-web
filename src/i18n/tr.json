@@ -35,6 +35,7 @@
   "end_h": "Tahlil sonuçlarınızı Apple Sağlık’ta saklayın",
   "ui": {
     "lab": "Örnek Laboratuvarı",
+    "person": "Meryem Örnek",
     "collected": "Numune alımı",
     "test": "Test",
     "result": "Sonuç",
@@ -48,8 +49,7 @@
     "in_range": "Aralık içinde",
     "sleep": "Uyku",
     "weight": "Kilo",
-    "pressure": "Kan basıncı",
-    "cover": "Tahlil sonucunuz\nApple Sağlık’ta"
+    "pressure": "Kan basıncı"
   },
   "guide_slug": "kan-tahlili-sonuclari-iphone-saglik-ekleme",
   "guide": {

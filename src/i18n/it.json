@@ -35,6 +35,7 @@
   "end_h": "Conserva i tuoi esami in Apple Salute",
   "ui": {
     "lab": "Laboratorio Esempio",
+    "person": "Maria Esempio",
     "collected": "Prelievo",
     "test": "Esame",
     "result": "Risultato",
@@ -48,8 +49,7 @@
     "in_range": "Nell’intervallo",
     "sleep": "Sonno",
     "weight": "Peso",
-    "pressure": "Pressione arteriosa",
-    "cover": "I tuoi esami\nin Apple Salute"
+    "pressure": "Pressione arteriosa"
   },
   "guide_slug": "aggiungere-analisi-del-sangue-a-salute-iphone",
   "guide": {

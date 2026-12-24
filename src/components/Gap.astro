@@ -2,7 +2,7 @@
 // What the hospital gives and what ends up in Health: a dull report on one side, the same results
 // as Health lists them on the other and the app between them. Everything is drawn and fictitious.
 import { texts } from "../lib/i18n";
-import { PERSON, row, sampleDate, type TestID } from "../lib/sample";
+import { row, sampleDate, type TestID } from "../lib/sample";
 
 const { code } = Astro.props as { code: string };
 const { ui } = texts(code);
@@ -21,7 +21,7 @@ const curve = (x: number, y: number, x2: number, y2: number) => `M${x} ${y}C${(x
   <div class="gap-before">
     <div class="print">
       <div class="print-head"><span>{ui.hospital}</span><span>1/4</span></div>
-      <div class="print-who"><b>{PERSON}</b><span>00291837-B</span><span>{ui.collected}: {date}</span><span class="barcode" /></div>
+      <div class="print-who"><b>John Appleseed</b><span>00291837-B</span><span>{ui.collected}: {date}</span><span class="barcode" /></div>
       <div class="print-line print-names"><span>{ui.test}</span><span>{ui.result}</span><span>{ui.unit}</span><span>{ui.range}</span></div>
       {printed.map((id) => row(code, id)).map((r) => <div class="print-line"><span>{r.name}</span><span>{r.value}</span><span>{r.unit}</span><span>{r.range}</span></div>)}
       <div class="print-end"><span>00291837-B</span><span>1/4</span></div>

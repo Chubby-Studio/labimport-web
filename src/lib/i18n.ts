@@ -92,6 +92,7 @@ export interface Texts {
   end_h: string;
   ui: {
     lab: string;
+    person: string;
     collected: string;
     test: string;
     result: string;
@@ -106,8 +107,6 @@ export interface Texts {
     sleep: string;
     weight: string;
     pressure: string;
-    // The title of the first screen of the app, over two lines.
-    cover: string;
   };
   // The guide has its address in each language, so its slug is one more text.
   guide_slug: string;

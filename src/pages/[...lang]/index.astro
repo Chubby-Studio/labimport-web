@@ -1,7 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Bar from "../../components/Bar.astro";
-import Cover from "../../components/Cover.astro";
 import Gap from "../../components/Gap.astro";
 import Horizon from "../../components/Horizon.astro";
 import Paper from "../../components/Paper.astro";
@@ -24,6 +23,8 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [organization, website(inLanguage), app(t.home_description, inLanguage)],
 };
+// Galician and Basque have no captures of the app yet, and show the Spanish ones.
+const shots = `/assets/app/${["gl", "eu"].includes(code) ? "es" : code}`;
 const read: TestID[] = ["glucose", "tsh", "calcium"];
 // The wall of names: glucose and creatinine as each language writes them, without repeats.
 const wall = ["es", "el", "ja", "ru", "de", "ko", "fi", "tr", "zh-hans", "uk", "hu", "pl"];
@@ -44,7 +45,7 @@ const lines = Array.from({ length: 3 }, (_, i) => names.slice(i * 5, i * 5 + 7))
     </div>
     <div class="stage" aria-hidden="true">
       <Paper code={code} />
-      <Cover code={code} />
+      <img class="device" src={`${shots}/report.webp`} width="900" height="1855" alt="">
       {read.map((id) => <Result code={code} id={id} />)}
     </div>
   </div>
@@ -62,18 +63,18 @@ const lines = Array.from({ length: 3 }, (_, i) => names.slice(i * 5, i * 5 + 7))
       <div class="panels">
         <article class="panel night broad">
           <Horizon />
-          <img class="device open" src="/assets/app/duo-open.webp" width="2000" height="1433" alt="" loading="lazy">
+          <img class="device open" src={`${shots}/duo-open.webp`} width="2000" height="1433" alt="" loading="lazy">
           <p class="note">{t.duo_p}</p>
         </article>
 
         <article class="panel pale">
           <div class="panel-text"><h3 class="wide">{t.check_h}</h3><p>{t.check_p}</p></div>
-          <img class="device" src="/assets/app/check.webp" width="900" height="1855" alt="" loading="lazy">
+          <img class="device" src={`${shots}/check.webp`} width="900" height="1855" alt="" loading="lazy">
         </article>
 
         <article class="panel blue">
           <div class="panel-text"><h3 class="wide">{t.card_h}</h3><p>{t.card_p}</p><p><a href={pagePath(code, "guide")}>{t.guide.title}</a></p></div>
-          <img class="device" src="/assets/app/ready.webp" width="900" height="1855" alt="" loading="lazy">
+          <img class="device" src={`${shots}/ready.webp`} width="900" height="1855" alt="" loading="lazy">
         </article>
       </div>
     </section>
@@ -81,7 +82,7 @@ const lines = Array.from({ length: 3 }, (_, i) => names.slice(i * 5, i * 5 + 7))
     <section class="sheet">
       <div class="panel private">
         <div class="panel-text"><h2 class="wide duo">{t.private_h}</h2><p>{t.private_p}</p><p><a href={pagePath(code, "privacy")}>{t.privacy.title}</a></p></div>
-        <img class="device" src="/assets/app/duo-closed.webp" width="1000" height="1396" alt="" loading="lazy">
+        <img class="device" src={`${shots}/duo-closed.webp`} width="1000" height="1396" alt="" loading="lazy">
       </div>
     </section>
 

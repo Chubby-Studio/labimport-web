@@ -35,6 +35,7 @@
   "end_h": "Tartsd a leleteidet az Apple Egészség appban",
   "ui": {
     "lab": "Minta Labor",
+    "person": "Minta Mária",
     "collected": "Mintavétel",
     "test": "Vizsgálat",
     "result": "Eredmény",
@@ -48,8 +49,7 @@
     "in_range": "Tartományon belül",
     "sleep": "Alvás",
     "weight": "Testsúly",
-    "pressure": "Vérnyomás",
-    "cover": "Laborleleted az\nEgészségben"
+    "pressure": "Vérnyomás"
   },
   "guide_slug": "laboreredmenyek-hozzaadasa-az-egeszseg-apphoz-iphone",
   "guide": {

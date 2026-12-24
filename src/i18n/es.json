@@ -35,6 +35,7 @@
   "end_h": "Guarda tus analíticas en Apple Salud",
   "ui": {
     "lab": "Laboratorio Ejemplo",
+    "person": "María Ejemplo",
     "collected": "Extracción",
     "test": "Prueba",
     "result": "Resultado",
@@ -48,8 +49,7 @@
     "in_range": "Dentro del rango",
     "sleep": "Sueño",
     "weight": "Peso",
-    "pressure": "Tensión arterial",
-    "cover": "Tu analítica\nen Apple Salud"
+    "pressure": "Tensión arterial"
   },
   "guide_slug": "anadir-analitica-a-salud-iphone",
   "guide": {

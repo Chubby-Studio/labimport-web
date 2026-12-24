@@ -35,6 +35,7 @@
   "end_h": "Garda as túas analíticas en Apple Salud",
   "ui": {
     "lab": "Laboratorio Exemplo",
+    "person": "María Exemplo",
     "collected": "Extracción",
     "test": "Proba",
     "result": "Resultado",
@@ -48,8 +49,7 @@
     "in_range": "Dentro do rango",
     "sleep": "Sono",
     "weight": "Peso",
-    "pressure": "Tensión arterial",
-    "cover": "A túa analítica\nen Apple Salud"
+    "pressure": "Tensión arterial"
   },
   "guide_slug": "engadir-analitica-a-salud-iphone",
   "guide": {

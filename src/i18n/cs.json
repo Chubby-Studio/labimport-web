@@ -35,6 +35,7 @@
   "end_h": "Mějte výsledky z laboratoře v Apple Zdraví",
   "ui": {
     "lab": "Vzorová laboratoř",
+    "person": "Marie Vzorová",
     "collected": "Odběr",
     "test": "Vyšetření",
     "result": "Výsledek",
@@ -48,8 +49,7 @@
     "in_range": "V rozmezí",
     "sleep": "Spánek",
     "weight": "Hmotnost",
-    "pressure": "Krevní tlak",
-    "cover": "Vaše výsledky\nv Apple Zdraví"
+    "pressure": "Krevní tlak"
   },
   "guide_slug": "jak-pridat-vysledky-krevnich-testu-do-zdravi-iphone",
   "guide": {

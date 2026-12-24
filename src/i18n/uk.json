@@ -35,6 +35,7 @@
   "end_h": "Зберігайте свої аналізи у «Здоровʼї» від Apple",
   "ui": {
     "lab": "Лабораторія «Приклад»",
+    "person": "Марія Приклад",
     "collected": "Взято",
     "test": "Аналіз",
     "result": "Результат",
@@ -48,8 +49,7 @@
     "in_range": "У межах норми",
     "sleep": "Сон",
     "weight": "Вага",
-    "pressure": "Артеріальний тиск",
-    "cover": "Ваші аналізи\nу «Здоровʼї»"
+    "pressure": "Артеріальний тиск"
   },
   "guide_slug": "yak-dodaty-analizy-krovi-u-zdorovia-iphone",
   "guide": {

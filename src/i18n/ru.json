@@ -35,6 +35,7 @@
   "end_h": "Храните свои анализы в «Здоровье» от Apple",
   "ui": {
     "lab": "Лаборатория «Пример»",
+    "person": "Мария Примерова",
     "collected": "Взято",
     "test": "Анализ",
     "result": "Результат",
@@ -48,8 +49,7 @@
     "in_range": "В пределах нормы",
     "sleep": "Сон",
     "weight": "Вес",
-    "pressure": "Артериальное давление",
-    "cover": "Ваши анализы\nв «Здоровье»"
+    "pressure": "Артериальное давление"
   },
   "guide_slug": "kak-dobavit-analizy-krovi-v-zdorove-iphone",
   "guide": {

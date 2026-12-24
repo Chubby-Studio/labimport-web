@@ -35,6 +35,7 @@
   "end_h": "Deine Laborwerte in Apple Health",
   "ui": {
     "lab": "Musterlabor",
+    "person": "Maria Muster",
     "collected": "Entnahme",
     "test": "Test",
     "result": "Ergebnis",
@@ -48,8 +49,7 @@
     "in_range": "Im Bereich",
     "sleep": "Schlaf",
     "weight": "Gewicht",
-    "pressure": "Blutdruck",
-    "cover": "Laborbefund\nin Apple Health"
+    "pressure": "Blutdruck"
   },
   "guide_slug": "blutwerte-in-apple-health-eintragen",
   "guide": {

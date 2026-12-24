@@ -35,6 +35,7 @@
   "end_h": "Gardez vos analyses dans l’app Santé d’Apple",
   "ui": {
     "lab": "Laboratoire Exemple",
+    "person": "Marie Exemple",
     "collected": "Prélèvement",
     "test": "Analyse",
     "result": "Résultat",
@@ -48,8 +49,7 @@
     "in_range": "Dans l’intervalle",
     "sleep": "Sommeil",
     "weight": "Poids",
-    "pressure": "Tension artérielle",
-    "cover": "Vos analyses\ndans Santé"
+    "pressure": "Tension artérielle"
   },
   "guide_slug": "ajouter-prise-de-sang-dans-sante-iphone",
   "guide": {

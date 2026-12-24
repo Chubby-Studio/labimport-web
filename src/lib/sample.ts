@@ -3,9 +3,6 @@
 import names from "./analytes.json";
 import { language } from "./i18n";
 
-// The name that Apple gives to its invented people.
-export const PERSON = "John Appleseed";
-
 export type TestID = "glucose" | "creatinine" | "sodium" | "potassium" | "calcium" | "ferritin" | "tsh" | "vitamin_d";
 
 interface Measure {

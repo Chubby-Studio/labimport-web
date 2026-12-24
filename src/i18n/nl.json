@@ -35,6 +35,7 @@
   "end_h": "Bewaar je labuitslagen in Apple Gezondheid",
   "ui": {
     "lab": "Voorbeeldlab",
+    "person": "Maria Voorbeeld",
     "collected": "Afname",
     "test": "Test",
     "result": "Resultaat",
@@ -48,8 +49,7 @@
     "in_range": "Binnen bereik",
     "sleep": "Slaap",
     "weight": "Gewicht",
-    "pressure": "Bloeddruk",
-    "cover": "Je labuitslag\nin Gezondheid"
+    "pressure": "Bloeddruk"
   },
   "guide_slug": "bloeduitslagen-toevoegen-aan-gezondheid-iphone",
   "guide": {

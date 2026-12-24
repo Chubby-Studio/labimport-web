@@ -24,9 +24,6 @@ prefers another language, a notice offers it.
   such as `{mail}` are filled in by the site.
 - `src/lib/i18n.ts`: the list of languages, the domain and the contact address.
 - `src/lib/sample.ts`: the invented report of the pictures. Never use a real one.
-- `src/components/Cover.astro`: the first screen of the app, redrawn so that it moves. It follows
-  `SampleStack.swift` and `DotWave.metal` of LabImport, and its title is the one of the app in each
-  language. `public/assets/app/iphone.webp` is the picture of the iPhone with an empty screen.
 - `src/components/Gap.astro` and `Together.astro`: what Health shows, redrawn. No picture of Apple's app
   is used.
 - `src/lib/prices.json`: the price of each country, at launch and after the offer, and the country of
@@ -39,6 +36,8 @@ prefers another language, a notice offers it.
 - `src/lib/analytics.ts`: the Google Tag Manager container. See Analytics below.
 - `public/assets/`: styles, icon, fonts and social previews. Apple devices use SF Pro from the system
   and the rest Roboto Flex, whose license is in the same folder.
+- `public/assets/app/<code>/`: the captures of the app in each language. Basque and Galician show the
+  Spanish ones, because there are none of theirs yet.
 - `tools/frames.mjs`: puts a capture of the app inside the picture of a real iPhone. The pictures are
   not in the repository; `FRAMES` is the folder that has them.
 - `tools/og.mjs`: renders the social previews from the built home. Run it again after changing a

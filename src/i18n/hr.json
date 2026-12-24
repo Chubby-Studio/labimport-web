@@ -35,6 +35,7 @@
   "end_h": "Čuvajte svoje nalaze u Apple Zdravlju",
   "ui": {
     "lab": "Primjer laboratorij",
+    "person": "Marija Primjer",
     "collected": "Uzorkovano",
     "test": "Pretraga",
     "result": "Rezultat",
@@ -48,8 +49,7 @@
     "in_range": "Unutar raspona",
     "sleep": "San",
     "weight": "Težina",
-    "pressure": "Krvni tlak",
-    "cover": "Vaš nalaz\nu Apple Zdravlju"
+    "pressure": "Krvni tlak"
   },
   "guide_slug": "kako-dodati-krvne-nalaze-u-zdravlje-iphone",
   "guide": {

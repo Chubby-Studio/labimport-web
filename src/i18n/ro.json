@@ -35,6 +35,7 @@
   "end_h": "Păstrează-ți analizele în Sănătate de la Apple",
   "ui": {
     "lab": "Laborator Exemplu",
+    "person": "Maria Exemplu",
     "collected": "Recoltat",
     "test": "Analiză",
     "result": "Rezultat",
@@ -48,8 +49,7 @@
     "in_range": "În interval",
     "sleep": "Somn",
     "weight": "Greutate",
-    "pressure": "Tensiune arterială",
-    "cover": "Analizele tale\nîn Sănătate"
+    "pressure": "Tensiune arterială"
   },
   "guide_slug": "cum-adaugi-analizele-de-sange-in-sanatate-iphone",
   "guide": {

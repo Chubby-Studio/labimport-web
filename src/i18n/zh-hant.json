@@ -35,6 +35,7 @@
   "end_h": "把檢驗結果保存在 Apple「健康」中",
   "ui": {
     "lab": "範例檢驗所",
+    "person": "林範例",
     "collected": "採檢日期",
     "test": "項目",
     "result": "結果",
@@ -48,8 +49,7 @@
     "in_range": "在範圍內",
     "sleep": "睡眠",
     "weight": "體重",
-    "pressure": "血壓",
-    "cover": "檢驗結果\n加入「健康」"
+    "pressure": "血壓"
   },
   "guide_slug": "ba-chouxue-baogao-jiaru-iphone-jiankang",
   "guide": {

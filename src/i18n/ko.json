@@ -35,6 +35,7 @@
   "end_h": "검사 결과를 Apple 건강 앱에 보관하세요",
   "ui": {
     "lab": "예시 검사소",
+    "person": "김예시",
     "collected": "채취일",
     "test": "검사",
     "result": "결과",
@@ -48,8 +49,7 @@
     "in_range": "범위 내",
     "sleep": "수면",
     "weight": "체중",
-    "pressure": "혈압",
-    "cover": "검사 결과를\n건강 앱으로"
+    "pressure": "혈압"
   },
   "guide_slug": "iphone-geongang-aep-hyeolaekgeomsa-chuga",
   "guide": {

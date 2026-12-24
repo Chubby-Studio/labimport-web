@@ -35,6 +35,7 @@
   "end_h": "Guarde as suas análises na app Saúde da Apple",
   "ui": {
     "lab": "Laboratório Exemplo",
+    "person": "Maria Exemplo",
     "collected": "Colheita",
     "test": "Análise",
     "result": "Resultado",
@@ -48,8 +49,7 @@
     "in_range": "Dentro do intervalo",
     "sleep": "Sono",
     "weight": "Peso",
-    "pressure": "Tensão arterial",
-    "cover": "As suas análises\nna app Saúde"
+    "pressure": "Tensão arterial"
   },
   "guide_slug": "adicionar-analises-a-app-saude-iphone",
   "guide": {

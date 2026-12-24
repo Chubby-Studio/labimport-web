@@ -35,6 +35,7 @@
   "end_h": "検査結果をAppleのヘルスケアに",
   "ui": {
     "lab": "サンプル検査所",
+    "person": "見本 花子",
     "collected": "採取日",
     "test": "検査項目",
     "result": "結果",
@@ -48,8 +49,7 @@
     "in_range": "範囲内",
     "sleep": "睡眠",
     "weight": "体重",
-    "pressure": "血圧",
-    "cover": "検査結果を\nヘルスケアに"
+    "pressure": "血圧"
   },
   "guide_slug": "iphone-health-ketsueki-kensa-tsuika",
   "guide": {

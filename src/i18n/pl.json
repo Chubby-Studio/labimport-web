@@ -35,6 +35,7 @@
   "end_h": "Trzymaj wyniki badań w aplikacji Zdrowie",
   "ui": {
     "lab": "Laboratorium Przykład",
+    "person": "Maria Przykładowa",
     "collected": "Pobrano",
     "test": "Badanie",
     "result": "Wynik",
@@ -48,8 +49,7 @@
     "in_range": "W zakresie",
     "sleep": "Sen",
     "weight": "Waga",
-    "pressure": "Ciśnienie krwi",
-    "cover": "Wyniki badań\nw Zdrowiu"
+    "pressure": "Ciśnienie krwi"
   },
   "guide_slug": "jak-dodac-wyniki-badan-krwi-do-aplikacji-zdrowie",
   "guide": {

@@ -35,6 +35,7 @@
   "end_h": "Pidä tuloksesi Applen Terveydessä",
   "ui": {
     "lab": "Esimerkkilaboratorio",
+    "person": "Maria Esimerkki",
     "collected": "Näytteenotto",
     "test": "Tutkimus",
     "result": "Tulos",
@@ -48,8 +49,7 @@
     "in_range": "Viitevälillä",
     "sleep": "Uni",
     "weight": "Paino",
-    "pressure": "Verenpaine",
-    "cover": "Labratulokset\nTerveyteen"
+    "pressure": "Verenpaine"
   },
   "guide_slug": "lisaa-laboratoriotulokset-terveys-appiin-iphone",
   "guide": {

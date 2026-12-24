@@ -35,6 +35,7 @@
   "end_h": "Ha dina provsvar i Apple Hälsa",
   "ui": {
     "lab": "Exempellabbet",
+    "person": "Maria Exempel",
     "collected": "Provtagning",
     "test": "Analys",
     "result": "Resultat",
@@ -48,8 +49,7 @@
     "in_range": "Inom intervallet",
     "sleep": "Sömn",
     "weight": "Vikt",
-    "pressure": "Blodtryck",
-    "cover": "Dina provsvar\ni Apple Hälsa"
+    "pressure": "Blodtryck"
   },
   "guide_slug": "lagg-till-provsvar-i-halsa-iphone",
   "guide": {

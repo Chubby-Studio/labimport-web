@@ -35,6 +35,7 @@
   "end_h": "Keep your lab results in Apple Health",
   "ui": {
     "lab": "Example Lab",
+    "person": "Maria Sample",
     "collected": "Collected",
     "test": "Test",
     "result": "Result",
@@ -48,8 +49,7 @@
     "in_range": "In range",
     "sleep": "Sleep",
     "weight": "Weight",
-    "pressure": "Blood pressure",
-    "cover": "Lab report\nto Apple Health"
+    "pressure": "Blood pressure"
   },
   "guide_slug": "add-lab-results-to-apple-health",
   "guide": {

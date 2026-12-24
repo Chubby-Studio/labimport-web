@@ -3,7 +3,7 @@
 ---
 <canvas class="horizon" aria-hidden="true"></canvas>
 <script>
-  // The points of the app, as DotWave.metal of LabImport draws them. They also wave in its first screen, in Cover.astro.
+  // The points of the app, as DotWave.metal of LabImport draws them.
   import { whileSeen } from "../lib/motion";
 
   const SHADES = 10;
@@ -35,9 +35,8 @@
     const ratio = Math.min(devicePixelRatio, 2);
     const [w, h] = [Math.round(width * ratio), Math.round(height * ratio)];
     if (canvas.width !== w || canvas.height !== h) Object.assign(canvas, { width: w, height: h });
-    const inApp = canvas.classList.contains("dots");
     // From the points of the app to the pixels of the page.
-    const unit = inApp ? width / 402 : 11 / 9;
+    const unit = 11 / 9;
     context.setTransform(ratio * unit, 0, 0, ratio * unit, 0, 0);
     const [across, down] = [width / unit, height / unit];
     context.clearRect(0, 0, across, down);
@@ -56,10 +55,8 @@
     }
     for (let row = 0; row * 9 < down + 9; row++) {
       for (let x = Math.sin(row * 0.35) * 3, y = row * 9; x < across; x += 9) {
-        // In the app they fade at the top and at the foot, and here they only show on the blue ring of the gradient in style.css.
-        const shown = inApp
-          ? Math.min(y / down < 0.6 ? (y / down - 0.2) / 0.4 : (1 - y / down) / 0.4, 1)
-          : 1 - Math.abs(Math.hypot((x - across / 2) / (across * reach), (y - down * sink) / (down * rise)) - 0.74) / 0.24;
+        // The same ellipse as the gradient in style.css: the dots only show on its blue ring.
+        const shown = 1 - Math.abs(Math.hypot((x - across / 2) / (across * reach), (y - down * sink) / (down * rise)) - 0.74) / 0.24;
         if (shown <= 0) continue;
         const lift = time === undefined ? 0 : swell(x, y, time);
         let [px, py] = [x, y - lift * 6];
@@ -83,7 +80,7 @@
   }
 
   const observer = new ResizeObserver((entries) => entries.forEach(({ target }) => draw(target as HTMLCanvasElement)));
-  document.querySelectorAll<HTMLCanvasElement>("canvas.horizon, canvas.dots").forEach((canvas) => {
+  document.querySelectorAll<HTMLCanvasElement>("canvas.horizon").forEach((canvas) => {
     observer.observe(canvas);
     whileSeen(canvas, (now) => draw(canvas, now / 1000));
   });

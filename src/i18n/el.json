@@ -35,6 +35,7 @@
   "end_h": "Κρατήστε τις εξετάσεις σας στην Υγεία της Apple",
   "ui": {
     "lab": "Εργαστήριο Παράδειγμα",
+    "person": "Μαρία Παράδειγμα",
     "collected": "Λήψη",
     "test": "Εξέταση",
     "result": "Τιμή",
@@ -48,8 +49,7 @@
     "in_range": "Εντός εύρους",
     "sleep": "Ύπνος",
     "weight": "Βάρος",
-    "pressure": "Αρτηριακή πίεση",
-    "cover": "Οι εξετάσεις σας\nστην Υγεία"
+    "pressure": "Αρτηριακή πίεση"
   },
   "guide_slug": "prosthiki-exetaseon-aimatos-stin-ygeia-iphone",
   "guide": {

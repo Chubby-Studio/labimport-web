@@ -35,6 +35,7 @@
   "end_h": "Hav dine prøvesvar i Apple Sundhed",
   "ui": {
     "lab": "Eksempellaboratoriet",
+    "person": "Maria Eksempel",
     "collected": "Prøvetagning",
     "test": "Analyse",
     "result": "Resultat",
@@ -48,8 +49,7 @@
     "in_range": "Inden for intervallet",
     "sleep": "Søvn",
     "weight": "Vægt",
-    "pressure": "Blodtryk",
-    "cover": "Dit prøvesvar\ni Apple Sundhed"
+    "pressure": "Blodtryk"
   },
   "guide_slug": "foj-blodprovesvar-til-sundhed-iphone",
   "guide": {

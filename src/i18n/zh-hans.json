@@ -35,6 +35,7 @@
   "end_h": "把化验结果保存在 Apple“健康”中",
   "ui": {
     "lab": "示例检验所",
+    "person": "李示例",
     "collected": "采集日期",
     "test": "项目",
     "result": "结果",
@@ -48,8 +49,7 @@
     "in_range": "在范围内",
     "sleep": "睡眠",
     "weight": "体重",
-    "pressure": "血压",
-    "cover": "化验结果\n添加到“健康”"
+    "pressure": "血压"
   },
   "guide_slug": "ba-huayandan-tianjia-dao-iphone-jiankang",
   "guide": {

@@ -35,6 +35,7 @@
   "end_h": "Gorde zure analisiak Appleren Salud aplikazioan",
   "ui": {
     "lab": "Adibide Laborategia",
+    "person": "Maria Adibide",
     "collected": "Erauzketa",
     "test": "Proba",
     "result": "Emaitza",
@@ -48,8 +49,7 @@
     "in_range": "Tartearen barruan",
     "sleep": "Loa",
     "weight": "Pisua",
-    "pressure": "Odol-presioa",
-    "cover": "Zure analisia\nAppleren Saluden"
+    "pressure": "Odol-presioa"
   },
   "guide_slug": "gehitu-odol-analisia-iphoneko-salud-aplikaziora",
   "guide": {

@@ -35,6 +35,7 @@
   "end_h": "Ha prøvesvarene dine i Apple Helse",
   "ui": {
     "lab": "Eksempellaboratoriet",
+    "person": "Maria Eksempel",
     "collected": "Prøvetaking",
     "test": "Analyse",
     "result": "Resultat",
@@ -48,8 +49,7 @@
     "in_range": "Innenfor området",
     "sleep": "Søvn",
     "weight": "Vekt",
-    "pressure": "Blodtrykk",
-    "cover": "Prøvesvaret ditt\ni Apple Helse"
+    "pressure": "Blodtrykk"
   },
   "guide_slug": "legg-til-blodprovesvar-i-helse-iphone",
   "guide": {

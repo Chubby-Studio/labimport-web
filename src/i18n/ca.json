@@ -35,6 +35,7 @@
   "end_h": "Desa les teves anàlisis a Apple Salut",
   "ui": {
     "lab": "Laboratori Exemple",
+    "person": "Maria Exemple",
     "collected": "Extracció",
     "test": "Prova",
     "result": "Resultat",
@@ -48,8 +49,7 @@
     "in_range": "Dins del rang",
     "sleep": "Son",
     "weight": "Pes",
-    "pressure": "Pressió arterial",
-    "cover": "La teva anàlisi\na Apple Salut"
+    "pressure": "Pressió arterial"
   },
   "guide_slug": "afegir-analisi-de-sang-a-salut-iphone",
   "guide": {

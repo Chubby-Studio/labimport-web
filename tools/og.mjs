@@ -25,9 +25,9 @@ const style = `
   .og-name { display: flex; align-items: center; gap: 22px; color: #ffffff; font-size: 36px; font-weight: 600; }
   .og-name img { width: 88px; height: 88px; }
   .stage { position: static; margin: 0; }
-  .stage > .result { display: none; }
+  .stage .result { display: none; }
   .stage .device { left: 672px; top: 56px; width: 344px; margin: 0; }
-  .stage > .paper { left: 850px; top: 96px; width: 432px; height: 620px; margin: 0; rotate: 8deg; scale: 1; }
+  .stage .paper { left: 850px; top: 96px; width: 432px; height: 620px; margin: 0; rotate: 8deg; scale: 1; }
 `;
 
 const browser = await chromium.launch();
