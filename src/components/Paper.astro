@@ -1,7 +1,7 @@
 ---
 // A fictitious lab report on paper, with one line picked out as the app does when it reads it.
 import { texts } from "../lib/i18n";
-import { row, sampleDate, type TestID } from "../lib/sample";
+import { PERSON, row, sampleDate, type TestID } from "../lib/sample";
 
 const { code, rows = 8 } = Astro.props as { code: string; rows?: number };
 const { ui } = texts(code);
@@ -9,7 +9,7 @@ const ids = ["glucose", "creatinine", "sodium", "potassium", "calcium", "ferriti
 ---
 <div class="paper">
   <div class="paper-head"><span class="wide">{ui.lab}</span><span>{ui.collected} {sampleDate(code)}</span></div>
-  <div class="paper-who">{ui.person}</div>
+  <div class="paper-who">{PERSON}</div>
   <div class="line head"><span>{ui.test}</span><span>{ui.result}</span><span>{ui.unit}</span><span>{ui.range}</span></div>
   <div class="paper-section">{ui.section}</div>
   {ids.map((id) => row(code, id)).map((r) => (

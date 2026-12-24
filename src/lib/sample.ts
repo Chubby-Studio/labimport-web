@@ -3,6 +3,9 @@
 import names from "./analytes.json";
 import { language } from "./i18n";
 
+// The name that Apple gives to its invented people.
+export const PERSON = "John Appleseed";
+
 export type TestID = "glucose" | "creatinine" | "sodium" | "potassium" | "calcium" | "ferritin" | "tsh" | "vitamin_d";
 
 interface Measure {
@@ -70,6 +73,6 @@ export function row(code: string, id: TestID): Row {
   };
 }
 
-export function sampleDate(code: string): string {
-  return new Intl.DateTimeFormat(language(code).hreflang, { dateStyle: "medium", timeZone: "UTC" }).format(new Date(Date.UTC(2026, 3, 3)));
+export function sampleDate(code: string, year = 2026, month = 3, day = 3): string {
+  return new Intl.DateTimeFormat(language(code).hreflang, { dateStyle: "medium", timeZone: "UTC" }).format(new Date(Date.UTC(year, month, day)));
 }

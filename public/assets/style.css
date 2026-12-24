@@ -73,13 +73,52 @@ a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0
 .stage .device { width: 23.25rem; margin-left: -11.625rem; }
 .stage .paper { top: 6rem; width: 27rem; height: 36rem; margin-left: -34rem; padding: 1.75rem 1.4rem; font-size: 0.875rem; rotate: -7deg; }
 .stage .paper-head .wide { font-size: 1.25rem; }
-.stage .line { padding-block: 0.6rem; }
-.stage .result { width: 17.6rem; background: #ffffff; backdrop-filter: none; box-shadow: 0 22px 50px rgb(3 16 52 / 0.36); }
-.stage .result .scale { width: 4rem; }
-.stage .result:nth-of-type(2) { top: 4.6rem; margin-left: 12.9rem; rotate: 4deg; }
-.stage .result:nth-of-type(3) { top: 12.25rem; margin-left: 16.4rem; rotate: -3deg; }
-.stage .result:nth-of-type(4) { top: 19.9rem; margin-left: 13.4rem; rotate: 3deg; }
-@media (max-width: 71.99rem) { .stage .result { display: none; } .stage .paper { margin-left: -29rem; } }
+.stage > .paper .line { padding-block: 0.6rem; }
+.stage > .result { width: 17.6rem; background: #ffffff; backdrop-filter: none; box-shadow: 0 22px 50px rgb(3 16 52 / 0.36); }
+.stage > .result .scale { width: 4rem; }
+.stage > .result:nth-of-type(3) { top: 4.6rem; margin-left: 12.9rem; rotate: 4deg; }
+.stage > .result:nth-of-type(4) { top: 12.25rem; margin-left: 16.4rem; rotate: -3deg; }
+.stage > .result:nth-of-type(5) { top: 19.9rem; margin-left: 13.4rem; rotate: 3deg; }
+/* The pieces of the header float, as those of the first screen of the app do. */
+@keyframes bob { from { translate: 0 -0.375rem; } to { translate: 0 0.375rem; } }
+@keyframes drift { from { transform: translateX(-0.1875rem) rotate(-0.8deg); } to { transform: translateX(0.1875rem) rotate(0.8deg); } }
+@media (prefers-reduced-motion: no-preference) {
+  .stage > .result, .stage > .paper, .chip > .result { --period: 5.2s; animation: bob calc(var(--period) / 2) ease-in-out infinite alternate, drift calc(var(--period) * 0.72) ease-in-out infinite alternate; }
+  .stage > .paper { --period: 8.3s; }
+  .stage > .result:nth-of-type(4), .chip:nth-of-type(even) > .result { --period: 6.7s; }
+  .stage > .result:nth-of-type(5) { --period: 5.9s; }
+}
+/* The first screen of the app, drawn in the points of an iPhone that is 402 wide. */
+.cover { aspect-ratio: 900 / 1855; }
+.cover > img { position: absolute; inset: 0; width: 100%; height: auto; }
+.cover-screen { --pt: calc(100cqw / 402); position: absolute; inset: 1.7% 4.2%; container-type: inline-size; overflow: hidden; border-radius: 16% / 7.4%; color: #ffffff; }
+.cover-screen > .dots { position: absolute; inset: 0; width: 100%; height: 100%; background: linear-gradient(#000000 20%, #0b2152 50%, #1f57b4 86%, #336fcc); }
+.cover-bar { position: relative; display: flex; justify-content: space-between; align-items: center; height: calc(var(--pt) * 62); padding: calc(var(--pt) * 6) calc(var(--pt) * 34) 0 calc(var(--pt) * 52); font: 600 calc(var(--pt) * 17) -apple-system, BlinkMacSystemFont, "Roboto Flex", system-ui, sans-serif; }
+.cover-bar svg { width: calc(var(--pt) * 78); fill: currentColor; }
+.cover-title { position: relative; margin: calc(var(--pt) * 14) calc(var(--pt) * 20) calc(var(--pt) * 26); font-size: calc(var(--pt) * 32); line-height: 1.2; white-space: pre-line; }
+/* The page is 360 wide in the app and is then scaled to the screen. */
+.cover-page { --u: calc(var(--pt) * 0.93); position: relative; width: calc(var(--u) * 360); height: calc(var(--u) * 509); margin-inline: auto; border-radius: calc(var(--u) * 12); background: #ffffff; color: #0a0b0f; box-shadow: calc(var(--u) * 5) calc(var(--u) * 5) 0 -0.5px #e6ecf5, calc(var(--u) * 5) calc(var(--u) * 5) 0 0 #c3cede, calc(var(--u) * 10) calc(var(--u) * 10) 0 -0.5px #e6ecf5, calc(var(--u) * 10) calc(var(--u) * 10) 0 0 #c3cede, 0 calc(var(--u) * 16) calc(var(--u) * 40) rgb(0 0 0 / 0.3); font-size: calc(var(--u) * 12); line-height: 1.35; }
+.cover-head { display: flex; justify-content: space-between; align-items: baseline; height: calc(var(--u) * 44); padding: calc(var(--u) * 22) calc(var(--u) * 26) 0; white-space: nowrap; }
+.cover-head .wide { font-size: calc(var(--u) * 14); }
+.cover-who { height: calc(var(--u) * 40); padding-inline: calc(var(--u) * 26); }
+.cover-line { position: absolute; left: calc(var(--u) * 18); right: calc(var(--u) * 18); top: calc(var(--u) * (129 + 36 * var(--line))); display: grid; grid-template-columns: minmax(0, 1fr) calc(var(--u) * 58) calc(var(--u) * 50) calc(var(--u) * 74); gap: calc(var(--u) * 8); align-items: center; height: calc(var(--u) * 36); padding-inline: calc(var(--u) * 8); white-space: nowrap; }
+.cover-line > span { overflow: hidden; text-overflow: ellipsis; }
+.cover-line.labels { top: calc(var(--u) * 84); color: #62656e; box-shadow: 0 1px 0 #c3cede; }
+.cover-mark { position: absolute; left: calc(var(--u) * 18); right: calc(var(--u) * 18); top: calc(var(--u) * 129); height: calc(var(--u) * 36); background: #eaf2fe; translate: 0 calc(var(--u) * 36 * var(--line)); transition: translate 0.55s cubic-bezier(0.3, 1.25, 0.5, 1); }
+/* Out of its line a result is at its place over the page. Back in it, it is small and gone. */
+.chip { position: absolute; left: 0; top: 0; width: calc(var(--u) * 224); opacity: 0; translate: calc(var(--u) * 68) calc(var(--u) * (117 + 36 * var(--line))); scale: 0.6; transition: translate 0.55s cubic-bezier(0.3, 1.3, 0.5, 1), scale 0.55s cubic-bezier(0.3, 1.3, 0.5, 1), rotate 0.55s, opacity 0.28s; }
+.chip.above { opacity: 1; translate: calc(var(--u) * 164) calc(var(--u) * 40); scale: 1; rotate: 4deg; }
+.chip.below { opacity: 1; translate: calc(var(--u) * -28) calc(var(--u) * 214); scale: 1; rotate: -5deg; }
+.stage .chip .result { position: static; width: 100%; height: calc(var(--u) * 60); margin: 0; padding: calc(var(--u) * 10); gap: calc(var(--u) * 12); rotate: none; border-radius: calc(var(--u) * 12); background: #f4f4f4; box-shadow: 0 calc(var(--u) * 8) calc(var(--u) * 24) rgb(0 0 0 / 0.2); line-height: 1.25; }
+.chip .tag { width: calc(var(--u) * 40); height: calc(var(--u) * 40); border-radius: calc(var(--u) * 9); font-size: calc(var(--u) * 13); }
+.chip .result-name { overflow: hidden; font-size: calc(var(--u) * 13); white-space: nowrap; text-overflow: ellipsis; }
+.chip .result-text > span:last-child { white-space: nowrap; }
+.chip .figure { font-size: calc(var(--u) * 19); }
+.chip .result small { font-size: calc(var(--u) * 11); }
+.stage .chip .scale { width: calc(var(--u) * 44); }
+.chip .scale i { width: 1px; }
+.chip .scale b { width: 3px; margin-left: -1.5px; box-shadow: 0 0 0 1px #f4f4f4; }
+@media (max-width: 71.99rem) { .stage > .result { display: none; } .stage .paper { margin-left: -29rem; } }
 @media (max-width: 47.99rem) {
   .stage { height: 30rem; margin-top: 3.25rem; }
   .stage .device { width: 18.25rem; margin-left: -9.125rem; }
@@ -117,6 +156,71 @@ main > section { padding-top: clamp(5rem, 10vw, 8.5rem); }
 .duo { margin: 0; max-width: 30em; font-size: clamp(1.625rem, 3.3vw, 2.5rem); line-height: 1.22; }
 .duo span, .duo a { color: var(--quiet); }
 
+/* From the report of the hospital to Health, with the app on the seam. */
+.after { margin: 1.25rem 0 0; max-width: 40rem; font-size: 1.1875rem; }
+.gap { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr); margin-top: clamp(2rem, 4vw, 3.25rem); border-radius: 20px; color: #0a0b0f; }
+.gap-before { position: relative; overflow: hidden; background: #d9dee2; }
+.gap-after { background: radial-gradient(ellipse 130% 85% at 50% 118%, #ffffff 0 26%, #cfe3fa 40%, #7db4f2 54%, #1f5fdc 72%, #0d2f78 100%); }
+.print { padding: 1rem; background: #ffffff; color: #33383d; box-shadow: 0 0 0 1px rgb(20 40 60 / 0.1), 7px 7px 0 -1px #f7f8f8, 7px 7px 0 0 #bcc3c8, 0 18px 40px rgb(20 40 60 / 0.2); font: 0.6875rem/1.3 Arial, Helvetica, "Liberation Sans", sans-serif; rotate: -1.1deg; }
+.print-head { display: flex; justify-content: space-between; align-items: center; height: 1.75rem; padding-inline: 0.5rem; background: linear-gradient(90deg, #00857c 0 72%, #a4c639 72%); color: #ffffff; font-size: 0.8125rem; font-weight: 700; }
+.print-head span:first-child::before { content: "\271A"; margin-inline-end: 0.4rem; }
+.print-who { position: relative; display: grid; align-content: center; height: 4.25rem; margin-bottom: 0.6rem; padding: 0.3rem 0.5rem; background: #f3f0d9; border: 1px solid #d8d2a4; border-top: 0; }
+.print-who b { font-size: 0.75rem; }
+.barcode { position: absolute; right: 0.5rem; top: 0.9rem; width: 6.5rem; height: 2.2rem; background: repeating-linear-gradient(90deg, #33383d 0 1px, transparent 1px 3px, #33383d 3px 5px, transparent 5px 6px, #33383d 6px 7px, transparent 7px 11px); }
+.print-line { display: grid; grid-template-columns: 1.55fr 1.1fr 0.9fr 1.3fr; align-items: center; height: 1.75rem; border-bottom: 1px solid #cfe3df; }
+.print-line:nth-child(even) { background: #e6f3ee; }
+.print-line span { min-width: 0; padding-inline: 0.4rem; overflow-wrap: anywhere; line-height: 1.05; }
+.print-line span:nth-child(2) { color: #00695f; font-weight: 700; }
+.print-line.print-names { background: #7fbcb4; color: #ffffff; font-weight: 700; }
+.print-line.print-names span { color: inherit; }
+.print-end { display: flex; justify-content: space-between; padding: 0.7rem 0.4rem 0; color: #8b9298; font-size: 0.5625rem; }
+/* The rest of the reports, still waiting in the downloads. */
+.files { position: absolute; display: grid; gap: 0.35rem; }
+.files div { display: flex; align-items: center; gap: 0.5rem; padding: 0.4rem 0.75rem 0.4rem 0.4rem; border-radius: 9px; background: #ffffff; color: #33383d; box-shadow: 0 0 0 1px rgb(20 40 60 / 0.08), 0 8px 20px rgb(20 40 60 / 0.2); font-size: 0.75rem; line-height: 1.3; }
+.files b { padding: 0.3rem 0.25rem; border-radius: 5px; background: #d63b30; color: #ffffff; font-size: 0.5625rem; letter-spacing: 0.02em; }
+.gap-app { position: absolute; z-index: 2; left: 50%; top: 50%; width: 6.5rem; height: auto; translate: -50% -50%; filter: drop-shadow(0 12px 26px rgb(3 16 52 / 0.4)); }
+.gap-lines { position: absolute; z-index: 1; left: 50%; top: 0; width: 18rem; height: 34rem; margin-left: -9rem; fill: none; stroke-width: 0.1; }
+.gap-lines g:first-child { stroke: #74808a; stroke-dasharray: 0.35 0.3; }
+.gap-lines g:last-child { stroke: #ffffff; }
+/* The list of results in Health, redrawn. */
+.health { position: relative; z-index: 2; width: 21rem; max-width: 100%; height: 40rem; padding: 0 0.9rem; border: 0.5rem solid #0b0c10; border-radius: 3.1rem; background: linear-gradient(#93c8fa, #f2f2f7 15rem); box-shadow: 0 0 0 1.5px #6d7f9f, 0 24px 60px rgb(3 16 52 / 0.45); font-family: -apple-system, BlinkMacSystemFont, "Roboto Flex", system-ui, sans-serif; line-height: 1.2; }
+.health-bar { display: flex; justify-content: space-between; align-items: center; height: 2.9rem; padding-inline: 1.1rem 0.8rem; font-size: 0.875rem; font-weight: 600; }
+.health-bar::before { content: ""; position: absolute; left: 50%; top: 0.6rem; width: 5.4rem; height: 1.6rem; translate: -50%; border-radius: 1rem; background: #0b0c10; }
+.health-bar svg { width: 2.9rem; }
+.health-title { height: 2.6rem; font-size: 1.75rem; font-weight: 700; letter-spacing: -0.01em; }
+.health-date { height: 1.5rem; padding-inline-start: 0.9rem; font-size: 1.0625rem; font-weight: 600; }
+.health-kind { height: 1.7rem; overflow: hidden; padding-inline-start: 0.9rem; font-size: 0.875rem; font-weight: 500; white-space: nowrap; text-overflow: ellipsis; }
+.health-card { display: grid; align-content: center; gap: 0.35rem; height: 4.95rem; margin-bottom: 0.5rem; padding-inline: 0.9rem; border-radius: 1.25rem; background: #ffffff; }
+.health-name { display: flex; align-items: center; gap: 0.35rem; color: #0a84ff; font-size: 0.875rem; font-weight: 600; }
+.health-name > span { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.health-name svg { flex: none; width: 0.9rem; fill: currentColor; }
+.health-name .chevron { width: 0.4rem; fill: none; stroke: #c4c4c8; stroke-width: 2; }
+.health-value { display: flex; justify-content: space-between; align-items: flex-end; gap: 0.75rem; color: #8a8a8e; font-size: 0.8125rem; font-weight: 600; white-space: nowrap; }
+.health-value b { color: #000000; font-size: 1.5rem; font-weight: 600; line-height: 1; }
+.health-range { position: relative; display: grid; grid-template-columns: 1fr 3fr 1fr; gap: 0.3rem 0.12rem; width: 6.6rem; padding-bottom: 0.2rem; }
+.health-range small { grid-column: 1 / -1; color: #000000; font-size: 0.5625rem; font-weight: 500; text-align: center; text-transform: uppercase; }
+.health-range i { height: 0.42rem; border-radius: 0.2rem; background: #e5e5ea; }
+.health-range i:nth-of-type(2) { background: #00c0e8; }
+.health-range u { position: absolute; bottom: 0.13rem; width: 0.56rem; height: 0.56rem; margin-left: -0.28rem; border: 0.13rem solid #ffffff; border-radius: 50%; background: #000000; }
+@media (max-width: 24rem) { .health { padding-inline: 0.6rem; } .health-card { padding-inline: 0.7rem; } .health-range { width: 4.9rem; } .health-range small { font-size: 0.5rem; } }
+@media (min-width: 66rem) {
+  .gap { grid-template: 34rem / 1fr 1fr; }
+  .gap-after { padding: 2.5rem 0 0 8.6rem; }
+  .print { position: absolute; z-index: 2; left: 2.25rem; top: 4.35rem; width: 25.5rem; height: 25rem; }
+  .files { z-index: 3; left: 1rem; bottom: 0.9rem; }
+}
+@media (max-width: 65.99rem) {
+  .gap-lines { display: none; }
+  .gap-before { height: 25rem; padding: 1.5rem 1rem 0; }
+  .gap-after { height: 38rem; padding: 4.75rem 1rem 0; }
+  .gap-app { top: 25rem; }
+  .files { right: 0.75rem; bottom: 4.25rem; }
+  .health { margin-inline: auto; }
+  .files div:last-child { display: none; }
+  /* The report keeps its width and the edge cuts it. */
+  .print { width: 25.5rem; margin-inline: max(0rem, (100% - 25.5rem) / 2); }
+}
+
 .panels { display: grid; gap: 1.25rem; margin-top: clamp(2rem, 4vw, 3.25rem); }
 .panel { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; align-items: center; border-radius: 20px; padding: clamp(1.75rem, 4vw, 3.25rem) clamp(1.4rem, 4vw, 3.25rem) 0; }
 .panel > .horizon { z-index: -1; }
@@ -153,6 +257,7 @@ main > section { padding-top: clamp(5rem, 10vw, 8.5rem); }
 .private h2 { color: #ffffff; }
 .private .duo span { color: #9aa3b8; }
 .private a { color: #ffffff; }
+.private .panel-text p { font-size: 1.0625rem; }
 .panel.private .device { margin: 2.5rem 0 -5rem; }
 @media (prefers-color-scheme: dark) { .private { background: #14161c; } }
 @media (min-width: 60rem) {
@@ -160,6 +265,27 @@ main > section { padding-top: clamp(5rem, 10vw, 8.5rem); }
   .panel.private { padding-bottom: 0; }
   .panel.private .device { width: 100%; margin: 0 0 -7rem; }
   .private .duo { font-size: 2.25rem; }
+}
+
+/* What Health holds, with the lab results as one more card. */
+.gain { background: radial-gradient(ellipse 120% 95% at 82% 112%, #ffffff 0 20%, #cfe3fa 42%, #eaf2fe 75%); color: #3a3d46; }
+.gain h2 { color: #0a0b0f; }
+.together { position: relative; width: min(100%, 25rem); margin-block: 2.25rem clamp(1.75rem, 4vw, 3.25rem); color: #0a0b0f; font-family: -apple-system, BlinkMacSystemFont, "Roboto Flex", system-ui, sans-serif; line-height: 1.2; }
+.together .health-card { box-shadow: 0 10px 28px rgb(3 16 52 / 0.1); }
+.sleep { color: #1fa99e; }
+.weight { color: #a24fd6; }
+.pressure { color: #f0384f; }
+.together .labs { height: auto; margin: 0.9rem -1rem 0; padding: 1.1rem 1.25rem; gap: 0.7rem; box-shadow: 0 0 0 2px #0a84ff, 0 22px 50px rgb(3 16 52 / 0.2); }
+.labs .health-name { font-size: 1rem; }
+.places { display: grid; }
+.places > div { display: flex; justify-content: space-between; gap: 1rem; padding-block: 0.6rem; border-top: 1px solid #e9e9ee; font-size: 0.9375rem; font-weight: 500; }
+.places > div:last-child { padding-bottom: 0; }
+.places span:last-child { color: #8a8a8e; white-space: nowrap; }
+@media (min-width: 60rem) {
+  .panel.gain { display: grid; grid-template-columns: 6fr 5fr; gap: 4rem; align-items: center; justify-items: center; }
+  .gain .duo { font-size: 2.25rem; }
+  .gain .panel-text { align-self: center; padding-bottom: 3.25rem; }
+  .together { margin-top: 0; }
 }
 
 /* What is free and what is paid, side by side. */
@@ -170,6 +296,8 @@ main > section { padding-top: clamp(5rem, 10vw, 8.5rem); }
 .prices p { margin: 1rem 0 0; max-width: 28rem; }
 .prices .amount { margin-top: 0.4rem; color: #0a0b0f; font-size: clamp(2.125rem, 4.6vw, 3.5rem); line-height: 1.15; }
 .prices > div + div .amount { color: #ffffff; }
+.amount small { display: inline-block; font-size: 1.1875rem; font-stretch: 100%; letter-spacing: 0; }
+.prices .offer { width: fit-content; margin-block: -0.2rem 0.7rem; padding: 0.2rem 0.75rem; border-radius: 99px; background: #ffffff; color: #1f5fdc; font-size: 0.9375rem; font-weight: 600; }
 @media (max-width: 22rem) { .prices .amount { font-size: 1.875rem; } }
 @media (prefers-color-scheme: dark) { .prices > div:first-child { background: #dfe6f2; } }
 @media (min-width: 48rem) { .prices { grid-template-columns: 1fr 1fr; } }

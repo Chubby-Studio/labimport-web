@@ -1,0 +1,26 @@
+---
+// The lab results as one more line of what Health already holds. The icons are our own.
+import { language, texts } from "../lib/i18n";
+import { sampleDate } from "../lib/sample";
+
+const { code } = Astro.props as { code: string };
+const { ui } = texts(code);
+const kilos = new Intl.NumberFormat(language(code).hreflang, { minimumFractionDigits: 1 }).format(74.5);
+const rows = [
+  { kind: "sleep", name: ui.sleep, value: "7:20", unit: "h", icon: "M1 3h1.600v5H7V5h5a3 3 0 0 1 3 3v5h-1.600v-2H2.600v2H1zM4.300 4.200a1.500 1.500 0 1 1 0 3 1.500 1.500 0 0 1 0-3z" },
+  { kind: "weight", name: ui.weight, value: kilos, unit: "kg", icon: "M4 1h8a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3zm4 2.500a5 5 0 0 0-4.200 2.300L6 8a2.500 2.500 0 0 1 4 0l2.200-2.200A5 5 0 0 0 8 3.500z" },
+  { kind: "pressure", name: ui.pressure, value: "118/76", unit: "mmHg", icon: "M8 14.500S1 10.500 1 5.700A3.700 3.700 0 0 1 8 4a3.700 3.700 0 0 1 7 1.700c0 4.800-7 8.800-7 8.800z" },
+];
+---
+<div class="together" aria-hidden="true">
+  {rows.map((r) => (
+    <div class="health-card">
+      <div class:list={["health-name", r.kind]}><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d={r.icon} /></svg><span>{r.name}</span><svg class="chevron" viewBox="0 0 8 14"><path d="m1 1 6 6-6 6" /></svg></div>
+      <div class="health-value"><span><b>{r.value}</b> {r.unit}</span></div>
+    </div>
+  ))}
+  <div class="health-card labs">
+    <div class="health-name"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1 1h6v1.500h-.600V12a2.400 2.400 0 0 1-4.800 0V2.500H1zM3 4v2.500h2V4zM9 1h6v1.500h-.600V12a2.400 2.400 0 0 1-4.800 0V2.500H9zM11 4v5h2V4z" /></svg><span>{ui.labs}</span><svg class="chevron" viewBox="0 0 8 14"><path d="m1 1 6 6-6 6" /></svg></div>
+    <div class="places">{([["hospital", 2026, 3, 3], ["clinic", 2025, 8, 18], ["lab", 2022, 10, 7]] as const).map(([place, ...date]) => <div><span>{ui[place]}</span><span>{sampleDate(code, ...date)}</span></div>)}</div>
+  </div>
+</div>
