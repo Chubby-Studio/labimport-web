@@ -109,7 +109,7 @@
       {
         "h": "Jakie dokumenty odczytuje?",
         "p": [
-          "Pliki PDF z laboratorium, szpitala lub przychodni, w dowolnym z 27 języków tej strony. Mogą być cyfrowe lub zeskanowane. Jeśli masz wyniki tylko na papierze, najpierw zeskanuj je do PDF w aplikacji Pliki."
+          "Pliki PDF z laboratorium, szpitala lub przychodni, w dowolnym z 27 języków tej strony. Mogą być cyfrowe lub zeskanowane. Jeśli masz wyniki tylko na papierze, zeskanuj je aparatem w aplikacji Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Czy wyjaśnia moje wyniki?",
         "p": [
-          "Nie. Lab Import tylko dodaje wyniki do aplikacji Zdrowie. O ich znaczenie zapytaj lekarza."
+          "Lab Import wyjaśnia, co mierzy każde badanie, które rozpozna. Nie interpretuje Twoich wyników: o ich znaczenie zapytaj lekarza."
         ]
       }
     ]

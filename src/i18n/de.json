@@ -109,7 +109,7 @@
       {
         "h": "Welche Befunde kann es lesen?",
         "p": [
-          "PDFs von Laboren, Krankenhäusern und Praxen in jeder der 27 Sprachen dieser Website. Sie können digital oder gescannt sein. Hast du den Befund nur auf Papier, scanne ihn zuerst mit der App Dateien als PDF."
+          "PDFs von Laboren, Krankenhäusern und Praxen in jeder der 27 Sprachen dieser Website. Sie können digital oder gescannt sein. Hast du den Befund nur auf Papier, scanne ihn mit der Kamera in Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Erklärt es meine Werte?",
         "p": [
-          "Nein. Lab Import fügt die Werte nur zu Health hinzu. Was sie bedeuten, weiß dein Arzt oder deine Ärztin."
+          "Lab Import erklärt, was jeder Test misst, den es erkennt. Es deutet deine Werte nicht: Was sie bedeuten, weiß dein Arzt oder deine Ärztin."
         ]
       }
     ]

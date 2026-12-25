@@ -109,7 +109,7 @@
       {
         "h": "Quali referti può leggere?",
         "p": [
-          "I PDF di un laboratorio, un ospedale o una clinica, in una qualsiasi delle 27 lingue di questo sito. Possono essere digitali o scansionati. Se hai il referto solo su carta, prima scansionalo in PDF con l’app File."
+          "I PDF di un laboratorio, un ospedale o una clinica, in una qualsiasi delle 27 lingue di questo sito. Possono essere digitali o scansionati. Se hai il referto solo su carta, scansionalo con la fotocamera da Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Spiega i miei risultati?",
         "p": [
-          "No. Lab Import si limita ad aggiungere i risultati a Salute. Per sapere che cosa significano, chiedi al tuo medico."
+          "Lab Import spiega che cosa misura ogni esame che riconosce. Non interpreta i tuoi risultati: per sapere che cosa significano, chiedi al tuo medico."
         ]
       }
     ]

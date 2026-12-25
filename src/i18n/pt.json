@@ -109,7 +109,7 @@
       {
         "h": "Que relatórios consegue ler?",
         "p": [
-          "PDF de um laboratório, hospital ou clínica, em qualquer dos 27 idiomas deste site. Podem ser digitais ou digitalizados. Se só tem o relatório em papel, digitalize-o primeiro para PDF com a app Ficheiros."
+          "PDF de um laboratório, hospital ou clínica, em qualquer dos 27 idiomas deste site. Podem ser digitais ou digitalizados. Se só tem o relatório em papel, digitalize-o com a câmara no Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Explica os meus resultados?",
         "p": [
-          "Não. O Lab Import só adiciona os resultados à app Saúde. Para saber o que significam, pergunte ao seu médico."
+          "O Lab Import explica o que mede cada análise que reconhece. Não interpreta os seus resultados: para saber o que significam, pergunte ao seu médico."
         ]
       }
     ]

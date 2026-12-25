@@ -109,7 +109,7 @@
       {
         "h": "Ce buletine poate citi?",
         "p": [
-          "PDF-uri de la un laborator, un spital sau o clinică, în oricare dintre cele 27 de limbi ale acestui site. Pot fi digitale sau scanate. Dacă ai buletinul doar pe hârtie, scanează-l mai întâi în PDF cu aplicația Fișiere."
+          "PDF-uri de la un laborator, un spital sau o clinică, în oricare dintre cele 27 de limbi ale acestui site. Pot fi digitale sau scanate. Dacă ai buletinul doar pe hârtie, scanează-l cu camera în Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Îmi explică rezultatele?",
         "p": [
-          "Nu. Lab Import doar adaugă rezultatele în Sănătate. Pentru ce înseamnă ele, întreabă-ți medicul."
+          "Lab Import explică ce măsoară fiecare analiză pe care o recunoaște. Nu îți interpretează rezultatele: pentru ce înseamnă ele, întreabă-ți medicul."
         ]
       }
     ]

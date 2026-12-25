@@ -109,7 +109,7 @@
       {
         "h": "Which reports can it read?",
         "p": [
-          "PDFs from a lab, hospital or clinic, in any of the 27 languages of this website. They can be digital or scanned. If you only have the report on paper, scan it to a PDF first with the Files app."
+          "PDFs from a lab, hospital or clinic, in any of the 27 languages of this website. They can be digital or scanned. If you only have the report on paper, scan it with the camera in Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Does it explain my results?",
         "p": [
-          "No. Lab Import only adds the results to Health. To know what they mean, ask your doctor."
+          "Lab Import explains what each test it recognises measures. It does not interpret your results: to know what they mean, ask your doctor."
         ]
       }
     ]

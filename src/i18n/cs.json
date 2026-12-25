@@ -109,7 +109,7 @@
       {
         "h": "Jaké zprávy umí přečíst?",
         "p": [
-          "PDF z laboratoře, nemocnice nebo kliniky v kterémkoli z 27 jazyků tohoto webu. Mohou být digitální i naskenované. Máte-li zprávu jen na papíře, nejdřív ji naskenujte do PDF v aplikaci Soubory."
+          "PDF z laboratoře, nemocnice nebo kliniky v kterémkoli z 27 jazyků tohoto webu. Mohou být digitální i naskenované. Máte-li zprávu jen na papíře, naskenujte ji fotoaparátem přímo v aplikaci Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Vysvětlí mi výsledky?",
         "p": [
-          "Ne. Lab Import jen přidá výsledky do Zdraví. Na jejich význam se zeptejte lékaře."
+          "Lab Import vysvětlí, co měří každý test, který rozpozná. Vaše výsledky ale nevykládá: na jejich význam se zeptejte lékaře."
         ]
       }
     ]

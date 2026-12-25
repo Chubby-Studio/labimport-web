@@ -109,7 +109,7 @@
       {
         "h": "Vilka provsvar kan den läsa?",
         "p": [
-          "PDF:er från ett labb, ett sjukhus eller en klinik, på något av webbplatsens 27 språk. De kan vara digitala eller skannade. Har du bara provsvaret på papper, skanna det först till PDF med appen Filer."
+          "PDF:er från ett labb, ett sjukhus eller en klinik, på något av webbplatsens 27 språk. De kan vara digitala eller skannade. Har du bara provsvaret på papper, skanna det med kameran i Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Förklarar den mina resultat?",
         "p": [
-          "Nej. Lab Import lägger bara till resultaten i Hälsa. Fråga din läkare vad de betyder."
+          "Lab Import förklarar vad varje prov som appen känner igen mäter. Den tolkar inte dina resultat: fråga din läkare vad de betyder."
         ]
       }
     ]

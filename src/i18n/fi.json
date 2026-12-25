@@ -109,7 +109,7 @@
       {
         "h": "Mitä raportteja se osaa lukea?",
         "p": [
-          "Laboratorion, sairaalan tai klinikan PDF:iä millä tahansa tämän sivuston 27 kielestä. Ne voivat olla digitaalisia tai skannattuja. Jos raportti on vain paperilla, skannaa se ensin PDF:ksi Tiedostot-apilla."
+          "Laboratorion, sairaalan tai klinikan PDF:iä millä tahansa tämän sivuston 27 kielestä. Ne voivat olla digitaalisia tai skannattuja. Jos raportti on vain paperilla, skannaa se kameralla Lab Importissa."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Selittääkö se tulokseni?",
         "p": [
-          "Ei. Lab Import vain lisää tulokset Terveyteen. Kysy lääkäriltäsi, mitä ne tarkoittavat."
+          "Lab Import selittää, mitä kukin sen tunnistama tutkimus mittaa. Se ei tulkitse tuloksiasi: kysy lääkäriltäsi, mitä ne tarkoittavat."
         ]
       }
     ]
