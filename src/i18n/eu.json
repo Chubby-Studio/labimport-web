@@ -109,7 +109,7 @@
       {
         "h": "Zein txosten irakur ditzake?",
         "p": [
-          "Laborategi, ospitale edo klinika bateko PDFak, webgune honetako 27 hizkuntzetako edozeinetan. Digitalak edo eskaneatuak izan daitezke. Txostena paperean bakarrik baduzu, eskaneatu lehenago PDFra Fitxategiak (Archivos) aplikazioarekin."
+          "Laborategi, ospitale edo klinika bateko PDFak, webgune honetako 27 hizkuntzetako edozeinetan. Digitalak edo eskaneatuak izan daitezke. Txostena paperean bakarrik baduzu, eskaneatu kamerarekin Lab Import aplikazioan."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Nire emaitzak azaltzen ditu?",
         "p": [
-          "Ez. Lab Importek emaitzak Salud aplikaziora gehitu besterik ez du egiten. Zer esan nahi duten jakiteko, galdetu zure medikuari."
+          "Lab Importek ezagutzen duen proba bakoitzak zer neurtzen duen azaltzen du. Ez ditu zure emaitzak interpretatzen: zer esan nahi duten jakiteko, galdetu zure medikuari."
         ]
       }
     ]

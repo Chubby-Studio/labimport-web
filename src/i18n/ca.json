@@ -109,7 +109,7 @@
       {
         "h": "Quins informes pot llegir?",
         "p": [
-          "Els PDF d’un laboratori, un hospital o una clínica, en qualsevol dels 27 idiomes d’aquest web. Poden ser digitals o escanejats. Si només tens l’informe en paper, escaneja’l abans a PDF amb l’app Fitxers."
+          "Els PDF d’un laboratori, un hospital o una clínica, en qualsevol dels 27 idiomes d’aquest web. Poden ser digitals o escanejats. Si només tens l’informe en paper, escaneja’l amb la càmera des de Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Explica els meus resultats?",
         "p": [
-          "No. Lab Import només afegeix els resultats a Salut. Per saber què volen dir, pregunta-ho al teu metge."
+          "Lab Import explica què mesura cada prova que reconeix. No interpreta els teus resultats: per saber què volen dir, pregunta-ho al teu metge."
         ]
       }
     ]

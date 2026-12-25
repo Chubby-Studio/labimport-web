@@ -109,7 +109,7 @@
       {
         "h": "Koje nalaze može čitati?",
         "p": [
-          "PDF-ove iz laboratorija, bolnice ili klinike, na bilo kojem od 27 jezika ove stranice. Mogu biti digitalni ili skenirani. Ako nalaz imate samo na papiru, najprije ga skenirajte u PDF aplikacijom Datoteke."
+          "PDF-ove iz laboratorija, bolnice ili klinike, na bilo kojem od 27 jezika ove stranice. Mogu biti digitalni ili skenirani. Ako nalaz imate samo na papiru, skenirajte ga kamerom u aplikaciji Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Objašnjava li moje rezultate?",
         "p": [
-          "Ne. Lab Import samo dodaje rezultate u Zdravlje. Što znače, pitajte svojeg liječnika."
+          "Lab Import objašnjava što mjeri svaka pretraga koju prepozna. Ne tumači vaše rezultate: što znače, pitajte svojeg liječnika."
         ]
       }
     ]

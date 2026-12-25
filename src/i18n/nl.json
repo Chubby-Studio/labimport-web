@@ -96,7 +96,7 @@
       {
         "h": "Wat de uitslagen betekenen",
         "p": [
-          "Lab Import neemt over wat er in je uitslag staat. Het legt niets uit en geeft geen medisch advies. Maak je je zorgen over een uitslag, praat dan met je arts."
+          "Lab Import neemt over wat er in je uitslag staat. Het interpreteert niets en geeft geen medisch advies. Maak je je zorgen over een uitslag, praat dan met je arts."
         ]
       }
     ]
@@ -109,7 +109,7 @@
       {
         "h": "Welke uitslagen kan het lezen?",
         "p": [
-          "Pdf’s van een lab, ziekenhuis of kliniek, in elk van de 27 talen van deze website. Ze mogen digitaal of gescand zijn. Heb je de uitslag alleen op papier, scan die dan eerst naar pdf met de app Bestanden."
+          "Pdf’s van een lab, ziekenhuis of kliniek, in elk van de 27 talen van deze website. Ze mogen digitaal of gescand zijn. Heb je de uitslag alleen op papier, scan die dan met de camera in Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Legt het mijn uitslagen uit?",
         "p": [
-          "Nee. Lab Import voegt de resultaten alleen toe aan Gezondheid. Vraag je arts wat ze betekenen."
+          "Lab Import legt uit wat elke test die het herkent meet. Het interpreteert je uitslagen niet: vraag je arts wat ze betekenen."
         ]
       }
     ]

@@ -109,7 +109,7 @@
       {
         "h": "Quels comptes rendus peut-il lire ?",
         "p": [
-          "Les PDF d’un laboratoire, d’un hôpital ou d’une clinique, dans l’une des 27 langues de ce site. Ils peuvent être numériques ou scannés. Si vous n’avez que le papier, scannez-le d’abord en PDF avec l’app Fichiers."
+          "Les PDF d’un laboratoire, d’un hôpital ou d’une clinique, dans l’une des 27 langues de ce site. Ils peuvent être numériques ou scannés. Si vous n’avez que le papier, scannez-le avec l’appareil photo dans Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Explique-t-il mes résultats ?",
         "p": [
-          "Non. Lab Import ne fait qu’ajouter les résultats à Santé. Pour savoir ce qu’ils signifient, demandez à votre médecin."
+          "Lab Import explique ce que mesure chaque analyse qu’il reconnaît. Il n’interprète pas vos résultats : pour savoir ce qu’ils signifient, demandez à votre médecin."
         ]
       }
     ]

@@ -109,7 +109,7 @@
       {
         "h": "Que informes pode ler?",
         "p": [
-          "Os PDF dun laboratorio, un hospital ou unha clínica, en calquera dos 27 idiomas desta web. Poden ser dixitais ou escaneados. Se só tes o informe en papel, escanéao antes a PDF coa app Arquivos."
+          "Os PDF dun laboratorio, un hospital ou unha clínica, en calquera dos 27 idiomas desta web. Poden ser dixitais ou escaneados. Se só tes o informe en papel, escanéao coa cámara desde Lab Import."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Explica os meus resultados?",
         "p": [
-          "Non. Lab Import só engade os resultados a Salud. Para saber que significan, pregunta ao teu médico."
+          "Lab Import explica que mide cada proba que recoñece. Non interpreta os teus resultados: para saber que significan, pregunta ao teu médico."
         ]
       }
     ]

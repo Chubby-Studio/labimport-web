@@ -109,7 +109,7 @@
       {
         "h": "Hangi raporları okuyabilir?",
         "p": [
-          "Bir laboratuvarın, hastanenin veya kliniğin PDF’lerini, bu sitenin 27 dilinden herhangi birinde. Dijital veya taranmış olabilirler. Rapor yalnızca kâğıttaysa önce Dosyalar uygulamasıyla PDF olarak tarayın."
+          "Bir laboratuvarın, hastanenin veya kliniğin PDF’lerini, bu sitenin 27 dilinden herhangi birinde. Dijital veya taranmış olabilirler. Rapor yalnızca kâğıttaysa Lab Import’ta kamerayla tarayın."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Sonuçlarımı açıklıyor mu?",
         "p": [
-          "Hayır. Lab Import sonuçları yalnızca Sağlık’a ekler. Ne anlama geldiklerini doktorunuza sorun."
+          "Lab Import, tanıdığı her testin neyi ölçtüğünü açıklar. Sonuçlarınızı yorumlamaz: ne anlama geldiklerini doktorunuza sorun."
         ]
       }
     ]

@@ -109,7 +109,7 @@
       {
         "h": "Milyen leleteket tud elolvasni?",
         "p": [
-          "Labor, kórház vagy rendelő PDF-jeit, a weboldal 27 nyelvének bármelyikén. Lehetnek digitálisak vagy szkenneltek. Ha a lelet csak papíron van meg, előbb szkenneld PDF-be a Fájlok appal."
+          "Labor, kórház vagy rendelő PDF-jeit, a weboldal 27 nyelvének bármelyikén. Lehetnek digitálisak vagy szkenneltek. Ha a lelet csak papíron van meg, szkenneld be a kamerával a Lab Importban."
         ]
       },
       {
@@ -128,7 +128,7 @@
       {
         "h": "Elmagyarázza az eredményeimet?",
         "p": [
-          "Nem. A Lab Import csak hozzáadja az eredményeket az Egészség apphoz. Hogy mit jelentenek, azt az orvosodtól kérdezd meg."
+          "A Lab Import elmagyarázza, mit mér minden általa felismert vizsgálat. Az eredményeidet nem értelmezi: hogy mit jelentenek, azt az orvosodtól kérdezd meg."
         ]
       }
     ]
