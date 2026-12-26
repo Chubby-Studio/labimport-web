@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Aktualizováno 23. prosince 2026",
+  "privacy_updated": "Aktualizováno 26. prosince 2026",
   "privacy_summary": [
     "Bez účtu. Nechceme váš e-mail ani heslo.",
     "Bez našeho serveru. Vaše zprávy se čtou ve vašem zařízení a dostanou se k nám, jen když nám je pošlete.",
@@ -180,7 +180,8 @@
         "h": "Nákupy",
         "p": [
           "Platbu zajišťuje Apple. Vaši platební kartu ani platební údaje nikdy nevidíme.",
-          "Aby aplikace věděla, co jste koupili, používá RevenueCat. Tato služba dostává potvrzení o nákupu od Applu, typ zařízení a jeho systém, čas posledního použití aplikace a anonymní identifikátor. Aplikace tento identifikátor vytváří z vašeho stažení z App Storu a na všech vašich zařízeních je stejný. Dostává také informaci o tom, kdy se vám zobrazí obrazovka nákupu a odkud jste ji otevřeli. Z připojení může odvodit vaši zemi. Tyto údaje uchovává ve Spojených státech: {revenuecat}. Nikdy jí neposíláme vaše jméno, zprávy ani výsledky."
+          "Aby aplikace věděla, co jste koupili, používá RevenueCat. Tato služba dostává potvrzení o nákupu od Applu, typ zařízení a jeho systém, čas posledního použití aplikace a anonymní identifikátor. Aplikace tento identifikátor vytváří z vašeho stažení z App Storu a na všech vašich zařízeních je stejný. Dostává také informaci o tom, kdy se vám zobrazí obrazovka nákupu a odkud jste ji otevřeli. Z připojení může odvodit vaši zemi. Tyto údaje uchovává ve Spojených státech: {revenuecat}. Nikdy jí neposíláme vaše jméno, zprávy ani výsledky.",
+          "Aby aplikace věděla, jestli jste už využili zprávu zdarma, ukládá „ano“ nebo „ne“ do vaší klíčenky a do vašeho iCloudu. Údaj tak platí pro všechna vaše zařízení a zůstane zachovaný, i když aplikaci smažete. Neobsahuje nic z vašich zpráv a my ho nevidíme."
         ]
       },
       {

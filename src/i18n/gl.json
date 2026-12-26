@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Actualizado o 23 de decembro de 2026",
+  "privacy_updated": "Actualizado o 26 de decembro de 2026",
   "privacy_summary": [
     "Sen conta. Non che pedimos o correo nin un contrasinal.",
     "Sen servidor propio. Os teus informes lense no teu dispositivo e só nos chegan se ti nolos envías.",
@@ -180,7 +180,8 @@
         "h": "Compras",
         "p": [
           "Apple xestiona o pagamento. Nunca vemos a túa tarxeta nin os teus datos de pagamento.",
-          "Para saber que compraches, a app usa RevenueCat. Recibe o recibo de compra de Apple, o tipo de dispositivo e o seu sistema, cando usaches a app por última vez e un identificador anónimo. A app crea este identificador a partir da túa descarga da App Store e é o mesmo en todos os teus dispositivos. Tamén recibe cando ves a pantalla de compra e desde onde a abriches. Pode deducir o teu país pola conexión. Garda estes datos nos Estados Unidos: {revenuecat}. Nunca lle enviamos o teu nome, os teus informes nin os teus resultados."
+          "Para saber que compraches, a app usa RevenueCat. Recibe o recibo de compra de Apple, o tipo de dispositivo e o seu sistema, cando usaches a app por última vez e un identificador anónimo. A app crea este identificador a partir da túa descarga da App Store e é o mesmo en todos os teus dispositivos. Tamén recibe cando ves a pantalla de compra e desde onde a abriches. Pode deducir o teu país pola conexión. Garda estes datos nos Estados Unidos: {revenuecat}. Nunca lle enviamos o teu nome, os teus informes nin os teus resultados.",
+          "Para saber se xa usaches o teu informe de balde, a app garda un si ou un non no teu chaveiro e no teu iCloud. Así vale para todos os teus dispositivos e mantense aínda que borres a app. Non inclúe nada dos teus informes, e nós non podemos velo."
         ]
       },
       {

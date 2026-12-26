@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Päivitetty 23. joulukuuta 2026",
+  "privacy_updated": "Päivitetty 26. joulukuuta 2026",
   "privacy_summary": [
     "Ei tiliä. Emme kysy sähköpostiasi tai salasanaa.",
     "Ei omaa palvelinta. Raporttisi luetaan laitteessasi, ja ne päätyvät meille vain, jos lähetät ne itse.",
@@ -180,7 +180,8 @@
         "h": "Ostot",
         "p": [
           "Apple hoitaa maksun. Emme koskaan näe maksukorttiasi tai maksutietojasi.",
-          "Sovellus käyttää RevenueCatia tietääkseen, mitä olet ostanut. Palvelu saa Applen ostokuitin, laitteen tyypin ja järjestelmän, ajankohdan, jolloin käytit sovellusta viimeksi, ja anonyymin tunnisteen. Sovellus luo tunnisteen App Store -latauksestasi, ja se on sama kaikilla laitteillasi. Palvelu saa myös tiedon siitä, milloin näet ostonäytön ja mistä avasit sen. Se voi päätellä maasi yhteydestä. Se säilyttää tiedot Yhdysvalloissa: {revenuecat}. Emme koskaan lähetä sille nimeäsi, raporttejasi tai tuloksiasi."
+          "Sovellus käyttää RevenueCatia tietääkseen, mitä olet ostanut. Palvelu saa Applen ostokuitin, laitteen tyypin ja järjestelmän, ajankohdan, jolloin käytit sovellusta viimeksi, ja anonyymin tunnisteen. Sovellus luo tunnisteen App Store -latauksestasi, ja se on sama kaikilla laitteillasi. Palvelu saa myös tiedon siitä, milloin näet ostonäytön ja mistä avasit sen. Se voi päätellä maasi yhteydestä. Se säilyttää tiedot Yhdysvalloissa: {revenuecat}. Emme koskaan lähetä sille nimeäsi, raporttejasi tai tuloksiasi.",
+          "Jotta sovellus tietäisi, oletko jo käyttänyt ilmaisen raporttisi, se tallentaa avainnippuusi ja iCloudiisi tiedon kyllä tai ei. Näin tieto koskee kaikkia laitteitasi ja säilyy, vaikka poistaisit sovelluksen. Se ei sisällä mitään raporteistasi, emmekä me näe sitä."
         ]
       },
       {

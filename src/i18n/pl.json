@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Zaktualizowano 23 grudnia 2026",
+  "privacy_updated": "Zaktualizowano 26 grudnia 2026",
   "privacy_summary": [
     "Bez konta. Nie prosimy o e-mail ani hasło.",
     "Bez naszego serwera. Twoje wyniki są odczytywane na Twoim urządzeniu i trafiają do nas tylko wtedy, gdy je nam wyślesz.",
@@ -180,7 +180,8 @@
         "h": "Zakupy",
         "p": [
           "Płatność obsługuje Apple. Nigdy nie widzimy Twojej karty płatniczej ani danych płatności.",
-          "Aby wiedzieć, co zostało kupione, aplikacja korzysta z RevenueCat. Usługa otrzymuje potwierdzenie zakupu od Apple, typ urządzenia i jego system, datę ostatniego użycia aplikacji oraz anonimowy identyfikator. Aplikacja tworzy ten identyfikator na podstawie pobrania z App Store i jest on taki sam na wszystkich Twoich urządzeniach. Otrzymuje też informację, kiedy wyświetla się ekran zakupu i skąd został otwarty. Na podstawie połączenia może ustalić Twój kraj. Przechowuje te dane w Stanach Zjednoczonych: {revenuecat}. Nigdy nie wysyłamy jej Twojego imienia i nazwiska ani wyników badań."
+          "Aby wiedzieć, co zostało kupione, aplikacja korzysta z RevenueCat. Usługa otrzymuje potwierdzenie zakupu od Apple, typ urządzenia i jego system, datę ostatniego użycia aplikacji oraz anonimowy identyfikator. Aplikacja tworzy ten identyfikator na podstawie pobrania z App Store i jest on taki sam na wszystkich Twoich urządzeniach. Otrzymuje też informację, kiedy wyświetla się ekran zakupu i skąd został otwarty. Na podstawie połączenia może ustalić Twój kraj. Przechowuje te dane w Stanach Zjednoczonych: {revenuecat}. Nigdy nie wysyłamy jej Twojego imienia i nazwiska ani wyników badań.",
+          "Aby wiedzieć, czy darmowy dokument został już wykorzystany, aplikacja zapisuje „tak” lub „nie” w Twoim pęku kluczy i w Twoim iCloud. Dzięki temu informacja obowiązuje na wszystkich Twoich urządzeniach i pozostaje nawet po usunięciu aplikacji. Nie zawiera niczego z Twoich dokumentów, a my nie możemy jej zobaczyć."
         ]
       },
       {

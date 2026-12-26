@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Frissítve: 2026. december 23.",
+  "privacy_updated": "Frissítve: 2026. december 26.",
   "privacy_summary": [
     "Nincs fiók. Nem kérünk e-mail-címet vagy jelszót.",
     "Nincs saját szerverünk. A leleteidet az eszközöd olvassa be, és csak akkor jutnak el hozzánk, ha elküldöd őket.",
@@ -180,7 +180,8 @@
         "h": "Vásárlások",
         "p": [
           "A fizetést az Apple intézi. A bankkártyádat és a fizetési adataidat soha nem látjuk.",
-          "Az app a RevenueCat segítségével tudja, mit vásároltál. A szolgáltatás megkapja az Apple vásárlási bizonylatát, az eszköz típusát és rendszerét, az app legutóbbi használatának idejét és egy névtelen azonosítót. Az app ezt az azonosítót az App Store-beli letöltésedből hozza létre, és minden eszközödön ugyanaz. Azt is megkapja, mikor látod a vásárlási képernyőt, és honnan nyitottad meg. A kapcsolatból következtethet az országodra. Ezeket az adatokat az Egyesült Államokban tárolja: {revenuecat}. A nevedet, a leleteidet és az eredményeidet soha nem küldjük el neki."
+          "Az app a RevenueCat segítségével tudja, mit vásároltál. A szolgáltatás megkapja az Apple vásárlási bizonylatát, az eszköz típusát és rendszerét, az app legutóbbi használatának idejét és egy névtelen azonosítót. Az app ezt az azonosítót az App Store-beli letöltésedből hozza létre, és minden eszközödön ugyanaz. Azt is megkapja, mikor látod a vásárlási képernyőt, és honnan nyitottad meg. A kapcsolatból következtethet az országodra. Ezeket az adatokat az Egyesült Államokban tárolja: {revenuecat}. A nevedet, a leleteidet és az eredményeidet soha nem küldjük el neki.",
+          "Hogy tudja, felhasználtad-e már az ingyenes leletedet, az app egy igent vagy egy nemet tárol a kulcskarikádon és az iCloudodban. Így minden eszközödre érvényes, és akkor is megmarad, ha törlöd az appot. Semmit nem tartalmaz a leleteidből, és mi nem láthatjuk."
         ]
       },
       {

@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Actualitzat el 23 de desembre de 2026",
+  "privacy_updated": "Actualitzat el 26 de desembre de 2026",
   "privacy_summary": [
     "Sense compte. No et demanem el correu ni cap contrasenya.",
     "Sense servidor propi. Els teus informes es llegeixen al teu dispositiu i només ens arriben si ens els envies.",
@@ -180,7 +180,8 @@
         "h": "Compres",
         "p": [
           "Apple gestiona el pagament. No veiem mai la teva targeta ni les dades de pagament.",
-          "Per saber què has comprat, l’app fa servir RevenueCat. Rep el rebut de compra d’Apple, el tipus de dispositiu i el seu sistema, quan vas fer servir l’app per última vegada i un identificador anònim. L’app crea aquest identificador a partir de la teva descàrrega de l’App Store, i és el mateix en tots els teus dispositius. També rep quan veus la pantalla de compra i des d’on l’has oberta. Pot deduir el teu país per la connexió. Desa aquestes dades als Estats Units: {revenuecat}. No li enviem mai el teu nom, els teus informes ni els teus resultats."
+          "Per saber què has comprat, l’app fa servir RevenueCat. Rep el rebut de compra d’Apple, el tipus de dispositiu i el seu sistema, quan vas fer servir l’app per última vegada i un identificador anònim. L’app crea aquest identificador a partir de la teva descàrrega de l’App Store, i és el mateix en tots els teus dispositius. També rep quan veus la pantalla de compra i des d’on l’has oberta. Pot deduir el teu país per la connexió. Desa aquestes dades als Estats Units: {revenuecat}. No li enviem mai el teu nom, els teus informes ni els teus resultats.",
+          "Per saber si ja has fet servir l’informe gratis, l’app desa un sí o un no al teu clauer i al teu iCloud. Així val per a tots els teus dispositius i es manté encara que esborris l’app. No inclou res dels teus informes, i nosaltres no el podem veure."
         ]
       },
       {

@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "2026ko abenduaren 23an eguneratua",
+  "privacy_updated": "2026ko abenduaren 26an eguneratua",
   "privacy_summary": [
     "Konturik gabe. Ez dizugu posta elektronikorik ez pasahitzik eskatzen.",
     "Gure zerbitzaririk gabe. Zure txostenak zure gailuan irakurtzen dira, eta zuk bidaltzen badizkiguzu bakarrik iristen zaizkigu.",
@@ -180,7 +180,8 @@
         "h": "Erosketak",
         "p": [
           "Applek kudeatzen du ordainketa. Guk ez dugu inoiz zure txartela edo ordainketa-daturik ikusten.",
-          "Zer erosi duzun jakiteko, aplikazioak RevenueCat erabiltzen du. Appleren erosketa-agiria, gailu mota eta haren sistema, aplikazioa azkenekoz noiz erabili zenuen eta identifikatzaile anonimo bat jasotzen ditu. Aplikazioak App Storeko zure deskargatik sortzen du identifikatzaile hori, eta berdina da zure gailu guztietan. Erosketa-pantaila noiz ikusten duzun eta nondik ireki duzun ere jasotzen du. Konexioaren arabera zure herrialdea ondoriozta dezake. Datu horiek Estatu Batuetan gordetzen ditu: {revenuecat}. Ez dizkiogu inoiz zure izena, txostenak edo emaitzak bidaltzen."
+          "Zer erosi duzun jakiteko, aplikazioak RevenueCat erabiltzen du. Appleren erosketa-agiria, gailu mota eta haren sistema, aplikazioa azkenekoz noiz erabili zenuen eta identifikatzaile anonimo bat jasotzen ditu. Aplikazioak App Storeko zure deskargatik sortzen du identifikatzaile hori, eta berdina da zure gailu guztietan. Erosketa-pantaila noiz ikusten duzun eta nondik ireki duzun ere jasotzen du. Konexioaren arabera zure herrialdea ondoriozta dezake. Datu horiek Estatu Batuetan gordetzen ditu: {revenuecat}. Ez dizkiogu inoiz zure izena, txostenak edo emaitzak bidaltzen.",
+          "Doako txostena erabili duzun jakiteko, aplikazioak bai edo ez bat gordetzen du zure gako-sortan eta zure iCloud-en. Horrela, zure gailu guztietarako balio du, eta gorde egiten da aplikazioa ezabatuta ere. Ez du zure txostenetako ezer jasotzen, eta guk ezin dugu ikusi."
         ]
       },
       {

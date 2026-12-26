@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Atualizado a 23 de dezembro de 2026",
+  "privacy_updated": "Atualizado a 26 de dezembro de 2026",
   "privacy_summary": [
     "Sem conta. Não pedimos e-mail nem palavra-passe.",
     "Sem servidor nosso. Os seus relatórios são lidos no seu dispositivo e só chegam até nós se no-los enviar.",
@@ -180,7 +180,8 @@
         "h": "Compras",
         "p": [
           "A Apple trata do pagamento. Nunca vemos o seu cartão nem os seus dados de pagamento.",
-          "Para saber o que comprou, a app usa o RevenueCat. Este serviço recebe o recibo de compra da Apple, o tipo de dispositivo e o respetivo sistema, quando usou a app pela última vez e um identificador anónimo. A app cria este identificador a partir da sua descarga da App Store e é o mesmo em todos os seus dispositivos. Recebe também quando vê o ecrã de compra e a partir de onde o abriu. Pode deduzir o seu país a partir da ligação. Guarda estes dados nos Estados Unidos: {revenuecat}. Nunca lhe enviamos o seu nome, os seus relatórios nem os seus resultados."
+          "Para saber o que comprou, a app usa o RevenueCat. Este serviço recebe o recibo de compra da Apple, o tipo de dispositivo e o respetivo sistema, quando usou a app pela última vez e um identificador anónimo. A app cria este identificador a partir da sua descarga da App Store e é o mesmo em todos os seus dispositivos. Recebe também quando vê o ecrã de compra e a partir de onde o abriu. Pode deduzir o seu país a partir da ligação. Guarda estes dados nos Estados Unidos: {revenuecat}. Nunca lhe enviamos o seu nome, os seus relatórios nem os seus resultados.",
+          "Para saber se já usou o seu relatório grátis, a app guarda um sim ou um não no seu porta-chaves e no seu iCloud. Assim, vale para todos os seus dispositivos e mantém-se mesmo que apague a app. Não inclui nada dos seus relatórios, e nós não o podemos ver."
         ]
       },
       {

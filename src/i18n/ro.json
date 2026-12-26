@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Actualizat la 23 decembrie 2026",
+  "privacy_updated": "Actualizat la 26 decembrie 2026",
   "privacy_summary": [
     "Fără cont. Nu îți cerem e-mailul sau o parolă.",
     "Fără server al nostru. Buletinele tale sunt citite pe dispozitivul tău și ajung la noi doar dacă ni le trimiți tu.",
@@ -180,7 +180,8 @@
         "h": "Achiziții",
         "p": [
           "Apple se ocupă de plată. Nu vedem niciodată cardul tău bancar sau datele de plată.",
-          "Ca să știe ce ai cumpărat, aplicația folosește RevenueCat. Serviciul primește chitanța de achiziție de la Apple, tipul de dispozitiv și sistemul lui, când ai folosit ultima dată aplicația și un identificator anonim. Aplicația creează acest identificator pornind de la descărcarea ta din App Store și este același pe toate dispozitivele tale. Primește și informația despre când vezi ecranul de cumpărare și de unde l-ai deschis. Poate deduce țara ta din conexiune. Păstrează aceste date în Statele Unite: {revenuecat}. Nu îi trimitem niciodată numele, buletinele sau rezultatele tale."
+          "Ca să știe ce ai cumpărat, aplicația folosește RevenueCat. Serviciul primește chitanța de achiziție de la Apple, tipul de dispozitiv și sistemul lui, când ai folosit ultima dată aplicația și un identificator anonim. Aplicația creează acest identificator pornind de la descărcarea ta din App Store și este același pe toate dispozitivele tale. Primește și informația despre când vezi ecranul de cumpărare și de unde l-ai deschis. Poate deduce țara ta din conexiune. Păstrează aceste date în Statele Unite: {revenuecat}. Nu îi trimitem niciodată numele, buletinele sau rezultatele tale.",
+          "Ca să știe dacă ai folosit deja buletinul gratuit, aplicația păstrează un da sau un nu în portcheiul tău și în iCloud-ul tău. Astfel, informația este valabilă pe toate dispozitivele tale și rămâne chiar dacă ștergi aplicația. Nu include nimic din buletinele tale, iar noi nu o putem vedea."
         ]
       },
       {
