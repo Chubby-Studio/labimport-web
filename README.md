@@ -66,19 +66,24 @@ Hover: four A records to GitHub and a `www` CNAME that redirects to the bare dom
 
 Merging to `main` does not publish. To publish, run the Deploy workflow by hand.
 
-### Pending before the app launches: confirm the privacy page
+### The privacy page and what the app sends
 
-The page already describes TelemetryDeck and RevenueCat, which the app does not have yet. The text
-comes from their documentation, read on 22 December 2026. Once both are in the app, check that:
+The app has TelemetryDeck and RevenueCat, and the page describes both. On 26 December 2026 the code
+of the app (build 16) was compared with this list: what it sends to each one matches. What the two
+services do with it comes from their documentation, read on 22 December 2026. What is left is to
+compare the page with the privacy labels in App Store Connect.
 
-- RevenueCat receives the anonymous identifier that the app makes from the App Store download, and
-  nothing else that identifies the person, nor attribution.
+The page is true while all of this holds, so check it again when the app changes what it sends:
+
+- RevenueCat receives the anonymous identifier that the app makes from the App Store download, the
+  same one scrambled for TelemetryDeck, and nothing else that identifies the person, nor attribution.
 - RevenueCat also receives each view of the purchase screen and where it was opened from.
 - RevenueCat tells TelemetryDeck about purchases and refunds only: product, time, price, currency,
   country and Apple's transaction number, under the scrambled identifier. When a purchase changes
   identifier, the event has the original ones too.
 - No TelemetryDeck event carries report contents, results, test names, a name or a date of birth.
-- Nothing else leaves the device except the problem reports, and the app does not read Health.
+- Nothing else leaves the device except the problem reports and, in the person's own iCloud, whether
+  the free report is used. The app does not read Health.
 - A problem report is an email that the person sends to hello@chubby.studio. The diagnostic report
   has no results, names or text of a report, and the PDF goes only if the person adds it. Deleting
   it once the error is fixed is done by hand, also from the bin.
