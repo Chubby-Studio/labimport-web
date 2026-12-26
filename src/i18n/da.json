@@ -1,6 +1,6 @@
 {
   "language_label": "Sprog",
-  "home_title": "Lab Import: blodprøver fra PDF til Sundhed",
+  "home_title": "Blodprøver fra PDF til Apple Sundhed · Lab Import",
   "home_description": "Lab Import læser PDF’en med dine prøvesvar på din iPhone eller iPad og føjer resultaterne til Apple Sundhed. Ingen konto, og PDF’en bliver aldrig uploadet.",
   "home_h1": "Gør Apple Sundhed komplet med dine blodprøver",
   "home_lede": "Dine skridt, din søvn og din vægt er der allerede. Med Lab Import er dine prøvesvar der også. Du skal kun bruge PDF’en.",
@@ -52,10 +52,11 @@
     "pressure": "Blodtryk"
   },
   "guide_slug": "foj-blodprovesvar-til-sundhed-iphone",
+  "guide_updated": "Opdateret 26. december 2026",
   "guide": {
     "title": "Sådan føjer du blodprøvesvar til Sundhed på iPhone",
-    "description": "Tre måder at få blodprøvesvar ind i Apple Sundhed på iPhone: tilslut dit behandlingssted, importer prøvesvarets PDF, eller skriv en værdi i hånden.",
-    "intro": "Der er tre måder, og den rigtige afhænger af, hvad du får fra laboratoriet: en tilsluttet konto, en PDF eller et par tal.",
+    "description": "Tre måder at få blodprøvesvar ind i Apple Sundhed på iPhone: tilslut dit behandlingssted, importer prøvesvarets PDF, eller skriv værdierne i hånden.",
+    "intro": "Der er tre måder, og den rigtige afhænger af, hvad du får fra laboratoriet: en tilsluttet konto, en PDF eller nogle få tal. Sundhed kan ikke selv læse en PDF.",
     "sections": [
       {
         "h": "Hvis dit hospital eller laboratorium er tilsluttet Sundhed",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Hvis det kun er en eller to værdier",
+        "h": "Hvis du hellere vil skrive værdierne i hånden",
         "p": [
-          "I Sundhed kan du skrive nogle data i hånden: åbn kategorien, tryk på knappen til at tilføje, og angiv dato og værdi. Det er fint til et enkelt tal, men langsomt til et helt prøvesvar, og ikke alle analyser har en kategori."
+          "Siden iOS 27.3 kan du skrive nogle grupper af prøver ind i Sundhed: kolesterol og triglycerider; blodbillede; lever og nyrer; glukose, insulin og HbA1c; samt ApoB, Lp(a) og højsensitivt CRP. Du skal have en iPhone 15 Pro eller en iPhone 16 eller nyere med Apple Intelligence slået til, og du skal være fyldt 18 år."
+        ],
+        "steps": [
+          "Åbn Sundhed, og tryk på Vitalitet.",
+          "Tryk på Vis alle ud for Resterende evalueringer.",
+          "Tryk på »Få bedre indblik vha. laboratorieprøver« og derefter på Kom i gang.",
+          "Tryk på Brug eksisterende prøveresultater og derefter på Næste.",
+          "Tryk på Tilføj manuelt, vælg en gruppe, skriv værdierne, og tryk på Gem."
+        ],
+        "after": [
+          "Sundhed bruger kun en gruppe i sin evaluering, hvis den er komplet og fra de seneste 12 måneder.",
+          "På andre iPhones åbner du kategorien, trykker på knappen til at tilføje og angiver dato og værdi. Ikke alle analyser har en kategori.",
+          "At skrive i hånden er fint til nogle få tal. Til et helt prøvesvar eller flere års prøvesvar er det hurtigere at importere PDF’en."
         ]
       },
       {

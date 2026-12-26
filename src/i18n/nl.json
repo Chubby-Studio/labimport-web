@@ -1,6 +1,6 @@
 {
   "language_label": "Taal",
-  "home_title": "Lab Import: bloeduitslagen uit pdf in Gezondheid",
+  "home_title": "Bloeduitslagen uit pdf in Apple Gezondheid · Lab Import",
   "home_description": "Lab Import leest de pdf van je labuitslag op je iPhone of iPad en zet de resultaten in Apple Gezondheid. Zonder account, en de pdf wordt nooit geüpload.",
   "home_h1": "Maak Apple Gezondheid compleet met je bloeduitslagen",
   "home_lede": "Je stappen, je slaap en je gewicht staan er al in. Met Lab Import je labuitslagen ook. Je hebt alleen de pdf nodig.",
@@ -52,10 +52,11 @@
     "pressure": "Bloeddruk"
   },
   "guide_slug": "bloeduitslagen-toevoegen-aan-gezondheid-iphone",
+  "guide_updated": "Bijgewerkt op 26 december 2026",
   "guide": {
     "title": "Bloeduitslagen toevoegen aan Gezondheid op je iPhone",
-    "description": "Drie manieren om bloeduitslagen in Apple Gezondheid op je iPhone te krijgen: je zorgverlener koppelen, de pdf importeren of een waarde met de hand invoeren.",
-    "intro": "Er zijn drie manieren. Welke past, hangt af van wat je van het lab krijgt: een gekoppeld account, een pdf of een paar getallen.",
+    "description": "Drie manieren om bloeduitslagen in Apple Gezondheid op je iPhone te krijgen: je zorgverlener koppelen, de pdf importeren of de waarden met de hand invoeren.",
+    "intro": "Er zijn drie manieren. Welke past, hangt af van wat je van het lab krijgt: een gekoppeld account, een pdf of een paar getallen. Gezondheid kan zelf geen pdf lezen.",
     "sections": [
       {
         "h": "Als je ziekenhuis of lab met Gezondheid koppelt",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Als het maar een of twee waarden zijn",
+        "h": "Als je de waarden liever met de hand invoert",
         "p": [
-          "In Gezondheid kun je sommige gegevens met de hand invoeren: open de categorie, tik op de toevoegknop en vul de datum en de waarde in. Voor één getal is dat prima, voor een hele uitslag duurt het lang, en niet elke test heeft een categorie."
+          "Sinds iOS 27.3 kun je in Gezondheid een aantal groepen tests met de hand invoeren: cholesterol en triglyceriden; bloedbeeld; lever en nieren; glucose, insuline en HbA1c; en ApoB, Lp(a) en hooggevoelig CRP. Je hebt een iPhone 15 Pro nodig, of een iPhone 16 of nieuwer, met Apple Intelligence ingeschakeld, en je moet 18 jaar of ouder zijn."
+        ],
+        "steps": [
+          "Open Gezondheid en tik op ‘Vitaliteit’.",
+          "Tik naast ‘Resterende beoordelingen’ op ‘Toon alle’.",
+          "Tik op ‘Krijg meer inzicht met je labwaarden’ en dan op ‘Aan de slag’.",
+          "Tik op ‘Gebruik bestaande labwaarden’ en dan op ‘Volgende’.",
+          "Tik op ‘Voeg handmatig toe’, kies een groep, voer de waarden in en tik op ‘Bewaar’."
+        ],
+        "after": [
+          "Gezondheid gebruikt een groep alleen in de evaluatie als die volledig is en uit de afgelopen 12 maanden komt.",
+          "Op andere iPhones open je de categorie, tik je op de toevoegknop en vul je de datum en de waarde in. Niet elke test heeft een categorie.",
+          "Met de hand is prima voor een paar getallen. Voor een hele uitslag, of voor meerdere jaren, gaat de pdf importeren sneller."
         ]
       },
       {

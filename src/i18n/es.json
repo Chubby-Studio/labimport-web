@@ -1,9 +1,9 @@
 {
   "language_label": "Idioma",
-  "home_title": "Lab Import: analíticas en PDF a Salud",
-  "home_description": "Lab Import lee el PDF de tu analítica en el iPhone o el iPad y añade los resultados a Apple Salud. Sin cuenta y sin subir el PDF a ningún sitio.",
+  "home_title": "Análisis de sangre en PDF a Apple Salud · Lab Import",
+  "home_description": "Lab Import lee el PDF de tu análisis de sangre en el iPhone o el iPad y añade los resultados a Apple Salud. Sin cuenta y sin subir el PDF a ningún sitio.",
   "home_h1": "Completa Apple Salud con tus analíticas",
-  "home_lede": "Tus pasos, tu sueño y tu peso ya están ahí. Con Lab Import, los resultados de tus análisis también. Solo necesitas el PDF.",
+  "home_lede": "Tus pasos, tu sueño y tu peso ya están ahí. Con Lab Import, los resultados de tus análisis de sangre también. Solo necesitas el PDF.",
   "home_soon": "Muy pronto en iPhone e iPad",
   "home_store": "Descargar en el App Store",
   "nav_how": "Cómo funciona",
@@ -52,10 +52,11 @@
     "pressure": "Tensión arterial"
   },
   "guide_slug": "anadir-analitica-a-salud-iphone",
+  "guide_updated": "Actualizado el 26 de diciembre de 2026",
   "guide": {
-    "title": "Cómo añadir una analítica a Salud en el iPhone",
-    "description": "Tres formas de llevar los resultados de tu analítica a Apple Salud en el iPhone: conectar tu centro, importar el PDF del informe o escribir un valor a mano.",
-    "intro": "Hay tres formas, y la mejor depende de lo que te dé tu laboratorio: una cuenta conectada, un PDF o un par de números.",
+    "title": "Cómo añadir análisis de sangre a Salud en el iPhone",
+    "description": "Tres formas de llevar tus análisis de sangre a Apple Salud en el iPhone: conectar tu centro, importar el PDF del informe o escribir los valores a mano.",
+    "intro": "Hay tres formas, y la mejor depende de lo que te dé tu laboratorio: una cuenta conectada, un PDF o unos pocos números. Salud no sabe leer un PDF por sí sola.",
     "sections": [
       {
         "h": "Si tu hospital o laboratorio se conecta con Salud",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Si solo son uno o dos valores",
+        "h": "Si prefieres escribir los valores a mano",
         "p": [
-          "Salud te deja escribir algunos datos a mano: abre la categoría, toca el botón de añadir e introduce la fecha y el valor. Sirve para un número suelto, pero es lento para un informe entero, y no todas las pruebas tienen categoría."
+          "Desde iOS 27.3, Salud deja escribir a mano algunos grupos de pruebas: colesterol y triglicéridos; hemograma; hígado y riñón; glucosa, insulina y hemoglobina glicosilada; y ApoB, Lp(a) y proteína C reactiva ultrasensible. Necesitas un iPhone 15 Pro, o un iPhone 16 o posterior, con Apple Intelligence activado, y tener 18 años."
+        ],
+        "steps": [
+          "Abre Salud y toca Longevidad.",
+          "Junto a Evaluaciones restantes, toca Mostrar todas.",
+          "Toca «Obtén información más completa con las pruebas de laboratorio» y después Empezar.",
+          "Toca Usar pruebas existentes y Siguiente.",
+          "Toca Añadir manualmente, elige un grupo, escribe los valores y toca Guardar."
+        ],
+        "after": [
+          "Para que Salud use un grupo en su evaluación, tiene que estar completo y ser de los últimos 12 meses.",
+          "En otros iPhone, abre la categoría del dato, toca el botón de añadir y escribe la fecha y el valor. No todas las pruebas tienen categoría.",
+          "A mano sirve para unos pocos números. Para un informe entero, o para varios años, es más rápido importar el PDF."
         ]
       },
       {

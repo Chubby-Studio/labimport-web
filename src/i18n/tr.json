@@ -1,6 +1,6 @@
 {
   "language_label": "Dil",
-  "home_title": "Lab Import: PDF kan tahlilini Sağlık’a aktarın",
+  "home_title": "PDF kan tahlilini Apple Sağlık’a aktarın · Lab Import",
   "home_description": "Lab Import, tahlil sonuçlarınızın PDF’ini iPhone’unuzda veya iPad’inizde okur ve sonuçları Apple Sağlık’a ekler. Hesap gerekmez, PDF hiçbir yere yüklenmez.",
   "home_h1": "Apple Sağlık’ı kan tahlillerinizle tamamlayın",
   "home_lede": "Adımlarınız, uykunuz ve kilonuz zaten orada. Lab Import ile tahlil sonuçlarınız da. Tek ihtiyacınız olan PDF.",
@@ -52,10 +52,11 @@
     "pressure": "Kan basıncı"
   },
   "guide_slug": "kan-tahlili-sonuclari-iphone-saglik-ekleme",
+  "guide_updated": "Güncelleme: 26 Aralık 2026",
   "guide": {
     "title": "Kan tahlili sonuçları iPhone’da Sağlık’a nasıl eklenir?",
-    "description": "Kan tahlili sonuçlarını iPhone’da Apple Sağlık’a eklemenin üç yolu: kurumunuzu bağlamak, raporun PDF’ini aktarmak veya bir değeri elle yazmak.",
-    "intro": "Üç yol var ve doğru olanı laboratuvarınızın size ne verdiğine bağlı: bağlı bir hesap, bir PDF ya da birkaç sayı.",
+    "description": "Kan tahlili sonuçlarını iPhone’da Apple Sağlık’a eklemenin üç yolu: kurumunuzu bağlamak, raporun PDF’ini aktarmak veya değerleri elle yazmak.",
+    "intro": "Üç yol var ve doğru olanı laboratuvarınızın size ne verdiğine bağlı: bağlı bir hesap, bir PDF ya da birkaç sayı. Sağlık, bir PDF’i kendi başına okuyamaz.",
     "sections": [
       {
         "h": "Hastaneniz veya laboratuvarınız Sağlık’a bağlanıyorsa",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Yalnızca bir iki değer varsa",
+        "h": "Değerleri elle yazmayı tercih ederseniz",
         "p": [
-          "Sağlık bazı verileri elle yazmanıza izin verir: kategoriyi açın, ekleme düğmesine dokunun, tarihi ve değeri girin. Tek bir sayı için yeterlidir ama bütün bir rapor için yavaştır ve her testin bir kategorisi yoktur."
+          "iOS 27.3’ten beri Sağlık bazı tahlil gruplarını elle yazmanıza izin verir: kolesterol ve trigliserit; tam kan sayımı; karaciğer ve böbrek; glukoz, insülin ve HbA1c; ayrıca ApoB, Lp(a) ve yüksek duyarlıklı CRP. Apple Intelligence’ı açık bir iPhone 15 Pro ya da iPhone 16 veya daha yeni bir model gerekir ve 18 yaşını doldurmuş olmalısınız."
+        ],
+        "steps": [
+          "Sağlık’ı açın ve “Longevity” sekmesine dokunun.",
+          "“Kalan Değerlendirmeler”in yanındaki “Tümünü Göster”e dokunun.",
+          "“Tahlillerle Daha Derinlemesine Bilgiler Edinin”e, sonra “Başla”ya dokunun.",
+          "“Geçerli Tahlilleri Kullanın”a, sonra “İleri”ye dokunun.",
+          "“Elle Ekle”ye dokunun, bir grup seçin, değerleri yazın ve “Kaydet”e dokunun."
+        ],
+        "after": [
+          "Sağlık’ın bir grubu değerlendirmesinde kullanması için grubun eksiksiz ve son 12 aya ait olması gerekir.",
+          "Diğer iPhone’larda kategoriyi açın, ekleme düğmesine dokunun, tarihi ve değeri girin. Her testin bir kategorisi yoktur.",
+          "Elle yazmak birkaç sayı için yeterlidir. Bütün bir rapor ya da birkaç yılın raporları için PDF’i aktarmak daha hızlıdır."
         ]
       },
       {

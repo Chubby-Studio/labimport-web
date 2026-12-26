@@ -1,6 +1,6 @@
 {
   "language_label": "Nyelv",
-  "home_title": "Lab Import: vérkép PDF-ből az Egészségbe",
+  "home_title": "Vérkép PDF-ből az Apple Egészségbe · Lab Import",
   "home_description": "A Lab Import az iPhone-odon vagy iPadeden olvassa be a laborlelet PDF-jét, és az eredményeket az Apple Egészség appba teszi. Fiók nélkül, a PDF feltöltése nélkül.",
   "home_h1": "Tedd teljessé az Apple Egészség appot a leleteiddel",
   "home_lede": "A lépéseid, az alvásod és a súlyod már ott van. A Lab Importtal a laboreredményeid is ott lesznek. Csak a PDF kell hozzá.",
@@ -52,10 +52,11 @@
     "pressure": "Vérnyomás"
   },
   "guide_slug": "laboreredmenyek-hozzaadasa-az-egeszseg-apphoz-iphone",
+  "guide_updated": "Frissítve: 2026. december 26.",
   "guide": {
     "title": "Laboreredmények hozzáadása az Egészség apphoz iPhone-on",
-    "description": "Három mód arra, hogy a vérvétel eredményei az iPhone Egészség appjába kerüljenek: az intézmény összekapcsolása, a lelet PDF-jének importálása vagy kézi bevitel.",
-    "intro": "Három mód van, és az a jó, amelyik illik ahhoz, amit a labortól kapsz: összekapcsolt fiók, PDF vagy néhány szám.",
+    "description": "Három mód arra, hogy a vérvétel eredményei az iPhone Egészség appjába kerüljenek: az intézmény összekapcsolása, a lelet PDF-jének importálása vagy az értékek kézi beírása.",
+    "intro": "Három mód van, és az a jó, amelyik illik ahhoz, amit a labortól kapsz: összekapcsolt fiók, PDF vagy néhány szám. Az Egészség app magától nem tud PDF-et olvasni.",
     "sections": [
       {
         "h": "Ha a kórházad vagy laborod kapcsolódik az Egészség apphoz",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Ha csak egy-két értékről van szó",
+        "h": "Ha inkább kézzel írnád be az értékeket",
         "p": [
-          "Az Egészség appban néhány adatot kézzel is beírhatsz: nyisd meg a kategóriát, koppints a hozzáadás gombra, és add meg a dátumot és az értéket. Egyetlen számhoz megteszi, egy egész lelethez viszont lassú, és nem minden vizsgálatnak van kategóriája."
+          "Az iOS 27.3 óta az Egészség appban néhány vizsgálatcsoportot kézzel is beírhatsz: koleszterin és trigliceridek; vérkép; máj és vese; glükóz, inzulin és HbA1c; valamint ApoB, Lp(a) és nagy érzékenységű CRP. Ehhez iPhone 15 Pro, illetve iPhone 16 vagy újabb kell bekapcsolt Apple Intelligence-szel, és legalább 18 évesnek kell lenned."
+        ],
+        "steps": [
+          "Nyisd meg az Egészség appot, és koppints a „Longevitás” elemre.",
+          "A „Hátralévő felmérések” mellett koppints az „Összes megjelenítése” gombra.",
+          "Koppints a „Mélyebb elemzések a Labs segítségével”, majd a „Kezdés” elemre.",
+          "Koppints a „Meglévő laboreredmények használata”, majd a „Következő” elemre.",
+          "Koppints a „Hozzáadás manuálisan” elemre, válassz egy csoportot, írd be az értékeket, és koppints a „Mentés” gombra."
+        ],
+        "after": [
+          "Az Egészség app csak akkor veszi figyelembe a csoportot a kiértékelésben, ha hiánytalan, és az elmúlt 12 hónapból való.",
+          "Más iPhone-okon nyisd meg a kategóriát, koppints a hozzáadás gombra, és add meg a dátumot és az értéket. Nem minden vizsgálatnak van kategóriája.",
+          "A kézi beírás néhány számhoz megfelel. Egy egész lelethez vagy több év leleteihez gyorsabb a PDF importálása."
         ]
       },
       {

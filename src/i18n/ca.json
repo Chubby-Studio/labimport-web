@@ -1,6 +1,6 @@
 {
   "language_label": "Idioma",
-  "home_title": "Lab Import: anàlisi de sang en PDF a Salut",
+  "home_title": "Anàlisi de sang en PDF a Apple Salut · Lab Import",
   "home_description": "Lab Import llegeix el PDF de la teva anàlisi a l’iPhone o l’iPad i afegeix els resultats a Apple Salut. Sense compte i sense pujar el PDF enlloc.",
   "home_h1": "Completa Apple Salut amb les teves anàlisis",
   "home_lede": "Els teus passos, el teu son i el teu pes ja hi són. Amb Lab Import, els resultats de les teves anàlisis també. Només necessites el PDF.",
@@ -52,10 +52,11 @@
     "pressure": "Pressió arterial"
   },
   "guide_slug": "afegir-analisi-de-sang-a-salut-iphone",
+  "guide_updated": "Actualitzat el 26 de desembre de 2026",
   "guide": {
     "title": "Com afegir una anàlisi de sang a Salut a l’iPhone",
-    "description": "Tres maneres de portar els resultats de la teva anàlisi a Apple Salut a l’iPhone: connectar el teu centre, importar el PDF de l’informe o escriure un valor a mà.",
-    "intro": "Hi ha tres maneres, i la millor depèn del que et doni el laboratori: un compte connectat, un PDF o un parell de números.",
+    "description": "Tres maneres de portar les teves anàlisis de sang a Apple Salut a l’iPhone: connectar el teu centre, importar el PDF de l’informe o escriure els valors a mà.",
+    "intro": "Hi ha tres maneres, i la millor depèn del que et doni el laboratori: un compte connectat, un PDF o uns quants números. Salut no sap llegir un PDF tota sola.",
     "sections": [
       {
         "h": "Si el teu hospital o laboratori es connecta amb Salut",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Si només són un o dos valors",
+        "h": "Si prefereixes escriure els valors a mà",
         "p": [
-          "Salut et deixa escriure algunes dades a mà: obre la categoria, toca el botó d’afegir i introdueix la data i el valor. Va bé per a un sol número, però és lent per a un informe sencer, i no totes les proves tenen categoria."
+          "Des d’iOS 27.3, Salut deixa escriure a mà alguns grups de proves: colesterol i triglicèrids; hemograma; fetge i ronyó; glucosa, insulina i hemoglobina glicosilada; i ApoB, Lp(a) i proteïna C reactiva ultrasensible. Necessites un iPhone 15 Pro, o un iPhone 16 o posterior, amb Apple Intelligence activat, i tenir 18 anys."
+        ],
+        "steps": [
+          "Obre Salut i toca Longevitat.",
+          "Al costat d’Avaluacions restants, toca Mostra-ho tot.",
+          "Toca «Més detalls amb proves mèdiques» i després Comença.",
+          "Toca Utilitza les darreres proves i Següent.",
+          "Toca Afegeix manualment, tria un grup, escriu els valors i toca Desa."
+        ],
+        "after": [
+          "Perquè Salut faci servir un grup en la seva avaluació, ha d’estar complet i ser dels últims 12 mesos.",
+          "En altres iPhone, obre la categoria de la dada, toca el botó d’afegir i escriu la data i el valor. No totes les proves tenen categoria.",
+          "A mà va bé per a uns quants números. Per a un informe sencer, o per a diversos anys, és més ràpid importar el PDF."
         ]
       },
       {

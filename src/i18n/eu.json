@@ -1,6 +1,6 @@
 {
   "language_label": "Hizkuntza",
-  "home_title": "Lab Import: odol-analisiak PDFtik Salud aplikaziora",
+  "home_title": "Odol-analisiak PDFtik Salud aplikaziora · Lab Import",
   "home_description": "Lab Import aplikazioak zure analisiaren PDFa iPhonean edo iPadean irakurtzen du, eta emaitzak Appleren Salud aplikaziora gehitzen ditu. Konturik gabe eta PDFa inora igo gabe.",
   "home_h1": "Osatu Appleren Salud aplikazioa zure analisiekin",
   "home_lede": "Zure urratsak, loa eta pisua hor daude jada. Lab Importekin, zure analisien emaitzak ere bai. PDFa besterik ez duzu behar.",
@@ -52,10 +52,11 @@
     "pressure": "Odol-presioa"
   },
   "guide_slug": "gehitu-odol-analisia-iphoneko-salud-aplikaziora",
+  "guide_updated": "2026ko abenduaren 26an eguneratua",
   "guide": {
     "title": "Nola gehitu odol-analisi bat iPhoneko Salud aplikaziora",
-    "description": "Odol-analisiaren emaitzak iPhoneko Salud aplikaziora eramateko hiru modu: zure zentroa konektatu, txostenaren PDFa inportatu edo balio bat eskuz idatzi.",
-    "intro": "Hiru modu daude, eta egokiena laborategiak ematen dizunaren araberakoa da: konektatutako kontu bat, PDF bat edo zenbaki pare bat.",
+    "description": "Odol-analisien emaitzak iPhoneko Salud aplikaziora eramateko hiru modu: zure zentroa konektatu, txostenaren PDFa inportatu edo balioak eskuz idatzi.",
+    "intro": "Hiru modu daude, eta egokiena laborategiak ematen dizunaren araberakoa da: konektatutako kontu bat, PDF bat edo zenbaki gutxi batzuk. Salud aplikazioak ezin du PDF bat bere kabuz irakurri.",
     "sections": [
       {
         "h": "Zure ospitalea edo laborategia Salud aplikazioarekin konektatzen bada",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Balio bat edo bi besterik ez badira",
+        "h": "Balioak eskuz idatzi nahi badituzu",
         "p": [
-          "Salud aplikazioak datu batzuk eskuz idazten uzten dizu: ireki kategoria, ukitu gehitzeko botoia eta sartu data eta balioa. Zenbaki bakar baterako balio du, baina motela da txosten oso baterako, eta proba guztiek ez dute kategoriarik."
+          "iOS 27.3tik aurrera, Salud aplikazioak proba-talde batzuk eskuz idazten uzten du: kolesterola eta triglizeridoak; hemograma; gibela eta giltzurruna; glukosa, intsulina eta hemoglobina glikosilatua; eta ApoB, Lp(a) eta sentikortasun handiko C proteina erreaktiboa. iPhone 15 Pro bat, edo iPhone 16 bat edo berriagoa, behar duzu, Apple Intelligence aktibatuta, eta 18 urte izatea."
+        ],
+        "steps": [
+          "Ireki Salud eta joan bizi-luzeraren fitxara.",
+          "Erakutsi egiteke dauden ebaluazio guztiak.",
+          "Aukeratu laborategiko probekin informazio osatuagoa lortzeko aukera, eta hasi.",
+          "Adierazi lehendik dituzun probak erabili nahi dituzula, eta jarraitu.",
+          "Aukeratu datuak eskuz gehitzea, hautatu talde bat, idatzi balioak eta gorde."
+        ],
+        "after": [
+          "Salud aplikazioak talde bat bere ebaluazioan erabiltzeko, osorik egon behar du eta azken 12 hilabeteetakoa izan.",
+          "Beste iPhone batzuetan, ireki datuaren kategoria, ukitu gehitzeko botoia eta idatzi data eta balioa. Proba guztiek ez dute kategoriarik.",
+          "Eskuz idazteak zenbaki gutxi batzuetarako balio du. Txosten oso baterako, edo hainbat urtetarako, azkarragoa da PDFa inportatzea."
         ]
       },
       {

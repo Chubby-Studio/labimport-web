@@ -45,6 +45,8 @@ export interface Section {
   h: string;
   p?: string[];
   steps?: string[];
+  // Paragraphs that follow the steps.
+  after?: string[];
 }
 
 export interface Page {
@@ -110,6 +112,7 @@ export interface Texts {
   };
   // The guide has its address in each language, so its slug is one more text.
   guide_slug: string;
+  guide_updated: string;
   guide: Page;
   support: Page;
   privacy_updated: string;

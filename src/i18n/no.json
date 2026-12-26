@@ -1,6 +1,6 @@
 {
   "language_label": "Språk",
-  "home_title": "Lab Import: blodprøver fra PDF til Helse",
+  "home_title": "Blodprøver fra PDF til Apple Helse · Lab Import",
   "home_description": "Lab Import leser PDF-en med prøvesvarene dine på iPhone eller iPad og legger resultatene til i Apple Helse. Ingen konto, og PDF-en blir aldri lastet opp.",
   "home_h1": "Gjør Apple Helse komplett med blodprøvene dine",
   "home_lede": "Skrittene, søvnen og vekten din er der allerede. Med Lab Import er prøvesvarene dine der også. Alt du trenger, er PDF-en.",
@@ -52,10 +52,11 @@
     "pressure": "Blodtrykk"
   },
   "guide_slug": "legg-til-blodprovesvar-i-helse-iphone",
+  "guide_updated": "Oppdatert 26. desember 2026",
   "guide": {
     "title": "Slik legger du til blodprøvesvar i Helse på iPhone",
-    "description": "Tre måter å få blodprøvesvar inn i Apple Helse på iPhone: koble til behandlingsstedet, importer PDF-en med prøvesvaret eller skriv inn en verdi for hånd.",
-    "intro": "Det finnes tre måter, og den riktige avhenger av hva du får fra laboratoriet: en tilkoblet konto, en PDF eller et par tall.",
+    "description": "Tre måter å få blodprøvesvar inn i Apple Helse på iPhone: koble til behandlingsstedet, importer PDF-en med prøvesvaret eller skriv inn verdiene for hånd.",
+    "intro": "Det finnes tre måter, og den riktige avhenger av hva du får fra laboratoriet: en tilkoblet konto, en PDF eller noen få tall. Helse kan ikke lese en PDF på egen hånd.",
     "sections": [
       {
         "h": "Hvis sykehuset eller laboratoriet ditt kobler seg til Helse",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Hvis det bare er én eller to verdier",
+        "h": "Hvis du heller vil skrive inn verdiene for hånd",
         "p": [
-          "I Helse kan du skrive inn noen data for hånd: åpne kategorien, trykk på knappen for å legge til, og oppgi dato og verdi. Det holder for ett tall, men tar tid for et helt prøvesvar, og ikke alle analyser har en kategori."
+          "Siden iOS 27.3 kan du skrive inn noen grupper av prøver i Helse: kolesterol og triglyserider; blodstatus; lever og nyrer; glukose, insulin og HbA1c; samt ApoB, Lp(a) og høysensitiv CRP. Du trenger en iPhone 15 Pro, eller en iPhone 16 eller nyere, med Apple Intelligence slått på, og du må ha fylt 18 år."
+        ],
+        "steps": [
+          "Åpne Helse og trykk på Livslengde.",
+          "Trykk på Vis alle ved siden av Gjenværende vurderinger.",
+          "Trykk på «Få dypere innsikt med Prøveresultater» og deretter på Kom i gang.",
+          "Trykk på Bruk eksisterende prøveresultater og deretter på Neste.",
+          "Trykk på Legg til manuelt, velg en gruppe, skriv inn verdiene og trykk på Lagre."
+        ],
+        "after": [
+          "For at Helse skal bruke en gruppe i vurderingen, må den være komplett og fra de siste 12 månedene.",
+          "På andre iPhone-modeller åpner du kategorien, trykker på knappen for å legge til og oppgir dato og verdi. Ikke alle analyser har en kategori.",
+          "Å skrive for hånd holder for noen få tall. For et helt prøvesvar, eller for flere år, går det raskere å importere PDF-en."
         ]
       },
       {
