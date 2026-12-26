@@ -1,6 +1,6 @@
 {
   "language_label": "Sprache",
-  "home_title": "Lab Import: Blutwerte aus PDF in Apple Health",
+  "home_title": "Blutwerte aus PDF in Apple Health · Lab Import",
   "home_description": "Lab Import liest das PDF deines Laborbefunds auf deinem iPhone oder iPad und fügt die Werte zu Apple Health hinzu. Ohne Konto, und das PDF wird nie hochgeladen.",
   "home_h1": "Mach Apple Health mit deinen Blutwerten komplett",
   "home_lede": "Deine Schritte, dein Schlaf und dein Gewicht sind schon da. Mit Lab Import kommen deine Laborwerte dazu. Du brauchst nur das PDF.",
@@ -52,10 +52,11 @@
     "pressure": "Blutdruck"
   },
   "guide_slug": "blutwerte-in-apple-health-eintragen",
+  "guide_updated": "Aktualisiert am 26. Dezember 2026",
   "guide": {
     "title": "Blutwerte in Apple Health eintragen",
-    "description": "Drei Wege, Blutwerte auf dem iPhone in Apple Health einzutragen: die Praxis oder Klinik verbinden, das PDF des Befunds importieren oder einen Wert von Hand eingeben.",
-    "intro": "Es gibt drei Wege. Welcher passt, hängt davon ab, was du vom Labor bekommst: ein verbundenes Konto, ein PDF oder ein paar Zahlen.",
+    "description": "Drei Wege, Blutwerte auf dem iPhone in Apple Health einzutragen: die Praxis oder Klinik verbinden, das PDF des Befunds importieren oder die Werte von Hand eingeben.",
+    "intro": "Es gibt drei Wege. Welcher passt, hängt davon ab, was du vom Labor bekommst: ein verbundenes Konto, ein PDF oder ein paar Zahlen. Health kann ein PDF nicht selbst lesen.",
     "sections": [
       {
         "h": "Wenn sich deine Klinik oder dein Labor mit Health verbindet",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Wenn es nur ein oder zwei Werte sind",
+        "h": "Wenn du die Werte lieber von Hand eingibst",
         "p": [
-          "In Health kannst du manche Daten von Hand eingeben: Öffne die Kategorie, tippe auf die Taste zum Hinzufügen und gib Datum und Wert ein. Für eine einzelne Zahl reicht das, für einen ganzen Befund dauert es lange, und nicht jeder Test hat eine Kategorie."
+          "Seit iOS 27.3 kannst du in Health einige Gruppen von Werten von Hand eingeben: Cholesterin und Triglyzeride; Blutbild; Leber und Niere; Glukose, Insulin und HbA1c; sowie ApoB, Lp(a) und hochsensitives CRP. Du brauchst ein iPhone 15 Pro oder ein iPhone 16 oder neuer mit aktivierter Apple Intelligence und musst mindestens 18 Jahre alt sein."
+        ],
+        "steps": [
+          "Öffne Health und tippe auf „Langlebigkeit“.",
+          "Tippe neben „Verbleibende Leistungsnachweise“ auf „Alle anzeigen“.",
+          "Tippe auf „Ein besserer Überblick durch deine Laborwerte“ und dann auf „Los gehts“.",
+          "Tippe auf „Vorhandene Laborergebnisse verwenden“ und dann auf „Weiter“.",
+          "Tippe auf „Manuell hinzufügen“, wähle eine Gruppe, gib die Werte ein und tippe auf „Sichern“."
+        ],
+        "after": [
+          "Damit Health eine Gruppe in die Auswertung einbezieht, muss sie vollständig sein und aus den letzten 12 Monaten stammen.",
+          "Auf anderen iPhones öffnest du die Kategorie, tippst auf die Taste zum Hinzufügen und gibst Datum und Wert ein. Nicht jeder Test hat eine Kategorie.",
+          "Von Hand reicht für ein paar Zahlen. Für einen ganzen Befund oder für mehrere Jahre geht es schneller, das PDF zu importieren."
         ]
       },
       {

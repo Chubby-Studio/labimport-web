@@ -1,6 +1,6 @@
 {
   "language_label": "Jazyk",
-  "home_title": "Lab Import: krvné testy z PDF do Zdravia",
+  "home_title": "Krvné testy z PDF do Zdravia od Apple · Lab Import",
   "home_description": "Lab Import prečíta PDF s výsledkami z laboratória na vašom iPhone alebo iPade a pridá ich do aplikácie Zdravie od Apple. Bez účtu a bez nahrávania PDF na internet.",
   "home_h1": "Doplňte Apple Zdravie o svoje krvné testy",
   "home_lede": "Vaše kroky, spánok a hmotnosť tam už sú. S Lab Import tam budú aj výsledky z laboratória. Stačí vám PDF.",
@@ -52,10 +52,11 @@
     "pressure": "Krvný tlak"
   },
   "guide_slug": "ako-pridat-vysledky-krvnych-testov-do-zdravia-iphone",
+  "guide_updated": "Aktualizované 26. decembra 2026",
   "guide": {
     "title": "Ako pridať výsledky krvných testov do Zdravia na iPhone",
-    "description": "Tri spôsoby, ako dostať výsledky krvných testov do Zdravia na iPhone: prepojiť zariadenie, importovať PDF správy alebo zapísať hodnotu ručne.",
-    "intro": "Spôsoby sú tri a ten správny závisí od toho, čo z laboratória dostanete: prepojený účet, PDF alebo pár čísel.",
+    "description": "Tri spôsoby, ako dostať výsledky krvných testov do Zdravia na iPhone: prepojiť zariadenie, importovať PDF správy alebo zapísať hodnoty ručne.",
+    "intro": "Spôsoby sú tri a ten správny závisí od toho, čo z laboratória dostanete: prepojený účet, PDF alebo pár čísel. Zdravie samo PDF prečítať nevie.",
     "sections": [
       {
         "h": "Ak sa vaša nemocnica alebo laboratórium prepája so Zdravím",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Ak ide len o jednu alebo dve hodnoty",
+        "h": "Ak chcete hodnoty radšej zapísať ručne",
         "p": [
-          "Zdravie umožňuje niektoré údaje zapísať ručne: otvorte kategóriu, klepnite na tlačidlo pridania a zadajte dátum a hodnotu. Na jedno číslo to stačí, na celú správu je to zdĺhavé a nie každé vyšetrenie má svoju kategóriu."
+          "Od iOS 27.3 umožňuje Zdravie ručne zapísať niektoré skupiny vyšetrení: cholesterol a triglyceridy; krvný obraz; pečeň a obličky; glukóza, inzulín a glykovaný hemoglobín; a ApoB, Lp(a) a vysokocitlivý CRP. Potrebujete iPhone 15 Pro alebo iPhone 16 či novší so zapnutou funkciou Apple Intelligence a musíte mať aspoň 18 rokov."
+        ],
+        "steps": [
+          "Otvorte Zdravie a klepnite na „Dlhovekosť“.",
+          "Vedľa položky „Zostávajúce hodnotenia“ klepnite na „Zobraziť všetky“.",
+          "Klepnite na „Získajte lepší prehľad vďaka laboratórnym testom“ a potom na „Začať“.",
+          "Klepnite na „Použiť existujúce výsledky“ a potom na „Ďalej“.",
+          "Klepnite na „Pridať manuálne“, vyberte skupinu, zadajte hodnoty a klepnite na „Uložiť“."
+        ],
+        "after": [
+          "Aby Zdravie zahrnulo skupinu do hodnotenia, musí byť úplná a z posledných 12 mesiacov.",
+          "Na iných iPhonoch otvorte kategóriu, klepnite na tlačidlo pridania a zadajte dátum a hodnotu. Nie každé vyšetrenie má svoju kategóriu.",
+          "Ručný zápis sa hodí na pár čísel. Pri celej správe alebo výsledkoch za niekoľko rokov je rýchlejšie importovať PDF."
         ]
       },
       {

@@ -1,6 +1,6 @@
 {
   "language_label": "Kieli",
-  "home_title": "Lab Import: verikokeet PDF:stä Terveyteen",
+  "home_title": "Verikokeet PDF:stä Applen Terveyteen · Lab Import",
   "home_description": "Lab Import lukee laboratoriotulostesi PDF:n iPhonessa tai iPadissa ja lisää tulokset Applen Terveys-appiin. Ei tiliä, eikä PDF:ää lähetetä minnekään.",
   "home_h1": "Täydennä Applen Terveys verikokeillasi",
   "home_lede": "Askeleesi, unesi ja painosi ovat jo siellä. Lab Importin avulla myös laboratoriotuloksesi. Tarvitset vain PDF:n.",
@@ -52,10 +52,11 @@
     "pressure": "Verenpaine"
   },
   "guide_slug": "lisaa-laboratoriotulokset-terveys-appiin-iphone",
+  "guide_updated": "Päivitetty 26. joulukuuta 2026",
   "guide": {
     "title": "Näin lisäät laboratoriotulokset iPhonen Terveys-appiin",
-    "description": "Kolme tapaa saada verikokeiden tulokset iPhonen Terveys-appiin: yhdistä hoitopaikka, tuo raportin PDF tai kirjoita arvo käsin.",
-    "intro": "Tapoja on kolme, ja sopiva riippuu siitä, mitä saat laboratoriosta: yhdistetyn tilin, PDF:n vai pari lukua.",
+    "description": "Kolme tapaa saada verikokeiden tulokset iPhonen Terveys-appiin: yhdistä hoitopaikka, tuo raportin PDF tai kirjoita arvot käsin.",
+    "intro": "Tapoja on kolme, ja sopiva riippuu siitä, mitä saat laboratoriosta: yhdistetyn tilin, PDF:n vai muutaman luvun. Terveys ei osaa itse lukea PDF:ää.",
     "sections": [
       {
         "h": "Jos sairaalasi tai laboratoriosi yhdistyy Terveyteen",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Jos arvoja on vain yksi tai kaksi",
+        "h": "Jos kirjoitat arvot mieluummin käsin",
         "p": [
-          "Terveyteen voi kirjoittaa joitakin tietoja käsin: avaa luokka, napauta lisäyspainiketta ja anna päivämäärä ja arvo. Yhteen lukuun se riittää, mutta koko raportille se on hidasta, eikä jokaisella tutkimuksella ole luokkaa."
+          "iOS 27.3:sta alkaen Terveyteen voi kirjoittaa käsin joitakin tutkimusryhmiä: kolesteroli ja triglyseridit; verenkuva; maksa ja munuaiset; glukoosi, insuliini ja HbA1c; sekä ApoB, Lp(a) ja herkkä CRP. Tarvitset iPhone 15 Pron tai iPhone 16:n tai uudemman, jossa Apple Intelligence on päällä, ja sinun on oltava vähintään 18-vuotias."
+        ],
+        "steps": [
+          "Avaa Terveys ja napauta Pitkäikäisyys.",
+          "Napauta Jäljellä olevat arvioinnit -kohdan vieressä Näytä kaikki.",
+          "Napauta ”Saat syvällisempiä tietoja laboratoriotutkimuksista” ja sitten Aloita.",
+          "Napauta Käytä olemassa olevia laboratoriotutkimuksia ja sitten Seuraava.",
+          "Napauta Lisää käsin, valitse ryhmä, kirjoita arvot ja napauta Tallenna."
+        ],
+        "after": [
+          "Jotta Terveys käyttää ryhmää arvioinnissaan, sen on oltava täydellinen ja viimeisten 12 kuukauden ajalta.",
+          "Muissa iPhoneissa avaa luokka, napauta lisäyspainiketta ja anna päivämäärä ja arvo. Jokaisella tutkimuksella ei ole luokkaa.",
+          "Käsin kirjoittaminen sopii muutamalle luvulle. Koko raportille tai usean vuoden tuloksille PDF:n tuominen on nopeampaa."
         ]
       },
       {

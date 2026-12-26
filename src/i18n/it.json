@@ -1,6 +1,6 @@
 {
   "language_label": "Lingua",
-  "home_title": "Lab Import: esami del sangue da PDF a Salute",
+  "home_title": "Esami del sangue da PDF ad Apple Salute · Lab Import",
   "home_description": "Lab Import legge il PDF dei tuoi esami su iPhone o iPad e aggiunge i risultati ad Apple Salute. Senza account, e il PDF non viene mai caricato online.",
   "home_h1": "Completa Apple Salute con i tuoi esami del sangue",
   "home_lede": "I tuoi passi, il tuo sonno e il tuo peso ci sono già. Con Lab Import, anche i risultati dei tuoi esami. Ti serve solo il PDF.",
@@ -52,10 +52,11 @@
     "pressure": "Pressione arteriosa"
   },
   "guide_slug": "aggiungere-analisi-del-sangue-a-salute-iphone",
+  "guide_updated": "Aggiornato il 26 dicembre 2026",
   "guide": {
     "title": "Come aggiungere le analisi del sangue a Salute su iPhone",
-    "description": "Tre modi per portare i risultati delle analisi del sangue in Apple Salute su iPhone: collegare la struttura, importare il PDF del referto o scrivere un valore a mano.",
-    "intro": "I modi sono tre, e quello giusto dipende da cosa ti dà il laboratorio: un account collegato, un PDF o un paio di numeri.",
+    "description": "Tre modi per portare le analisi del sangue in Apple Salute su iPhone: collegare la struttura, importare il PDF del referto o scrivere i valori a mano.",
+    "intro": "I modi sono tre, e quello giusto dipende da cosa ti dà il laboratorio: un account collegato, un PDF o pochi numeri. Salute non sa leggere un PDF da sola.",
     "sections": [
       {
         "h": "Se il tuo ospedale o laboratorio si collega a Salute",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Se sono solo uno o due valori",
+        "h": "Se preferisci scrivere i valori a mano",
         "p": [
-          "Salute permette di scrivere alcuni dati a mano: apri la categoria, tocca il pulsante per aggiungere e inserisci data e valore. Va bene per un solo numero, ma è lento per un referto intero, e non tutti gli esami hanno una categoria."
+          "Da iOS 27.3, Salute permette di scrivere a mano alcuni gruppi di esami: colesterolo e trigliceridi; emocromo; fegato e reni; glucosio, insulina ed emoglobina glicata; e ApoB, Lp(a) e proteina C reattiva ad alta sensibilità. Ti servono un iPhone 15 Pro, oppure un iPhone 16 o successivo, con Apple Intelligence attivata, e almeno 18 anni."
+        ],
+        "steps": [
+          "Apri Salute e tocca Longevità.",
+          "Accanto a “Valutazioni rimanenti”, tocca “Mostra tutto”.",
+          "Tocca “Ottieni informazioni più dettagliate con gli esami di laboratorio”, poi Inizia.",
+          "Tocca “Usa gli esami esistenti”, poi Avanti.",
+          "Tocca “Aggiungi manualmente”, scegli un gruppo, scrivi i valori e tocca Salva."
+        ],
+        "after": [
+          "Perché Salute usi un gruppo nella sua valutazione, deve essere completo e risalire agli ultimi 12 mesi.",
+          "Sugli altri iPhone, apri la categoria, tocca il pulsante per aggiungere e inserisci data e valore. Non tutti gli esami hanno una categoria.",
+          "A mano va bene per pochi numeri. Per un referto intero, o per diversi anni, è più veloce importare il PDF."
         ]
       },
       {

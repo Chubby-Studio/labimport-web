@@ -1,6 +1,6 @@
 {
   "language_label": "Language",
-  "home_title": "Lab Import: Blood Test PDF to Apple Health",
+  "home_title": "Blood Test PDF to Apple Health · Lab Import",
   "home_description": "Lab Import reads the PDF of your lab report on your iPhone or iPad and adds the results to Apple Health. No account, and the PDF is never uploaded.",
   "home_h1": "Complete Apple Health with your blood tests",
   "home_lede": "Your steps, your sleep and your weight are already there. With Lab Import, your lab results are too. All you need is the PDF.",
@@ -52,10 +52,11 @@
     "pressure": "Blood pressure"
   },
   "guide_slug": "add-lab-results-to-apple-health",
+  "guide_updated": "Updated 26 December 2026",
   "guide": {
     "title": "How to add lab results to Apple Health",
-    "description": "Three ways to get blood test results into Apple Health on iPhone: connect your provider, import the PDF of the report or type a value by hand.",
-    "intro": "There are three ways, and the right one depends on what your lab gives you: a connected account, a PDF or a couple of numbers.",
+    "description": "Three ways to get blood test results into Apple Health on iPhone: connect your provider, import the PDF of the report or type the values by hand.",
+    "intro": "There are three ways, and the right one depends on what your lab gives you: a connected account, a PDF or a few numbers. Health can’t read a PDF on its own.",
     "sections": [
       {
         "h": "If your hospital or lab connects to Health",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "If it is only one or two values",
+        "h": "If you prefer to type the values by hand",
         "p": [
-          "Health lets you type some data by hand: open the category, tap the add button and enter the date and the value. It works for a single number, but it is slow for a whole report, and not every test has a category."
+          "Since iOS 27.3, Health lets you type in some groups of tests: cholesterol and triglycerides; complete blood count; liver and kidney; glucose, insulin and hemoglobin A1C; and ApoB, Lp(a) and high-sensitivity CRP. You need an iPhone 15 Pro, or an iPhone 16 or later, with Apple Intelligence turned on, and to be 18 or older."
+        ],
+        "steps": [
+          "Open Health and tap Longevity.",
+          "Next to Remaining Assessments, tap Show All.",
+          "Tap “Get Deeper Insights With Labs”, then Get Started.",
+          "Tap Use Existing Labs, then Next.",
+          "Tap Add Manually, choose a group, type the values and tap Save."
+        ],
+        "after": [
+          "For Health to use a group in its assessment, it has to be complete and from the last 12 months.",
+          "On other iPhones, open the category, tap the add button and enter the date and the value. Not every test has a category.",
+          "Typing works for a few numbers. For a whole report, or for several years of them, importing the PDF is faster."
         ]
       },
       {

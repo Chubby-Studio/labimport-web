@@ -1,6 +1,6 @@
 {
   "language_label": "Język",
-  "home_title": "Lab Import: badania krwi z PDF do aplikacji Zdrowie",
+  "home_title": "Badania krwi z PDF do aplikacji Zdrowie · Lab Import",
   "home_description": "Lab Import odczytuje PDF z wynikami badań na iPhonie lub iPadzie i dodaje wyniki do aplikacji Zdrowie firmy Apple. Bez konta, a PDF nigdy nie jest wysyłany do sieci.",
   "home_h1": "Uzupełnij aplikację Zdrowie o swoje wyniki badań",
   "home_lede": "Twoje kroki, sen i waga już tam są. Z Lab Import będą też wyniki badań krwi. Potrzebujesz tylko pliku PDF.",
@@ -52,10 +52,11 @@
     "pressure": "Ciśnienie krwi"
   },
   "guide_slug": "jak-dodac-wyniki-badan-krwi-do-aplikacji-zdrowie",
+  "guide_updated": "Zaktualizowano 26 grudnia 2026",
   "guide": {
     "title": "Jak dodać wyniki badań krwi do aplikacji Zdrowie",
     "description": "Trzy sposoby na wyniki badań krwi w aplikacji Zdrowie na iPhonie: połączenie z placówką, import pliku PDF albo ręczne wpisanie wartości.",
-    "intro": "Są trzy sposoby, a wybór zależy od tego, co dostajesz z laboratorium: połączone konto, PDF albo kilka liczb.",
+    "intro": "Są trzy sposoby, a wybór zależy od tego, co dostajesz z laboratorium: połączone konto, PDF albo kilka liczb. Aplikacja Zdrowie sama nie odczyta pliku PDF.",
     "sections": [
       {
         "h": "Jeśli Twój szpital lub laboratorium łączy się z aplikacją Zdrowie",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Jeśli to tylko jedna lub dwie wartości",
+        "h": "Jeśli wolisz wpisać wartości ręcznie",
         "p": [
-          "W aplikacji Zdrowie niektóre dane można wpisać ręcznie: otwórz kategorię, stuknij w przycisk dodawania i podaj datę oraz wartość. Przy jednej liczbie to wystarczy, ale przy całym dokumencie trwa długo, a nie każde badanie ma swoją kategorię."
+          "Od iOS 27.3 w aplikacji Zdrowie można ręcznie wpisać niektóre grupy badań: cholesterol i trójglicerydy; morfologia krwi; wątroba i nerki; glukoza, insulina i hemoglobina glikowana; oraz ApoB, Lp(a) i CRP o wysokiej czułości. Potrzebny jest iPhone 15 Pro albo iPhone 16 lub nowszy z włączoną funkcją Apple Intelligence oraz ukończone 18 lat."
+        ],
+        "steps": [
+          "Otwórz aplikację Zdrowie i stuknij w „Długowieczność”.",
+          "Obok etykiety „Pozostałe oceny” stuknij w „Pokaż wszystkie”.",
+          "Stuknij w „Zyskaj lepszy wgląd dzięki badaniom laboratoryjnym”, a potem w „Rozpocznij”.",
+          "Stuknij w „Użyj istniejących wyników”, a potem w „Dalej”.",
+          "Stuknij w „Dodaj ręcznie”, wybierz grupę, wpisz wartości i stuknij w „Zachowaj”."
+        ],
+        "after": [
+          "Aby aplikacja Zdrowie uwzględniła grupę w ocenie, grupa musi być kompletna i pochodzić z ostatnich 12 miesięcy.",
+          "Na innych iPhone’ach otwórz kategorię, stuknij w przycisk dodawania i podaj datę oraz wartość. Nie każde badanie ma swoją kategorię.",
+          "Ręczne wpisywanie sprawdza się przy kilku liczbach. Przy całym dokumencie albo wynikach z kilku lat szybciej jest zaimportować PDF."
         ]
       },
       {

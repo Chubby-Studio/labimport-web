@@ -1,6 +1,6 @@
 {
   "language_label": "Langue",
-  "home_title": "Lab Import : analyses de sang en PDF vers Santé",
+  "home_title": "Analyses de sang en PDF dans Santé d’Apple · Lab Import",
   "home_description": "Lab Import lit le PDF de vos analyses sur votre iPhone ou iPad et ajoute les résultats à l’app Santé d’Apple. Sans compte, et le PDF n’est jamais envoyé en ligne.",
   "home_h1": "Complétez l’app Santé d’Apple avec vos analyses",
   "home_lede": "Vos pas, votre sommeil et votre poids y sont déjà. Avec Lab Import, vos résultats d’analyses aussi. Il vous suffit d’avoir le PDF.",
@@ -52,10 +52,11 @@
     "pressure": "Tension artérielle"
   },
   "guide_slug": "ajouter-prise-de-sang-dans-sante-iphone",
+  "guide_updated": "Mis à jour le 26 décembre 2026",
   "guide": {
     "title": "Comment ajouter une prise de sang dans Santé sur iPhone",
-    "description": "Trois façons d’ajouter les résultats d’une prise de sang à l’app Santé sur iPhone : connecter votre établissement, importer le PDF ou saisir une valeur à la main.",
-    "intro": "Il y a trois façons de faire, et la bonne dépend de ce que donne votre laboratoire : un compte connecté, un PDF ou quelques chiffres.",
+    "description": "Trois façons d’ajouter vos analyses de sang à l’app Santé sur iPhone : connecter votre établissement, importer le PDF ou saisir les valeurs à la main.",
+    "intro": "Il y a trois façons de faire, et la bonne dépend de ce que donne votre laboratoire : un compte connecté, un PDF ou quelques chiffres. Santé ne sait pas lire un PDF toute seule.",
     "sections": [
       {
         "h": "Si votre hôpital ou laboratoire se connecte à Santé",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "S’il n’y a qu’une ou deux valeurs",
+        "h": "Si vous préférez saisir les valeurs à la main",
         "p": [
-          "Santé permet de saisir certaines données à la main : ouvrez la catégorie, touchez le bouton d’ajout, puis indiquez la date et la valeur. C’est pratique pour un seul chiffre, mais long pour un compte rendu entier, et toutes les analyses n’ont pas de catégorie."
+          "Depuis iOS 27.3, Santé permet de saisir certains groupes d’analyses : cholestérol et triglycérides ; hémogramme ; foie et reins ; glycémie, insuline et hémoglobine glyquée ; et ApoB, Lp(a) et CRP ultrasensible. Il vous faut un iPhone 15 Pro, ou un iPhone 16 ou ultérieur, avec Apple Intelligence activé, et avoir au moins 18 ans."
+        ],
+        "steps": [
+          "Ouvrez Santé et touchez Longévité.",
+          "En regard de « Évaluations restantes », touchez « Tout afficher ».",
+          "Touchez « Obtenez des informations plus détaillées en effectuant des analyses », puis Démarrer.",
+          "Touchez « Utiliser des analyses existantes », puis Suivant.",
+          "Touchez « Ajouter manuellement », choisissez un groupe, saisissez les valeurs et touchez Enregistrer."
+        ],
+        "after": [
+          "Pour que Santé utilise un groupe dans son évaluation, il doit être complet et dater des 12 derniers mois.",
+          "Sur les autres iPhone, ouvrez la catégorie, touchez le bouton d’ajout, puis indiquez la date et la valeur. Toutes les analyses n’ont pas de catégorie.",
+          "La saisie convient pour quelques chiffres. Pour un compte rendu entier, ou pour plusieurs années, importer le PDF est plus rapide."
         ]
       },
       {

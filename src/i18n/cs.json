@@ -1,6 +1,6 @@
 {
   "language_label": "Jazyk",
-  "home_title": "Lab Import: krevní testy z PDF do Zdraví",
+  "home_title": "Krevní testy z PDF do Zdraví od Applu · Lab Import",
   "home_description": "Lab Import přečte PDF s výsledky z laboratoře na vašem iPhonu nebo iPadu a přidá je do aplikace Zdraví od Applu. Bez účtu a bez nahrávání PDF na internet.",
   "home_h1": "Doplňte Apple Zdraví o své krevní testy",
   "home_lede": "Vaše kroky, spánek a hmotnost už tam jsou. S Lab Import tam budou i výsledky z laboratoře. Stačí vám PDF.",
@@ -52,10 +52,11 @@
     "pressure": "Krevní tlak"
   },
   "guide_slug": "jak-pridat-vysledky-krevnich-testu-do-zdravi-iphone",
+  "guide_updated": "Aktualizováno 26. prosince 2026",
   "guide": {
     "title": "Jak přidat výsledky krevních testů do Zdraví na iPhonu",
-    "description": "Tři způsoby, jak dostat výsledky krevních testů do Zdraví na iPhonu: propojit zařízení, importovat PDF zprávy nebo zapsat hodnotu ručně.",
-    "intro": "Způsoby jsou tři a ten pravý závisí na tom, co z laboratoře dostanete: propojený účet, PDF, nebo pár čísel.",
+    "description": "Tři způsoby, jak dostat výsledky krevních testů do Zdraví na iPhonu: propojit zařízení, importovat PDF zprávy nebo zapsat hodnoty ručně.",
+    "intro": "Způsoby jsou tři a ten pravý závisí na tom, co z laboratoře dostanete: propojený účet, PDF, nebo pár čísel. Zdraví samo PDF přečíst neumí.",
     "sections": [
       {
         "h": "Když se vaše nemocnice nebo laboratoř propojuje se Zdravím",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Když jde jen o jednu nebo dvě hodnoty",
+        "h": "Když chcete hodnoty raději zapsat ručně",
         "p": [
-          "Zdraví umožňuje některé údaje zapsat ručně: otevřete kategorii, klepněte na tlačítko pro přidání a zadejte datum a hodnotu. Na jedno číslo to stačí, na celou zprávu je to zdlouhavé a ne každé vyšetření má svou kategorii."
+          "Od iOS 27.3 umožňuje Zdraví ručně zapsat některé skupiny vyšetření: cholesterol a triglyceridy; krevní obraz; játra a ledviny; glukóza, inzulin a glykovaný hemoglobin; a ApoB, Lp(a) a vysoce citlivý CRP. Potřebujete iPhone 15 Pro nebo iPhone 16 či novější se zapnutou funkcí Apple Intelligence a musí vám být alespoň 18 let."
+        ],
+        "steps": [
+          "Otevřete Zdraví a klepněte na „Dlouhověkost“.",
+          "U položky „Zbývající vyšetření“ klepněte na „Zobrazit vše“.",
+          "Klepněte na „Získejte lepší přehled díky laboratorním vyšetřením“ a pak na „Začít“.",
+          "Klepněte na „Použít stávající výsledky“ a pak na „Další“.",
+          "Klepněte na „Přidat ručně“, vyberte skupinu, zadejte hodnoty a klepněte na „Uložit“."
+        ],
+        "after": [
+          "Aby Zdraví zahrnulo skupinu do hodnocení, musí být úplná a z posledních 12 měsíců.",
+          "Na jiných iPhonech otevřete kategorii, klepněte na tlačítko pro přidání a zadejte datum a hodnotu. Ne každé vyšetření má svou kategorii.",
+          "Ruční zápis se hodí na pár čísel. U celé zprávy nebo výsledků za několik let je rychlejší importovat PDF."
         ]
       },
       {

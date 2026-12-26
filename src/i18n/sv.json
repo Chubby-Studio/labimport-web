@@ -1,6 +1,6 @@
 {
   "language_label": "Språk",
-  "home_title": "Lab Import: blodprov från PDF till Hälsa",
+  "home_title": "Blodprov från PDF till Apple Hälsa · Lab Import",
   "home_description": "Lab Import läser PDF:en med dina provsvar på din iPhone eller iPad och lägger till resultaten i Apple Hälsa. Inget konto, och PDF:en laddas aldrig upp.",
   "home_h1": "Gör Apple Hälsa komplett med dina blodprover",
   "home_lede": "Dina steg, din sömn och din vikt finns redan där. Med Lab Import finns dina provsvar där också. Allt du behöver är PDF:en.",
@@ -52,10 +52,11 @@
     "pressure": "Blodtryck"
   },
   "guide_slug": "lagg-till-provsvar-i-halsa-iphone",
+  "guide_updated": "Uppdaterad 26 december 2026",
   "guide": {
     "title": "Så lägger du till provsvar i Hälsa på iPhone",
-    "description": "Tre sätt att få in blodprovssvar i Apple Hälsa på iPhone: anslut din vårdgivare, importera provsvarets PDF eller skriv in ett värde för hand.",
-    "intro": "Det finns tre sätt, och vilket som passar beror på vad du får från labbet: ett anslutet konto, en PDF eller ett par siffror.",
+    "description": "Tre sätt att få in blodprovssvar i Apple Hälsa på iPhone: anslut din vårdgivare, importera provsvarets PDF eller skriv in värdena för hand.",
+    "intro": "Det finns tre sätt, och vilket som passar beror på vad du får från labbet: ett anslutet konto, en PDF eller några siffror. Hälsa kan inte läsa en PDF på egen hand.",
     "sections": [
       {
         "h": "Om ditt sjukhus eller labb ansluter till Hälsa",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Om det bara är ett eller två värden",
+        "h": "Om du hellre skriver in värdena för hand",
         "p": [
-          "I Hälsa kan du skriva in vissa uppgifter för hand: öppna kategorin, tryck på knappen för att lägga till och ange datum och värde. Det fungerar för en enstaka siffra, men tar tid för ett helt provsvar, och alla analyser har inte en kategori."
+          "Sedan iOS 27.3 kan du skriva in vissa grupper av prover i Hälsa: kolesterol och triglycerider; blodstatus; lever och njurar; glukos, insulin och HbA1c; samt ApoB, Lp(a) och högkänsligt CRP. Du behöver en iPhone 15 Pro, eller en iPhone 16 eller senare, med Apple Intelligence aktiverat, och du måste ha fyllt 18 år."
+        ],
+        "steps": [
+          "Öppna Hälsa och tryck på Hälsospann.",
+          "Tryck på Visa alla bredvid Återstående bedömningar.",
+          "Tryck på ”Få djupare insikter med provresultat” och sedan på Kom igång.",
+          "Tryck på Använd befintliga provresultat och sedan på Nästa.",
+          "Tryck på Lägg till manuellt, välj en grupp, skriv in värdena och tryck på Spara."
+        ],
+        "after": [
+          "För att Hälsa ska använda en grupp i sin utvärdering måste den vara komplett och från de senaste 12 månaderna.",
+          "På andra iPhone-modeller öppnar du kategorin, trycker på knappen för att lägga till och anger datum och värde. Alla analyser har inte en kategori.",
+          "Att skriva för hand fungerar för några siffror. För ett helt provsvar, eller för flera år, går det snabbare att importera PDF:en."
         ]
       },
       {

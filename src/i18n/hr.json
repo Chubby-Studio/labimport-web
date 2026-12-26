@@ -1,6 +1,6 @@
 {
   "language_label": "Jezik",
-  "home_title": "Lab Import: krvni nalazi iz PDF-a u Zdravlje",
+  "home_title": "Krvni nalazi iz PDF-a u Apple Zdravlje · Lab Import",
   "home_description": "Lab Import čita PDF vašeg nalaza na iPhoneu ili iPadu i dodaje rezultate u Appleovu aplikaciju Zdravlje. Bez računa, a PDF se nikad ne šalje na internet.",
   "home_h1": "Upotpunite Apple Zdravlje svojim nalazima",
   "home_lede": "Vaši koraci, san i težina već su tamo. Uz Lab Import, i vaši laboratorijski nalazi. Treba vam samo PDF.",
@@ -52,10 +52,11 @@
     "pressure": "Krvni tlak"
   },
   "guide_slug": "kako-dodati-krvne-nalaze-u-zdravlje-iphone",
+  "guide_updated": "Ažurirano 26. prosinca 2026.",
   "guide": {
     "title": "Kako dodati krvne nalaze u Zdravlje na iPhoneu",
-    "description": "Tri načina da krvni nalazi dođu u Apple Zdravlje na iPhoneu: povežite ustanovu, uvezite PDF nalaza ili ručno upišite vrijednost.",
-    "intro": "Postoje tri načina, a pravi ovisi o tome što dobijete iz laboratorija: povezani račun, PDF ili nekoliko brojeva.",
+    "description": "Tri načina da krvni nalazi dođu u Apple Zdravlje na iPhoneu: povežite ustanovu, uvezite PDF nalaza ili ručno upišite vrijednosti.",
+    "intro": "Postoje tri načina, a pravi ovisi o tome što dobijete iz laboratorija: povezani račun, PDF ili nekoliko brojeva. Zdravlje ne može samo pročitati PDF.",
     "sections": [
       {
         "h": "Ako se vaša bolnica ili laboratorij povezuje sa Zdravljem",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Ako su samo jedna ili dvije vrijednosti",
+        "h": "Ako vrijednosti radije upisujete ručno",
         "p": [
-          "Zdravlje dopušta ručni upis nekih podataka: otvorite kategoriju, dodirnite tipku za dodavanje te upišite datum i vrijednost. Za jedan broj je dovoljno, ali za cijeli nalaz je sporo, a nema svaka pretraga svoju kategoriju."
+          "Od sustava iOS 27.3 Zdravlje dopušta ručni upis nekih skupina pretraga: kolesterol i trigliceridi; krvna slika; jetra i bubrezi; glukoza, inzulin i glikirani hemoglobin; te ApoB, Lp(a) i visokoosjetljivi CRP. Trebate iPhone 15 Pro, ili iPhone 16 ili noviji, s uključenim Apple Intelligenceom, i najmanje 18 godina."
+        ],
+        "steps": [
+          "Otvorite Zdravlje i dodirnite „Dugovječnost”.",
+          "Pored stavke „Preostale procjene” dodirnite „Prikaži sve”.",
+          "Dodirnite „Dobijte dublje uvide uz Laboratorijske pretrage”, zatim „Početak”.",
+          "Dodirnite „Koristi postojeće laboratorijske nalaze”, zatim „Dalje”.",
+          "Dodirnite „Dodaj ručno”, odaberite skupinu, upišite vrijednosti i dodirnite „Spremi”."
+        ],
+        "after": [
+          "Da bi Zdravlje uključilo skupinu u procjenu, ona mora biti potpuna i iz posljednjih 12 mjeseci.",
+          "Na drugim iPhoneima otvorite kategoriju, dodirnite tipku za dodavanje te upišite datum i vrijednost. Nema svaka pretraga svoju kategoriju.",
+          "Ručni upis dovoljan je za nekoliko brojeva. Za cijeli nalaz, ili za više godina, brže je uvesti PDF."
         ]
       },
       {

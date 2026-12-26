@@ -1,6 +1,6 @@
 {
   "language_label": "Limbă",
-  "home_title": "Lab Import: analize de sânge din PDF în Sănătate",
+  "home_title": "Analize de sânge din PDF în Apple Sănătate · Lab Import",
   "home_description": "Lab Import citește PDF-ul analizelor tale pe iPhone sau iPad și adaugă rezultatele în aplicația Sănătate de la Apple. Fără cont, iar PDF-ul nu este încărcat nicăieri.",
   "home_h1": "Completează Sănătate de la Apple cu analizele tale",
   "home_lede": "Pașii, somnul și greutatea ta sunt deja acolo. Cu Lab Import, și rezultatele analizelor tale. Ai nevoie doar de PDF.",
@@ -52,10 +52,11 @@
     "pressure": "Tensiune arterială"
   },
   "guide_slug": "cum-adaugi-analizele-de-sange-in-sanatate-iphone",
+  "guide_updated": "Actualizat la 26 decembrie 2026",
   "guide": {
     "title": "Cum adaugi analizele de sânge în Sănătate pe iPhone",
-    "description": "Trei moduri de a aduce rezultatele analizelor în Sănătate pe iPhone: conectezi clinica, imporți PDF-ul buletinului sau scrii o valoare de mână.",
-    "intro": "Există trei moduri, iar cel potrivit depinde de ce primești de la laborator: un cont conectat, un PDF sau câteva cifre.",
+    "description": "Trei moduri de a aduce analizele de sânge în Sănătate pe iPhone: conectezi clinica, imporți PDF-ul buletinului sau scrii valorile de mână.",
+    "intro": "Există trei moduri, iar cel potrivit depinde de ce primești de la laborator: un cont conectat, un PDF sau câteva cifre. Sănătate nu poate citi singură un PDF.",
     "sections": [
       {
         "h": "Dacă spitalul sau laboratorul tău se conectează la Sănătate",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Dacă sunt doar una sau două valori",
+        "h": "Dacă preferi să scrii valorile de mână",
         "p": [
-          "Sănătate îți permite să scrii unele date de mână: deschide categoria, atinge butonul de adăugare și introdu data și valoarea. Merge pentru un singur număr, dar durează mult pentru un buletin întreg și nu orice analiză are o categorie."
+          "Începând cu iOS 27.3, Sănătate îți permite să scrii de mână unele grupuri de analize: colesterol și trigliceride; hemogramă; ficat și rinichi; glucoză, insulină și hemoglobină glicată; și ApoB, Lp(a) și proteina C reactivă înalt sensibilă. Ai nevoie de un iPhone 15 Pro sau de un iPhone 16 ori mai nou, cu Apple Intelligence activat, și să ai cel puțin 18 ani."
+        ],
+        "steps": [
+          "Deschide Sănătate și atinge „Longevitate”.",
+          "Lângă „Evaluări rămase”, atinge „Afișați tot”.",
+          "Atinge „Obțineți informații mai aprofundate efectuând analize de laborator”, apoi „Începeți”.",
+          "Atinge „Utilizați analizele existente”, apoi „Înainte”.",
+          "Atinge „Adăugați manual”, alege un grup, scrie valorile și atinge „Salvați”."
+        ],
+        "after": [
+          "Ca Sănătate să folosească un grup în evaluare, acesta trebuie să fie complet și din ultimele 12 luni.",
+          "Pe alte modele de iPhone, deschide categoria, atinge butonul de adăugare și introdu data și valoarea. Nu orice analiză are o categorie.",
+          "De mână merge pentru câteva cifre. Pentru un buletin întreg sau pentru mai mulți ani, este mai rapid să imporți PDF-ul."
         ]
       },
       {

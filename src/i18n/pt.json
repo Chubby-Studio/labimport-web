@@ -1,7 +1,7 @@
 {
   "language_label": "Idioma",
-  "home_title": "Lab Import: análises em PDF para a app Saúde",
-  "home_description": "O Lab Import lê o PDF das suas análises no iPhone ou iPad e adiciona os resultados à app Saúde da Apple. Sem conta, e o PDF nunca é enviado para a internet.",
+  "home_title": "Análises e exames de sangue em PDF na app Saúde · Lab Import",
+  "home_description": "O Lab Import lê o PDF das suas análises ou exames de sangue no iPhone ou iPad e adiciona os resultados à app Saúde da Apple. Sem conta, e o PDF nunca é enviado para a internet.",
   "home_h1": "Complete a app Saúde da Apple com as suas análises",
   "home_lede": "Os seus passos, o seu sono e o seu peso já lá estão. Com o Lab Import, os resultados das suas análises também. Só precisa do PDF.",
   "home_soon": "Em breve no iPhone e no iPad",
@@ -52,10 +52,11 @@
     "pressure": "Tensão arterial"
   },
   "guide_slug": "adicionar-analises-a-app-saude-iphone",
+  "guide_updated": "Atualizado a 26 de dezembro de 2026",
   "guide": {
     "title": "Como adicionar análises à app Saúde do iPhone",
-    "description": "Três formas de levar os resultados das análises para a app Saúde no iPhone: ligar o seu prestador, importar o PDF do relatório ou escrever um valor à mão.",
-    "intro": "Há três formas, e a melhor depende do que o laboratório lhe dá: uma conta ligada, um PDF ou um par de números.",
+    "description": "Três formas de levar as suas análises de sangue para a app Saúde no iPhone: ligar o seu prestador, importar o PDF do relatório ou escrever os valores à mão.",
+    "intro": "Há três formas, e a melhor depende do que o laboratório lhe dá: uma conta ligada, um PDF ou alguns números. A app Saúde não sabe ler um PDF sozinha.",
     "sections": [
       {
         "h": "Se o seu hospital ou laboratório se liga à app Saúde",
@@ -82,9 +83,21 @@
         ]
       },
       {
-        "h": "Se são só um ou dois valores",
+        "h": "Se prefere escrever os valores à mão",
         "p": [
-          "A app Saúde deixa escrever alguns dados à mão: abra a categoria, toque no botão de adicionar e introduza a data e o valor. Serve para um único número, mas é lento para um relatório inteiro, e nem todas as análises têm categoria."
+          "Desde o iOS 27.3, a app Saúde deixa escrever à mão alguns grupos de análises: colesterol e triglicéridos; hemograma; fígado e rim; glicose, insulina e hemoglobina glicada; e ApoB, Lp(a) e proteína C reativa de alta sensibilidade. Precisa de um iPhone 15 Pro, ou de um iPhone 16 ou posterior, com o Apple Intelligence ativado, e de ter 18 anos."
+        ],
+        "steps": [
+          "Abra a app Saúde e toque em “Longevidade”.",
+          "Ao lado de “Avaliações restantes”, toque em “Mostrar tudo”.",
+          "Toque em “Informação mais aprofundada com análises laboratoriais” e depois em “Começar”.",
+          "Toque em “Usar análises existentes” e depois em “Seguinte”.",
+          "Toque em “Adicionar manualmente”, escolha um grupo, escreva os valores e toque em “Guardar”."
+        ],
+        "after": [
+          "Para que a app Saúde use um grupo na avaliação, este tem de estar completo e ser dos últimos 12 meses.",
+          "Noutros iPhone, abra a categoria, toque no botão de adicionar e introduza a data e o valor. Nem todas as análises têm categoria.",
+          "À mão serve para alguns números. Para um relatório inteiro, ou para vários anos, é mais rápido importar o PDF."
         ]
       },
       {
