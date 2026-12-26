@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Bijgewerkt op 23 december 2026",
+  "privacy_updated": "Bijgewerkt op 26 december 2026",
   "privacy_summary": [
     "Geen account. We vragen niet om je e-mailadres of een wachtwoord.",
     "Geen eigen server. Je uitslagen worden op je apparaat gelezen en bereiken ons alleen als je ze zelf stuurt.",
@@ -180,7 +180,8 @@
         "h": "Aankopen",
         "p": [
           "Apple regelt de betaling. Wij zien je kaart en je betaalgegevens nooit.",
-          "Om te weten wat je hebt gekocht, gebruikt de app RevenueCat. Die dienst ontvangt het aankoopbewijs van Apple, het type apparaat en het systeem, wanneer je de app voor het laatst hebt gebruikt en een anonieme code. De app maakt deze code op basis van je download uit de App Store, en die is op al je apparaten hetzelfde. De dienst ontvangt ook wanneer je het aankoopscherm ziet en van waaruit je het hebt geopend. Uit de verbinding kan de dienst je land afleiden. De gegevens worden bewaard in de Verenigde Staten: {revenuecat}. We sturen nooit je naam, je uitslagen of je resultaten."
+          "Om te weten wat je hebt gekocht, gebruikt de app RevenueCat. Die dienst ontvangt het aankoopbewijs van Apple, het type apparaat en het systeem, wanneer je de app voor het laatst hebt gebruikt en een anonieme code. De app maakt deze code op basis van je download uit de App Store, en die is op al je apparaten hetzelfde. De dienst ontvangt ook wanneer je het aankoopscherm ziet en van waaruit je het hebt geopend. Uit de verbinding kan de dienst je land afleiden. De gegevens worden bewaard in de Verenigde Staten: {revenuecat}. We sturen nooit je naam, je uitslagen of je resultaten.",
+          "Om te weten of je je gratis uitslag al hebt gebruikt, bewaart de app een ja of een nee in je sleutelhanger en in je iCloud. Zo geldt het voor al je apparaten en blijft het bewaard, ook als je de app verwijdert. Er staat niets uit je uitslagen in, en wij kunnen het niet zien."
         ]
       },
       {

@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Updated 23 December 2026",
+  "privacy_updated": "Updated 26 December 2026",
   "privacy_summary": [
     "No account. We do not ask for your email or a password.",
     "No server of ours. Your reports are read on your device and only reach us if you send them.",
@@ -180,7 +180,8 @@
         "h": "Purchases",
         "p": [
           "Apple handles the payment. We never see your card or your payment details.",
-          "To know what you have bought, the app uses RevenueCat. It receives Apple’s purchase receipt, the type of device and its system, when you last used the app and an anonymous identifier. The app makes this identifier from your App Store download, and it is the same on all your devices. It also receives when you see the purchase screen and where you opened it from. It may work out your country from the connection. It keeps this data in the United States: {revenuecat}. We never send it your name, your reports or your results."
+          "To know what you have bought, the app uses RevenueCat. It receives Apple’s purchase receipt, the type of device and its system, when you last used the app and an anonymous identifier. The app makes this identifier from your App Store download, and it is the same on all your devices. It also receives when you see the purchase screen and where you opened it from. It may work out your country from the connection. It keeps this data in the United States: {revenuecat}. We never send it your name, your reports or your results.",
+          "To know whether you have used your free report, the app keeps a yes or a no in your keychain and in your iCloud. That way it counts for all your devices and stays even if you delete the app. It includes nothing from your reports, and we cannot see it."
         ]
       },
       {

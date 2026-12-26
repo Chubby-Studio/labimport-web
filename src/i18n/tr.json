@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Güncelleme: 23 Aralık 2026",
+  "privacy_updated": "Güncelleme: 26 Aralık 2026",
   "privacy_summary": [
     "Hesap yok. E-postanızı veya bir parola istemiyoruz.",
     "Bize ait bir sunucu yok. Raporlarınız aygıtınızda okunur ve yalnızca siz gönderirseniz bize ulaşır.",
@@ -180,7 +180,8 @@
         "h": "Satın almalar",
         "p": [
           "Ödemeyi Apple yürütür. Banka kartınızı veya ödeme bilgilerinizi hiçbir zaman görmeyiz.",
-          "Uygulama, ne satın aldığınızı bilmek için RevenueCat’i kullanır. Bu hizmet Apple’ın satın alma makbuzunu, aygıt türünü ve sistemini, uygulamayı en son ne zaman kullandığınızı ve anonim bir tanımlayıcı alır. Uygulama bu tanımlayıcıyı App Store’daki indirmenizden oluşturur ve tanımlayıcı tüm aygıtlarınızda aynıdır. Satın alma ekranını ne zaman gördüğünüzü ve onu nereden açtığınızı da alır. Ülkenizi bağlantıdan çıkarabilir. Bu verileri Amerika Birleşik Devletleri’nde saklar: {revenuecat}. Ona adınızı, raporlarınızı veya sonuçlarınızı hiçbir zaman göndermeyiz."
+          "Uygulama, ne satın aldığınızı bilmek için RevenueCat’i kullanır. Bu hizmet Apple’ın satın alma makbuzunu, aygıt türünü ve sistemini, uygulamayı en son ne zaman kullandığınızı ve anonim bir tanımlayıcı alır. Uygulama bu tanımlayıcıyı App Store’daki indirmenizden oluşturur ve tanımlayıcı tüm aygıtlarınızda aynıdır. Satın alma ekranını ne zaman gördüğünüzü ve onu nereden açtığınızı da alır. Ülkenizi bağlantıdan çıkarabilir. Bu verileri Amerika Birleşik Devletleri’nde saklar: {revenuecat}. Ona adınızı, raporlarınızı veya sonuçlarınızı hiçbir zaman göndermeyiz.",
+          "Uygulama, ücretsiz raporunuzu kullanıp kullanmadığınızı bilmek için anahtar zincirinizde ve iCloud’unuzda bir evet ya da hayır saklar. Böylece bu bilgi tüm aygıtlarınızda geçerli olur ve uygulamayı silseniz bile kalır. Raporlarınızdan hiçbir şey içermez ve biz bunu göremeyiz."
         ]
       },
       {

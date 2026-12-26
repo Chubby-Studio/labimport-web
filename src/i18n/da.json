@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Opdateret 23. december 2026",
+  "privacy_updated": "Opdateret 26. december 2026",
   "privacy_summary": [
     "Ingen konto. Vi beder ikke om din mail eller en adgangskode.",
     "Ingen server hos os. Dine prøvesvar læses på din enhed og når kun frem til os, hvis du sender dem.",
@@ -180,7 +180,8 @@
         "h": "Køb",
         "p": [
           "Apple står for betalingen. Vi ser aldrig dit betalingskort eller dine betalingsoplysninger.",
-          "For at vide, hvad du har købt, bruger appen RevenueCat. Tjenesten modtager Apples købskvittering, typen af enhed og dens system, hvornår du sidst brugte appen, og en anonym identifikator. Appen danner denne identifikator ud fra din download fra App Store, og den er den samme på alle dine enheder. Tjenesten får også at vide, hvornår du ser købsskærmen, og hvor du åbnede den fra. Den kan udlede dit land af forbindelsen. Den opbevarer disse data i USA: {revenuecat}. Vi sender den aldrig dit navn, dine prøvesvar eller dine resultater."
+          "For at vide, hvad du har købt, bruger appen RevenueCat. Tjenesten modtager Apples købskvittering, typen af enhed og dens system, hvornår du sidst brugte appen, og en anonym identifikator. Appen danner denne identifikator ud fra din download fra App Store, og den er den samme på alle dine enheder. Tjenesten får også at vide, hvornår du ser købsskærmen, og hvor du åbnede den fra. Den kan udlede dit land af forbindelsen. Den opbevarer disse data i USA: {revenuecat}. Vi sender den aldrig dit navn, dine prøvesvar eller dine resultater.",
+          "For at vide, om du allerede har brugt dit gratis prøvesvar, gemmer appen et ja eller et nej i din nøglering og i din iCloud. Så gælder det for alle dine enheder og bliver der, også selvom du sletter appen. Det indeholder intet fra dine prøvesvar, og vi kan ikke se det."
         ]
       },
       {

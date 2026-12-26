@@ -146,7 +146,7 @@
       }
     ]
   },
-  "privacy_updated": "Aggiornato il 23 dicembre 2026",
+  "privacy_updated": "Aggiornato il 26 dicembre 2026",
   "privacy_summary": [
     "Nessun account. Non chiediamo e-mail né password.",
     "Nessun server nostro. I tuoi referti vengono letti sul tuo dispositivo e ci arrivano solo se ce li invii tu.",
@@ -180,7 +180,8 @@
         "h": "Acquisti",
         "p": [
           "Apple gestisce il pagamento. Non vediamo mai la tua carta né i dati di pagamento.",
-          "Per sapere che cosa hai acquistato, l’app usa RevenueCat. Riceve la ricevuta d’acquisto di Apple, il tipo di dispositivo e il suo sistema, quando hai usato l’app l’ultima volta e un identificativo anonimo. L’app crea questo identificativo a partire dal tuo download dall’App Store ed è lo stesso su tutti i tuoi dispositivi. Riceve anche quando vedi la schermata di acquisto e da dove l’hai aperta. Può dedurre il tuo paese dalla connessione. Conserva questi dati negli Stati Uniti: {revenuecat}. Non gli inviamo mai il tuo nome, i tuoi referti né i tuoi risultati."
+          "Per sapere che cosa hai acquistato, l’app usa RevenueCat. Riceve la ricevuta d’acquisto di Apple, il tipo di dispositivo e il suo sistema, quando hai usato l’app l’ultima volta e un identificativo anonimo. L’app crea questo identificativo a partire dal tuo download dall’App Store ed è lo stesso su tutti i tuoi dispositivi. Riceve anche quando vedi la schermata di acquisto e da dove l’hai aperta. Può dedurre il tuo paese dalla connessione. Conserva questi dati negli Stati Uniti: {revenuecat}. Non gli inviamo mai il tuo nome, i tuoi referti né i tuoi risultati.",
+          "Per sapere se hai già usato il tuo referto gratuito, l’app conserva un sì o un no nel tuo portachiavi e nel tuo iCloud. Così vale per tutti i tuoi dispositivi e resta anche se elimini l’app. Non contiene nulla dei tuoi referti e noi non possiamo vederlo."
         ]
       },
       {
